@@ -233,3 +233,13 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Sources: [StudyArena product site](https://studyarena.com/), [StudyArena manifesto](https://studyarena.com/manifesto), [StudyArena pricing](https://studyarena.com/pricing), [Issue #9 submission and disclosure](https://github.com/KaynXu/awesome-ai-education/issues/9)
 - Editorial note: The blind-comparison workflow is concrete and publicly inspectable, but available adoption and outcome evidence is vendor-published and does not establish a named education deployment, independent evaluation, or learning outcomes. A named deployment or independent evaluation would support promotion.
 - Last reviewed: 2026-08-31
+
+## Whiteboard AI Tutor
+
+- Primary: https://github.com/molly554/whiteboard-ai-tutor
+- Proposed layer: Watchlist, pending maintainer decision
+- For: Education researchers and developers inspecting animated explanations and interruption handling
+- Evidence: Open source review
+- Sources: Repository source, MIT license, setup instructions and recorded lesson gallery
+- Editorial note: Young reference implementation with a maintainer-published benchmark; no independent classroom learning-outcome evidence. Sustained independent use and evaluation would strengthen a future Main List case.
+- Submission reviewed: 2026-11-28
