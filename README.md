@@ -80,6 +80,8 @@ These records show implementation settings, not independent endorsements. Vendor
 
 Watchlist is an active review queue, not a lower-quality directory. A resource moves only when public evidence changes.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) — Developers and education researchers can replay structured AI whiteboard lessons; evidence is maintainer-published code and benchmark examples. [Evidence](docs/evidence.md#whiteboard-ai-tutor).
 ## How Curation Works
 
 Every Main List decision is made by a human maintainer. AI may help discover candidates, gather sources, or draft copy, but it may not approve an entry.
