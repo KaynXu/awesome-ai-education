@@ -243,3 +243,13 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Sources: [Exam creation and grading workflow](https://corrigi.com/us/), [creator disclosure in #12](https://github.com/KaynXu/awesome-ai-education/issues/12)
 - Editorial note: The creator submitted Corrigi. The product guide shows how teachers prepare and scan tests. A named school deployment or independent evaluation of grading accuracy would support reconsideration for the Main List.
 - Last reviewed: 2026-12-14
+
+## soclever
+
+- Primary: [soclever](https://soclever.io/)
+- Layer: Watchlist
+- For: Self-directed learners studying a topic through short lessons and quizzes
+- Evidence: Product documentation
+- Sources: [Course example](https://soclever.io/), [feature access](https://soclever.io/pricing), [AI processing](https://soclever.io/privacy), [maker disclosure in #20](https://github.com/KaynXu/awesome-ai-education/pull/20)
+- Editorial note: The maker submitted soclever. The public example shows a course built from a topic. Comics and podcasts require a premium plan. A named education deployment or independent evaluation of learning outcomes would support a Main List review.
+- Last reviewed: 2026-12-14
