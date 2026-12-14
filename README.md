@@ -56,6 +56,7 @@ Human-reviewed | Evidence-labeled | Bilingual
 ## Open Source
 
 - [Shiori](https://github.com/kaorii-ako/Shiori-v1) - Gives learners Google Classroom sync, study plans, quizzes, and spaced-repetition flashcards in an MIT-licensed, self-hostable study companion; [open source review](docs/evidence.md#shiori).
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Lets learners replay AI-generated whiteboard lessons and helps educators compare how models respond to student questions ([open source review](docs/evidence.md#whiteboard-ai-tutor)).
 
 Open source is a distinct editorial layer, not a requirement for the whole guide. Code availability makes a project inspectable, but it does not prove educational impact.
 
@@ -77,6 +78,9 @@ These records show implementation settings, not independent endorsements. Vendor
 - [Mindsmith](https://www.mindsmith.ai/) - Helps learning designers create lessons, training modules, assessments, and shareable e-learning content; [awaiting non-vendor evidence](docs/evidence.md#mindsmith).
 - [Google Learn About](https://learning.google.com/experiments/learn-about) - Lets learners explore topics through interactive explanations, sources, and follow-up questions; [experimental, with limited classroom evidence](docs/evidence.md#google-learn-about).
 - [StudyArena](https://studyarena.com/) - Lets students compare three AI-generated answers to the same study question with model names hidden, vote for the most useful response, and then reveal the models; [awaiting independent evaluation or a named education deployment](docs/evidence.md#studyarena).
+- [Corrigi](https://corrigi.com/) - Helps teachers draft multiple-choice questions with AI, print shuffled tests with QR codes, and grade answer sheets with a phone camera ([product documentation](docs/evidence.md#corrigi)).
+- [soclever](https://soclever.io/) - Lets learners turn a topic into an AI-generated course with short lessons, practice questions, and optional comics and podcasts ([product documentation](docs/evidence.md#soclever)).
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) - Flags potentially AI-generated code for instructors to discuss with students, using scores that cannot establish authorship ([product documentation](docs/evidence.md#ai-code-detector)).
 
 Watchlist is an active review queue, not a lower-quality directory. A resource moves only when public evidence changes.
 

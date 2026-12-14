@@ -56,6 +56,7 @@
 ## 开源项目
 
 - [Shiori](https://github.com/kaorii-ako/Shiori-v1) - 提供 Google Classroom 同步, 学习计划, 测验和间隔重复记忆卡片, 采用 MIT 许可证并支持自托管; [开源评审](docs/evidence.md#shiori).
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - 让学习者回放 AI 生成的白板讲解, 让教师比较不同模型如何回应学生提问 ([开源评审](docs/evidence.md#whiteboard-ai-tutor)).
 
 开源是独立且重要的编辑层, 不是整个 field guide 的收录门槛. 代码公开让项目更容易检查, 但不能证明教育效果.
 
@@ -77,6 +78,9 @@
 - [Mindsmith](https://www.mindsmith.ai/) - 帮助学习设计者创建课程, 培训模块, 评价和可分享 e-learning 内容; [等待非厂商证据](docs/evidence.md#mindsmith).
 - [Google Learn About](https://learning.google.com/experiments/learn-about) - 让学习者通过互动解释, 来源和追问探索主题; [仍处实验阶段, 课堂证据有限](docs/evidence.md#google-learn-about).
 - [StudyArena](https://studyarena.com/) - 让学生在模型名称隐藏的情况下比较同一学习问题的三个 AI 回答, 选出最有帮助的回答后再查看模型身份; [等待独立评估或具名教育部署](docs/evidence.md#studyarena).
+- [Corrigi](https://corrigi.com/) - 帮助教师用 AI 编写选择题, 打印带二维码、题序不同的试卷, 再用手机扫描答题卡评分 ([产品文档](docs/evidence.md#corrigi)).
+- [soclever](https://soclever.io/) - 让自学者输入主题, 由 AI 生成短课和练习题, 还可选择漫画和播客形式 ([产品文档](docs/evidence.md#soclever)).
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) - 标出学生作业中可能由 AI 生成的代码片段, 供教师与学生讨论, 检测分数不能证明代码由谁编写 ([产品文档](docs/evidence.md#ai-code-detector)).
 
 观察名单是主动评审队列, 不是低质量目录. 只有公开证据发生变化, 项目才会移动.
 

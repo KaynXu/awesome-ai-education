@@ -154,6 +154,16 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Editorial note: The repository exposes an MIT license, setup documentation, Docker deployment, code history, and the education workflow. Repository activity and installation quality still require periodic review; open code does not establish learning efficacy.
 - Last reviewed: 2026-07-09
 
+## Whiteboard AI Tutor
+
+- Primary: [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)
+- Layer: Open Source
+- For: Learners replaying worked examples and educators comparing models’ explanations and responses to interruptions
+- Evidence: Open source review
+- Sources: [MIT license](https://github.com/molly554/whiteboard-ai-tutor/blob/main/LICENSE), [local setup](https://github.com/molly554/whiteboard-ai-tutor#quickstart), [lesson gallery](https://molly554.github.io/whiteboard-ai-tutor/), [commit history](https://github.com/molly554/whiteboard-ai-tutor/commits/main/), [third-party submission in #25](https://github.com/KaynXu/awesome-ai-education/issues/25)
+- Editorial note: The submission is a third-party recommendation. Recorded lessons play without an API key. Generating new lessons requires a local runner and a model API key. The maintainers’ benchmark compares model outputs and does not measure student learning.
+- Last reviewed: 2026-12-14
+
 ## Chalkie
 
 - Primary: [Chalkie](https://chalkie.ai/)
@@ -233,3 +243,33 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Sources: [StudyArena product site](https://studyarena.com/), [StudyArena manifesto](https://studyarena.com/manifesto), [StudyArena pricing](https://studyarena.com/pricing), [Issue #9 submission and disclosure](https://github.com/KaynXu/awesome-ai-education/issues/9)
 - Editorial note: The blind-comparison workflow is concrete and publicly inspectable, but available adoption and outcome evidence is vendor-published and does not establish a named education deployment, independent evaluation, or learning outcomes. A named deployment or independent evaluation would support promotion.
 - Last reviewed: 2026-08-31
+
+## Corrigi
+
+- Primary: [Corrigi](https://corrigi.com/)
+- Layer: Watchlist
+- For: Teachers preparing and grading paper tests
+- Evidence: Product documentation
+- Sources: [Exam creation and grading workflow](https://corrigi.com/us/), [creator disclosure in #12](https://github.com/KaynXu/awesome-ai-education/issues/12)
+- Editorial note: The creator submitted Corrigi. The product guide shows how teachers prepare and scan tests. A named school deployment or independent evaluation of grading accuracy would support reconsideration for the Main List.
+- Last reviewed: 2026-12-14
+
+## soclever
+
+- Primary: [soclever](https://soclever.io/)
+- Layer: Watchlist
+- For: Self-directed learners studying a topic through short lessons and quizzes
+- Evidence: Product documentation
+- Sources: [Course example](https://soclever.io/), [feature access](https://soclever.io/pricing), [AI processing](https://soclever.io/privacy), [maker disclosure in #20](https://github.com/KaynXu/awesome-ai-education/pull/20)
+- Editorial note: The maker submitted soclever. The public example shows a course built from a topic. Comics and podcasts require a premium plan. A named education deployment or independent evaluation of learning outcomes would support a Main List review.
+- Last reviewed: 2026-12-14
+
+## AI Code Detector
+
+- Primary: [AI Code Detector](https://ai-code-detector.com/for-teachers)
+- Layer: Watchlist
+- For: Instructors reviewing flagged code with students and asking them to explain their work
+- Evidence: Product documentation
+- Sources: [Teacher workflow](https://ai-code-detector.com/for-teachers), [sample report using synthetic code](https://ai-code-detector.com/demo/intro-cs-assignment), [vendor evaluation](https://ai-code-detector.com/research/ai-code-detection-accuracy-2026), [maker disclosure in #24](https://github.com/KaynXu/awesome-ai-education/issues/24)
+- Editorial note: The maker submitted the tool and reports false positives on human-written code. A score alone cannot establish authorship or misconduct. A Main List review would need independent evidence on false positives in classroom assignments and how instructors handle disputed results.
+- Last reviewed: 2026-12-14
