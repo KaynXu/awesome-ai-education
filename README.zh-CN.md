@@ -56,6 +56,7 @@
 ## 开源项目
 
 - [Shiori](https://github.com/kaorii-ako/Shiori-v1) - 提供 Google Classroom 同步, 学习计划, 测验和间隔重复记忆卡片, 采用 MIT 许可证并支持自托管; [开源评审](docs/evidence.md#shiori).
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - 让学习者回放 AI 生成的白板讲解, 让教师比较不同模型如何回应学生提问 ([开源评审](docs/evidence.md#whiteboard-ai-tutor)).
 
 开源是独立且重要的编辑层, 不是整个 field guide 的收录门槛. 代码公开让项目更容易检查, 但不能证明教育效果.
 

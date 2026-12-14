@@ -56,6 +56,7 @@ Human-reviewed | Evidence-labeled | Bilingual
 ## Open Source
 
 - [Shiori](https://github.com/kaorii-ako/Shiori-v1) - Gives learners Google Classroom sync, study plans, quizzes, and spaced-repetition flashcards in an MIT-licensed, self-hostable study companion; [open source review](docs/evidence.md#shiori).
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Lets learners replay AI-generated whiteboard lessons and helps educators compare how models respond to student questions ([open source review](docs/evidence.md#whiteboard-ai-tutor)).
 
 Open source is a distinct editorial layer, not a requirement for the whole guide. Code availability makes a project inspectable, but it does not prove educational impact.
 

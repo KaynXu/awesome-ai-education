@@ -154,6 +154,16 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Editorial note: The repository exposes an MIT license, setup documentation, Docker deployment, code history, and the education workflow. Repository activity and installation quality still require periodic review; open code does not establish learning efficacy.
 - Last reviewed: 2026-07-09
 
+## Whiteboard AI Tutor
+
+- Primary: [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)
+- Layer: Open Source
+- For: Learners replaying worked examples and educators comparing models’ explanations and responses to interruptions
+- Evidence: Open source review
+- Sources: [MIT license](https://github.com/molly554/whiteboard-ai-tutor/blob/main/LICENSE), [local setup](https://github.com/molly554/whiteboard-ai-tutor#quickstart), [lesson gallery](https://molly554.github.io/whiteboard-ai-tutor/), [commit history](https://github.com/molly554/whiteboard-ai-tutor/commits/main/), [third-party submission in #25](https://github.com/KaynXu/awesome-ai-education/issues/25)
+- Editorial note: The submission is a third-party recommendation. Recorded lessons play without an API key. Generating new lessons requires a local runner and a model API key. The maintainers’ benchmark compares model outputs and does not measure student learning.
+- Last reviewed: 2026-12-14
+
 ## Chalkie
 
 - Primary: [Chalkie](https://chalkie.ai/)
