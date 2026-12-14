@@ -233,3 +233,13 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Sources: [StudyArena product site](https://studyarena.com/), [StudyArena manifesto](https://studyarena.com/manifesto), [StudyArena pricing](https://studyarena.com/pricing), [Issue #9 submission and disclosure](https://github.com/KaynXu/awesome-ai-education/issues/9)
 - Editorial note: The blind-comparison workflow is concrete and publicly inspectable, but available adoption and outcome evidence is vendor-published and does not establish a named education deployment, independent evaluation, or learning outcomes. A named deployment or independent evaluation would support promotion.
 - Last reviewed: 2026-08-31
+
+## Corrigi
+
+- Primary: [Corrigi](https://corrigi.com/)
+- Layer: Watchlist
+- For: Teachers preparing and grading paper tests
+- Evidence: Product documentation
+- Sources: [Exam creation and grading workflow](https://corrigi.com/us/), [creator disclosure in #12](https://github.com/KaynXu/awesome-ai-education/issues/12)
+- Editorial note: The creator submitted Corrigi. The product guide shows how teachers prepare and scan tests. A named school deployment or independent evaluation of grading accuracy would support reconsideration for the Main List.
+- Last reviewed: 2026-12-14

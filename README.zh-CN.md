@@ -77,6 +77,7 @@
 - [Mindsmith](https://www.mindsmith.ai/) - 帮助学习设计者创建课程, 培训模块, 评价和可分享 e-learning 内容; [等待非厂商证据](docs/evidence.md#mindsmith).
 - [Google Learn About](https://learning.google.com/experiments/learn-about) - 让学习者通过互动解释, 来源和追问探索主题; [仍处实验阶段, 课堂证据有限](docs/evidence.md#google-learn-about).
 - [StudyArena](https://studyarena.com/) - 让学生在模型名称隐藏的情况下比较同一学习问题的三个 AI 回答, 选出最有帮助的回答后再查看模型身份; [等待独立评估或具名教育部署](docs/evidence.md#studyarena).
+- [Corrigi](https://corrigi.com/) - 帮助教师用 AI 编写选择题, 打印带二维码、题序不同的试卷, 再用手机扫描答题卡评分 ([产品文档](docs/evidence.md#corrigi)).
 
 观察名单是主动评审队列, 不是低质量目录. 只有公开证据发生变化, 项目才会移动.
 
