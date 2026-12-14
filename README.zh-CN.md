@@ -79,6 +79,7 @@
 - [StudyArena](https://studyarena.com/) - 让学生在模型名称隐藏的情况下比较同一学习问题的三个 AI 回答, 选出最有帮助的回答后再查看模型身份; [等待独立评估或具名教育部署](docs/evidence.md#studyarena).
 - [Corrigi](https://corrigi.com/) - 帮助教师用 AI 编写选择题, 打印带二维码、题序不同的试卷, 再用手机扫描答题卡评分 ([产品文档](docs/evidence.md#corrigi)).
 - [soclever](https://soclever.io/) - 让自学者输入主题, 由 AI 生成短课和练习题, 还可选择漫画和播客形式 ([产品文档](docs/evidence.md#soclever)).
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) - 标出学生作业中可能由 AI 生成的代码片段, 供教师与学生讨论, 检测分数不能证明代码由谁编写 ([产品文档](docs/evidence.md#ai-code-detector)).
 
 观察名单是主动评审队列, 不是低质量目录. 只有公开证据发生变化, 项目才会移动.
 

@@ -253,3 +253,13 @@ Evidence labels used here are Independent evaluation, Public deployment, Vendor 
 - Sources: [Course example](https://soclever.io/), [feature access](https://soclever.io/pricing), [AI processing](https://soclever.io/privacy), [maker disclosure in #20](https://github.com/KaynXu/awesome-ai-education/pull/20)
 - Editorial note: The maker submitted soclever. The public example shows a course built from a topic. Comics and podcasts require a premium plan. A named education deployment or independent evaluation of learning outcomes would support a Main List review.
 - Last reviewed: 2026-12-14
+
+## AI Code Detector
+
+- Primary: [AI Code Detector](https://ai-code-detector.com/for-teachers)
+- Layer: Watchlist
+- For: Instructors reviewing flagged code with students and asking them to explain their work
+- Evidence: Product documentation
+- Sources: [Teacher workflow](https://ai-code-detector.com/for-teachers), [sample report using synthetic code](https://ai-code-detector.com/demo/intro-cs-assignment), [vendor evaluation](https://ai-code-detector.com/research/ai-code-detection-accuracy-2026), [maker disclosure in #24](https://github.com/KaynXu/awesome-ai-education/issues/24)
+- Editorial note: The maker submitted the tool and reports false positives on human-written code. A score alone cannot establish authorship or misconduct. A Main List review would need independent evidence on false positives in classroom assignments and how instructors handle disputed results.
+- Last reviewed: 2026-12-14
