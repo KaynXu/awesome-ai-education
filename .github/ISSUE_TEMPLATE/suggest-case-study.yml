@@ -1,122 +1,45 @@
-name: Suggest field evidence
-description: Propose a named AI for education implementation for human editorial review.
-title: "[Field Evidence] "
+name: Share a classroom example
+description: Show how a teacher or learner used AI in a real setting.
+title: "[Classroom] "
 labels:
   - submission:case-study
 body:
   - type: markdown
     attributes:
       value: |
-        Field Evidence shows implementation context. Vendor-published cases are welcome when clearly disclosed.
-
-  - type: input
-    id: setting-name
-    attributes:
-      label: Named education setting
-      description: Name the classroom, school, district, university, learning center, or education team.
-      placeholder: Example School District
-    validations:
-      required: true
-
+        English or Chinese is welcome. Share a public account and leave out identifiable student work. See the [selection criteria](https://github.com/KaynXu/awesome-ai-education/blob/main/docs/criteria.md).
   - type: input
     id: source-url
     attributes:
-      label: Public source URL
-      description: Link directly to the implementation record.
-      placeholder: https://example.org/case-study
+      label: Link to the original classroom account or study
+      placeholder: https://example.org/classroom
     validations:
       required: true
-
   - type: textarea
-    id: scale
+    id: setting-name
     attributes:
-      label: Implementation scale
-      description: State the number of classrooms, schools, users, or duration when public.
-      placeholder: Describe the public scale and timeline.
+      label: Where did this happen and who took part?
+      description: Give the subject, learner group, institution or location and duration where public.
     validations:
       required: true
-
-  - type: textarea
-    id: participants
-    attributes:
-      label: Participants
-      description: Identify the educators, learners, leaders, or teams involved.
-      placeholder: Describe the people involved.
-    validations:
-      required: true
-
   - type: textarea
     id: education-workflow
     attributes:
-      label: Education workflow
-      description: Explain what changed in teaching, learning, assessment, feedback, tutoring, curriculum, operations, governance, or educator development.
-      placeholder: Describe the implemented workflow.
+      label: What did the teacher and learners do?
+      description: Pick a moment in the lesson and explain what the AI contributed.
     validations:
       required: true
-
-  - type: textarea
-    id: ai-role
-    attributes:
-      label: Role of AI
-      description: Explain what AI did in the implementation.
-      placeholder: Describe the AI capability and its place in the workflow.
-    validations:
-      required: true
-
   - type: textarea
     id: observed-result
     attributes:
-      label: Observed result or operational change
-      description: Report only what the public source supports.
-      placeholder: Describe the reported result and any stated limitations.
+      label: What happened and what remains unclear?
+      description: Separate observations from measured effects. For a study, include the comparison and when students were tested.
     validations:
       required: true
-
-  - type: input
-    id: source-owner
-    attributes:
-      label: Source owner
-      description: Name the organization that published the source.
-      placeholder: Publisher name
-    validations:
-      required: true
-
-  - type: dropdown
-    id: vendor-published
-    attributes:
-      label: Is the source vendor-published?
-      options:
-        - "Yes"
-        - "No"
-        - "Unclear"
-    validations:
-      required: true
-
   - type: textarea
     id: affiliation
     attributes:
-      label: Your affiliation
-      description: State your role, organization, and relationship to the source or write `No affiliation`.
-      placeholder: No affiliation
+      label: Who published the account and how are you connected?
+      description: Identify vendor involvement, sponsorship and any other material relationship. Write "no affiliation" if there is none.
     validations:
       required: true
-
-  - type: dropdown
-    id: self-promotion
-    attributes:
-      label: Self-promotion or material relationship
-      options:
-        - "No"
-        - "Yes, disclosed in the affiliation field"
-    validations:
-      required: true
-
-  - type: checkboxes
-    id: confirmations
-    attributes:
-      label: Confirmation
-      options:
-        - label: This is a real education implementation, not a hypothetical use case.
-          required: true
-        - label: I have separated reported facts from my interpretation.
-          required: true

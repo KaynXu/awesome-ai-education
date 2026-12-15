@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 244" width="960" height="488" role="img" aria-labelledby="title">
+  <title id="title">A price of 80 rises by 25% and then falls by 25%. What is the new price?</title>
+  <g stroke="#252037" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-4 214 118)">
+      <rect x="33" y="31" width="362" height="194" fill="#8D74EC" rx="9"/>
+      <rect x="24" y="21" width="362" height="194" fill="#FFFCEF" rx="9"/>
+      <path d="M26 71H383M26 110H383M26 149H383M26 188H383" stroke="#C9CAF0" stroke-width="2.5"/>
+      <path d="M51 23V212" stroke="#F9A7BD" stroke-width="2.5"/>
+      <path d="M147 8L255 14 252 22 256 30 249 40 143 34 148 26 143 18Z" fill="#FF90AD" stroke-width="3"/>
+      <path d="M168 14L154 31M191 14L176 32M212 17L198 33M232 19L218 34" stroke="#F26299" stroke-width="6"/>
+      <g fill="none" stroke-width="7">
+        <path d="M105 109C100 87 67 95 77 115C83 125 104 122 106 137C109 159 65 157 75 135C81 124 105 125 105 109ZM132 97C110 99 109 161 133 152C148 147 154 92 132 97Z"/>
+        <path d="M164 123Q214 117 269 122M256 108L273 122 256 134" stroke-width="5"/>
+        <path d="M305 103C309 77 358 82 343 110C335 123 319 114 321 134" stroke-width="10"/>
+        <circle cx="320" cy="155" r="4" fill="#252037"/>
+      </g>
+      <g stroke="#6240C9" stroke-width="5" fill="none">
+        <path d="M166 78H183M175 68V87M194 69C201 57 216 65 207 76L191 91 209 90M237 66H222L219 78C238 68 240 94 219 91M251 91L269 63"/>
+        <ellipse cx="251" cy="69" rx="4" ry="5"/><ellipse cx="268" cy="86" rx="4" ry="5"/>
+        <path d="M166 163H183M194 154C201 142 216 150 207 161L191 176 209 175M237 151H222L219 163C238 153 240 179 219 176M251 176L269 148"/>
+        <ellipse cx="251" cy="154" rx="4" ry="5"/><ellipse cx="268" cy="171" rx="4" ry="5"/>
+      </g>
+      <path d="M294 174Q329 165 355 171" fill="none" stroke="#FF789D" stroke-width="8"/>
+    </g>
+    <g transform="translate(441 34) rotate(25)">
+      <rect x="-16" width="32" height="45" rx="11" fill="#FE88A9"/>
+      <path d="M-16 27H16V159L0 203-16 159Z" fill="#FFD659"/>
+      <path d="M-16 27H16V44H-16Z" fill="#DCD5FF"/>
+      <path d="M-5 45V156" fill="none"/>
+      <path d="M-16 159L-5 153 4 161 16 159 0 203Z" fill="#FFFCEF"/>
+      <path d="M-6 186L6 186 0 203Z" fill="#252037"/>
+    </g>
+  </g>
+</svg>

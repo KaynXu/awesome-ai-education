@@ -1,59 +1,27 @@
 # Contributing
 
-Thank you for helping build `Awesome AI for Education` into a useful field guide for education practitioners.
+Show us one thing you would put in front of a teacher or learner. A short submission in English or Chinese is enough.
 
-You may submit in English only. Maintainers are responsible for keeping the English and Chinese READMEs aligned before merge.
+- [Suggest a resource](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml) with a link to an exercise, recording, example, study or repository.
+- [Share a classroom example](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml) with the original account and what the teacher or students did.
+- [Report a broken link or correct a claim](https://github.com/KaynXu/awesome-ai-education/issues/new) with the entry name and a replacement source if you have one.
 
-## Start With The Scope
+## A good submission
 
-This repository covers AI that improves educational practice. A submission must support a concrete workflow in teaching, learning, assessment, feedback, tutoring, curriculum, school operations, governance, or educator development.
+> In this [Mandarin lesson](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air), skip to 01:05. The speaker switches from pavement temperature to air temperature. Ask a learner which reading belongs in their summary and how they checked it.
 
-Do not submit general AI-literacy courses, prompt collections, generic AI tools with hypothetical education uses, paper-only resources without a practical implementation, private demos, or broken links.
+This tells the reader where to look and what to do there. Say who made the example, what requires a login or payment, and how you are connected to the project. Use public or fictional examples and leave out identifiable student work.
 
-## Choose A Layer
+## Pull requests
 
-- Main List: A practical resource with a clear target user, inspectable workflow, stable public URL, and public evidence.
-- Open Source: An education-focused codebase with an inspectable license, setup path, workflow, and maintenance history.
-- Field Evidence: A named education implementation with enough context to understand the setting, workflow, AI role, and source owner.
-- Watchlist: A relevant resource that is early, experimental, weakly evidenced, or difficult to inspect.
+Read the [selection criteria](docs/criteria.md) and check the list for a similar entry. Use the closest existing section and keep the project link first.
 
-Open source is a separate layer, not a requirement for the Main List. A maintainer may move a suggestion to a different layer.
-
-## Suggest A Project
-
-Use the [project suggestion form](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml). Include:
-
-- Project name and primary public URL.
-- Requested layer.
-- Target users and concrete education workflow.
-- The role of AI in that workflow.
-- Best public evidence URL and evidence owner.
-- Access model or open-source status.
-- Your affiliation and any self-promotion or material relationship.
-
-## Suggest Field Evidence
-
-Use the [field evidence form](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml). Include:
-
-- Named education setting and public source URL.
-- Implementation scale and participants.
-- Education workflow and role of AI.
-- Observed result or operational change.
-- Source owner and whether the source is vendor-published.
-- Your affiliation and any material relationship.
-
-Vendor-published cases are welcome when labeled. They are not treated as independent evaluation.
-
-## Submit A Pull Request
-
-Before editing, read the [curation criteria](docs/criteria.md) and [evidence ledger](docs/evidence.md). Keep each entry to one factual sentence naming the workflow, target user, and strongest evidence type. Do not add marketing tags, star counts, or numeric editorial scores.
-
-A contributor may update only the English README. A maintainer must add or verify the corresponding Chinese entry before merge. Do not duplicate a project across workflow sections.
-
-## Review Flow
-
-```text
-Suggestion -> scope screen -> evidence review -> layer decision -> human approval -> bilingual merge -> periodic review
+```md
+- [**Name**](https://example.org/) - Describe one task and link to the [worked example](https://example.org/lesson).
 ```
 
-Inclusion is an editorial decision, not an automatic reward for completing the form. Maintainers may request stronger evidence, move a resource to Watchlist, or decline it. Removing a weak or stale entry is also a valuable contribution.
+Keep the explanation short. Put study details, access requirements and limitations in [review notes](docs/evidence.md). State when a case comes from the vendor. Preserve the other language’s links and order if you edit both files. Maintainers can complete the translation.
+
+Run `npx --yes awesome-lint README.md` to check the English list. Reviewers also [check the links and both languages](docs/initial-curation-checklist.md).
+
+欢迎用中文投稿。请附上可以直接打开的例题、课堂记录、演示、代码或研究，指出具体看哪一处、能学到什么，并说明你与项目的关系。只提交中文也可以。
