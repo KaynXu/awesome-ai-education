@@ -1,133 +1,45 @@
-name: Suggest a project
-description: Propose an AI for education project for human editorial review.
-title: "[Project] "
+name: Suggest a resource
+description: Share a teaching example, learning tool, study or codebase.
+title: "[Resource] "
 labels:
   - submission:project
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for contributing. English-only suggestions are welcome. Inclusion and layer placement are human editorial decisions.
-
+        English or Chinese is welcome. Please read the [selection criteria](https://github.com/KaynXu/awesome-ai-education/blob/main/docs/criteria.md). Use public examples without identifiable student work.
   - type: input
     id: project-name
     attributes:
-      label: Project name
-      description: Use the public project or product name.
-      placeholder: Example Project
+      label: Resource name
     validations:
       required: true
-
-  - type: input
-    id: primary-url
-    attributes:
-      label: Primary public URL
-      description: Link to the product, project, or source repository.
-      placeholder: https://example.org
-    validations:
-      required: true
-
-  - type: dropdown
-    id: requested-layer
-    attributes:
-      label: Requested layer
-      description: Maintainers may choose a different layer after review.
-      options:
-        - Main List
-        - Open Source
-        - Watchlist
-    validations:
-      required: true
-
-  - type: textarea
-    id: target-users
-    attributes:
-      label: Target users
-      description: Name the educators, learners, school leaders, curriculum teams, or education operators who use it.
-      placeholder: Describe the specific users.
-    validations:
-      required: true
-
-  - type: textarea
-    id: education-workflow
-    attributes:
-      label: Education workflow
-      description: Describe the concrete teaching, learning, assessment, feedback, tutoring, curriculum, operations, governance, or educator-development task.
-      placeholder: Explain what the user does with this project in practice.
-    validations:
-      required: true
-
-  - type: textarea
-    id: ai-role
-    attributes:
-      label: Role of AI
-      description: Explain what AI does inside the education workflow.
-      placeholder: Describe generation, adaptation, tutoring, grading support, recommendation, coaching, search, or automation.
-    validations:
-      required: true
-
   - type: input
     id: evidence-url
     attributes:
-      label: Best public evidence URL
-      description: Link directly to the strongest evaluation, deployment, case study, repository, or documentation.
-      placeholder: https://example.org/evidence
+      label: Direct link to the example
+      description: Link to an exercise, recording, study or code that readers can inspect without paying.
+      placeholder: https://example.org/lesson
     validations:
       required: true
-
-  - type: dropdown
-    id: evidence-owner
+  - type: textarea
+    id: education-workflow
     attributes:
-      label: Evidence owner
-      description: Who publishes the source above?
-      options:
-        - Independent researcher or evaluator
-        - School, district, university, or education organization
-        - Product vendor
-        - Open-source maintainers
-        - Product documentation only
+      label: What should a reader try or notice?
+      description: Point to a step, timestamp, figure or file. Explain what the teacher or learner does and where AI enters.
     validations:
       required: true
-
-  - type: dropdown
-    id: access-status
+  - type: textarea
+    id: contribution
     attributes:
-      label: Access or open-source status
-      options:
-        - Public product with free access
-        - Public product with paid access
-        - Public product with institution access
-        - Open source with a license and setup path
-        - Experimental public access
+      label: What does this add?
+      description: Compare it with the closest existing entry. Include any login, payment, language or model requirements.
     validations:
       required: true
-
   - type: textarea
     id: affiliation
     attributes:
-      label: Your affiliation
-      description: State your role, organization, and relationship to this project or write `No affiliation`.
-      placeholder: No affiliation
+      label: Who published the example and how are you connected?
+      description: Disclose project roles, sponsorship or other material relationships. Write "no affiliation" if there is none.
     validations:
       required: true
-
-  - type: dropdown
-    id: self-promotion
-    attributes:
-      label: Self-promotion or material relationship
-      description: Are you an employee, founder, investor, sponsor, client, affiliate, or paid representative?
-      options:
-        - "No"
-        - "Yes, disclosed in the affiliation field"
-    validations:
-      required: true
-
-  - type: checkboxes
-    id: confirmations
-    attributes:
-      label: Confirmation
-      options:
-        - label: This supports AI for educational practice, not general AI literacy.
-          required: true
-        - label: The URLs and claims are public and can be reviewed by a maintainer.
-          required: true

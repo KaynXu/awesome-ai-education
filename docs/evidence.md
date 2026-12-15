@@ -1,275 +1,208 @@
-# Evidence Ledger
+# Review notes
 
-This ledger explains why each resource is placed in the Main List, Open Source, or Watchlist. Evidence labels describe the source. They are not product scores or endorsements.
+[English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Evidence labels used here are Independent evaluation, Public deployment, Vendor case study, Open source review, and Product documentation. Vendor-published claims remain labeled as vendor-reported even when they name a school or report outcome data.
+Reviewed 14 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
-## MagicSchool
+## Lesson planning
 
-- Primary: [MagicSchool](https://www.magicschool.ai/)
-- Layer: Main List
-- For: Teachers and school teams creating lessons, assessments, accommodations, communications, and student-facing activities
-- Evidence: Independent evaluation
-- Sources: [Dojo evaluation](https://ourdojo.org/publications/magicschool-evaluation), [MagicSchool trust center](https://www.magicschool.ai/privacy/trust)
-- Editorial note: The independent evaluation examines educator use and implementation. It does not establish that every generated resource is accurate or that adoption alone improves student learning.
-- Last reviewed: 2026-07-09
+### Aila
 
-## Eduaide
+[Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. The guide shows how to build a lesson. It does not measure what pupils learn.
 
-- Primary: [Eduaide](https://www.eduaide.ai/)
-- Layer: Main List
-- For: Teachers designing lessons, assessments, differentiated materials, and standards-aligned classroom resources
-- Evidence: Vendor case study
-- Sources: [Eduaide product and teacher story](https://www.eduaide.ai/)
-- Editorial note: The public workflow is concrete and the vendor publishes an educator story. The source is vendor-controlled and does not provide an independent outcome evaluation.
-- Last reviewed: 2026-07-09
+### Teaching with ChatGPT
 
-## Curipod
+The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Year 8 photosynthesis example. In the [EEF trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial), teachers in England spent about 25 fewer minutes per week preparing the science lessons under study. Teachers had five weeks to practise with the guide first. The result concerns planning time. It tells us little about pupil attainment.
 
-- Primary: [Curipod](https://curipod.com/)
-- Layer: Main List
-- For: Teachers running interactive lessons and writing practice with immediate student feedback
-- Evidence: Vendor case study
-- Sources: [Case studies and research](https://curipod.com/case-studies), [Ysleta bilingual case study](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual)
-- Editorial note: Named schools and state-test results make the implementation inspectable. The case-study framing and causal claims are vendor-published.
-- Last reviewed: 2026-07-09
+### MagicSchool
 
-## Teachmate
+Read the passage about patterns in motion in [Dojo’s audit](https://ourdojo.org/publications/magicschool-evaluation). Where would a reader need to stop and unpack a sentence? The [data](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv) include the prompts, generated texts and reasons for each judgement. An automated evaluator rated the passages. The researchers did not test third graders’ comprehension.
 
-- Primary: [Teachmate](https://www.teachmate.com/)
-- Layer: Main List
-- For: Teachers reducing planning, resource creation, differentiation, reporting, and communication workload
-- Evidence: Vendor case study
-- Sources: [Teachmate case studies](https://www.teachmate.com/case-studies)
-- Editorial note: The source names schools and a multi-academy trust using the product. Reported time savings and impact are vendor-published and are not an independent efficacy study.
-- Last reviewed: 2026-07-09
+## Tutoring
 
-## Brisk Teaching
+### Khanmigo
 
-- Primary: [Brisk Teaching](https://www.briskteaching.com/)
-- Layer: Main List
-- For: Teachers creating feedback, assessments, differentiated materials, translations, and student activities inside existing browser workflows
-- Evidence: Vendor case study
-- Sources: [Brisk AI impact study](https://www.briskteaching.com/downloads-admins/brisk-ai-impact-study), [Ottawa Catholic School Board](https://www.briskteaching.com/success-stories/ottawa-catholic-school-board)
-- Editorial note: The sources document teacher workflows and a named district rollout. The study and case material are published by Brisk, so outcome claims are vendor-reported.
-- Last reviewed: 2026-07-09
+In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-more/khanmigo-for-students/x5443352261243283%3Aintroducing-khanmigo/x5443352261243283%3Alearning-with-khanmigo/v/khanmigo-for-students-how-to-use-math-or-science-tutoring-on-khanmigo), the tutor can see the exercise the learner has open. Compare a request for help with a specific step against a request to solve the whole problem. The video shows a selected interaction. An [external review](https://journals.library.columbia.edu/index.php/SALT/article/view/12869) looked at language learning, so it cannot establish a maths outcome.
 
-## Gradescope
+### Reading Coach
 
-- Primary: [Gradescope](https://www.gradescope.com/)
-- Layer: Main List
-- For: Instructors grading paper, online, and programming assignments with answer grouping, rubrics, and reusable feedback
-- Evidence: Public deployment
-- Sources: [University of Florida Gradescope service](https://citt.ufl.edu/services/learning-innovation--technology/gradescope/), [Gradescope product documentation](https://www.gradescope.com/)
-- Editorial note: A public university service page confirms institutional deployment and the supported assessment workflow. It does not by itself establish learning gains.
-- Last reviewed: 2026-07-09
+[Microsoft’s screenshots](https://support.microsoft.com/en-us/education/learning-accelerators/practice-words-with-reading-coach) show what a reader can do with a flagged word. The reader can listen, split it into syllables and try again. A flag is a place for a teacher to listen back before drawing conclusions about pronunciation.
 
-## Writable
+### CS50 Duck
 
-- Primary: [Writable](https://www.writable.com/)
-- Layer: Main List
-- For: Teachers managing writing assignments, rubrics, feedback, and revision cycles
-- Evidence: Product documentation
-- Sources: [Writable evidence base](https://s3.amazonaws.com/prod-hmhco-vmg-craftcms-public/research/Writable-Evidence-Base_2025.pdf), [Writable research synopsis](https://www.writable.com/wp-content/uploads/2017/12/research-synopsis-and-pedagogy_writable.pdf)
-- Editorial note: The sources explain the research basis for feedback and revision workflows. They do not isolate the effect of every current AI feature.
-- Last reviewed: 2026-07-09
+The [course rules](https://cs50.readthedocs.io/cs50.ai/) and [teaching team’s paper](https://cs.harvard.edu/malan/publications/V1fp0567-liu.pdf) belong together. The duck can discuss a bug inside the course environment. The instructors also spell out which forms of assistance they permit. Other courses set their own boundaries.
 
-## Khanmigo
+### Tutor CoPilot
 
-- Primary: [Khanmigo](https://khanmigo.ai/)
-- Layer: Main List
-- For: Learners receiving guided tutoring and teachers using an instructional assistant that emphasizes reasoning over answer delivery
-- Evidence: Independent evaluation
-- Sources: [Columbia University journal evaluation](https://journals.library.columbia.edu/index.php/SALT/article/view/12869), [Khanmigo product site](https://khanmigo.ai/)
-- Editorial note: The evaluation provides a non-vendor analysis of the tutoring experience. Findings are context-specific and do not prove equal effects across subjects, ages, or deployments.
-- Last reviewed: 2026-07-09
+In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tutor-copilot-human-ai-approach-scaling-real-time-expertise), a human tutor chose how to respond to suggestions. Pupils whose tutors had access were four percentage points more likely to master a topic. The [research team](https://arxiv.org/abs/2410.03017) also reports suggestions pitched at the wrong grade level. This study tested support for a human tutor.
 
-## CENTURY Tech
+## Assessment and feedback
 
-- Primary: [CENTURY Tech](https://www.century.tech/)
-- Layer: Main List
-- For: Students following adaptive practice paths and teachers identifying gaps across curriculum areas
-- Evidence: Independent evaluation
-- Sources: [Peer-reviewed 2025 study](https://www.century.tech/wp-content/uploads/2025/03/Heung-and-Choiu-2025.pdf), [CENTURY product site](https://www.century.tech/)
-- Editorial note: The study reports a defined implementation and outcomes. It should not be generalized to every subject, school, or use pattern.
-- Last reviewed: 2026-07-09
+### Gradescope
 
-## Flint
+The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. The grouping feature applies to supported question formats.
 
-- Primary: [Flint](https://flintk12.com/)
-- Layer: Main List
-- For: K-12 teachers assigning AI-supported activities and reviewing student conversations and feedback in a managed school environment
-- Evidence: Product documentation
-- Sources: [Flint product site](https://flintk12.com/), [The Learning Standard review](https://thelearningstandard.org/apps/flint)
-- Editorial note: The education workflow and teacher controls are public, and an external reviewer has opened a record. The external record does not yet establish learning impact, so Flint should be moved to Watchlist if the workflow becomes less inspectable or no stronger deployment evidence appears.
-- Last reviewed: 2026-07-09
+### FeedbackWriter
 
-## Diffit
+[Section 6.4](https://arxiv.org/html/2602.16820v2#S6.SS4) documents why teaching assistants accepted, edited or dismissed comments. In the [economics course trial](https://arxiv.org/abs/2602.16820), students revised their essays after a teaching assistant reviewed the feedback. The study did not test sending generated comments straight to students.
 
-- Primary: [Diffit](https://app.diffit.me/)
-- Layer: Main List
-- For: Teachers adapting source material into differentiated readings, vocabulary support, worksheets, translations, and handouts
-- Evidence: Public deployment
-- Sources: [Diffit success stories](https://web.diffit.me/success-stories), [Independent classroom study](https://journal.ia-education.com/index.php/ijorer/article/view/946)
-- Editorial note: Named implementation stories and a limited independent study support the workflow. The available evidence is not broad enough to claim general learning gains.
-- Last reviewed: 2026-07-09
+### Curipod
 
-## SchoolAI
+In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual), look for the screenshot of feedback on student writing. The opportunity to revise before the class ends is the useful detail. The vendor’s account cannot isolate the software’s effect on test scores.
 
-- Primary: [SchoolAI](https://schoolai.com/)
-- Layer: Main List
-- For: Teachers and school leaders creating governed student AI spaces, classroom activities, check-ins, and visibility into student work
-- Evidence: Vendor case study
-- Sources: [SchoolAI research](https://schoolai.com/research), [Student thinking report](https://schoolai.com/research/schoolai-makes-students-think/)
-- Editorial note: The vendor publishes methods and findings for student-facing use. The source remains vendor-hosted and should not be read as independent validation of every product claim.
-- Last reviewed: 2026-07-09
+### M-Powering Teachers
 
-## Merlyn
+[Stanford’s account](https://ed.stanford.edu/news/feedback-ai-driven-tool-improves-teaching-stanford-led-research-finds) includes an example of the feedback shown to instructors. Look at how the instructor’s next turn uses a student’s words. The [trial](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf) used transcripts from an online programming course. A noisy classroom with overlapping speech poses a different transcription problem.
 
-- Primary: [Merlyn](https://www.merlyn.org/)
-- Layer: Main List
-- For: Teachers controlling classroom technology, presenting content, searching, and using a school-managed voice assistant
-- Evidence: Independent evaluation
-- Sources: [UCI research summary](https://www.merlyn.org/blog/3rd-party-research-confirms-that-merlyn-reduces-teacher-stress-and-saves-time), [Merlyn product site](https://www.merlyn.org/)
-- Editorial note: The study is attributed to University of California, Irvine researchers, but this accessible summary is hosted by the vendor. Readers should inspect the method before generalizing workload findings.
-- Last reviewed: 2026-07-09
+## Open source
 
-## Edthena AI Coach
+All five projects publish source, setup instructions and an example or study. License labels refer to the code. Recorded lessons, content libraries and external model services can have separate terms.
 
-- Primary: [Edthena AI Coach](https://www.edthena.com/ai-coach-for-teachers/)
-- Layer: Main List
-- For: Teachers completing structured reflection and instructional coaching cycles from classroom evidence
-- Evidence: Independent evaluation
-- Sources: [Edthena research index](https://www.edthena.com/research/), [AI Coach product page](https://www.edthena.com/ai-coach-for-teachers/)
-- Editorial note: The research index links studies of coaching, reflection, retention, and teacher practice. Some findings cover the wider Edthena platform rather than the current AI Coach feature set.
-- Last reviewed: 2026-07-09
+### OATutor
 
-## Shiori
+[MIT · code](https://github.com/CAHLR/OATutor) · [Study materials](https://github.com/CAHLR/OATutor-GPT-Study) · [Published experiment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)
 
-- Primary: [Shiori](https://github.com/kaorii-ako/Shiori-v1)
-- Layer: Open Source
-- For: Learners managing Google Classroom work, study plans, quizzes, and spaced-repetition flashcards in a self-hostable study companion
-- Evidence: Open source review
-- Sources: [Source repository](https://github.com/kaorii-ako/Shiori-v1)
-- Editorial note: The repository exposes an MIT license, setup documentation, Docker deployment, code history, and the education workflow. Repository activity and installation quality still require periodic review; open code does not establish learning efficacy.
-- Last reviewed: 2026-07-09
+The base system estimates mastery from a learner’s answers. The experiment compared different sources of hints. The authors report that many generated hints initially failed their quality checks. Check the authors’ method of sampling several responses to detect errors.
 
-## Whiteboard AI Tutor
+### Whiteboard AI Tutor
 
-- Primary: [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)
-- Layer: Open Source
-- For: Learners replaying worked examples and educators comparing models’ explanations and responses to interruptions
-- Evidence: Open source review
-- Sources: [MIT license](https://github.com/molly554/whiteboard-ai-tutor/blob/main/LICENSE), [local setup](https://github.com/molly554/whiteboard-ai-tutor#quickstart), [lesson gallery](https://molly554.github.io/whiteboard-ai-tutor/), [commit history](https://github.com/molly554/whiteboard-ai-tutor/commits/main/), [third-party submission in #25](https://github.com/KaynXu/awesome-ai-education/issues/25)
-- Editorial note: The submission is a third-party recommendation. Recorded lessons play without an API key. Generating new lessons requires a local runner and a model API key. The maintainers’ benchmark compares model outputs and does not measure student learning.
-- Last reviewed: 2026-12-14
+[MIT · code](https://github.com/molly554/whiteboard-ai-tutor) · [Side-by-side player](https://molly554.github.io/whiteboard-ai-tutor/compare.html) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/25)
 
-## Chalkie
+Replay the same question twice and pause where a model changes the drawing. The player uses recorded lessons. Generating new ones requires a model API key. The maintainers judged the boards, without measuring student learning.
 
-- Primary: [Chalkie](https://chalkie.ai/)
-- Layer: Watchlist
-- For: Teachers generating lessons, activities, worksheets, and curriculum-aligned materials
-- Evidence: Product documentation
-- Sources: [Chalkie product site](https://chalkie.ai/)
-- Editorial note: The workflow is relevant, but a named public deployment or independent evaluation was not found during review.
-- Last reviewed: 2026-07-09
+### LearnNote
 
-## QuizVerse
+[Apache 2.0 · code](https://github.com/hurry060215-tech/learnnote-assistant) · [Sample lesson in Chinese](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air) · [Developer submission](https://github.com/KaynXu/awesome-ai-education/issues/16)
 
-- Primary: [QuizVerse](https://quizverse.world/)
-- Layer: Watchlist
-- For: Learners practicing exams with adaptive questions, automated grading, and multilingual feedback
-- Evidence: Product documentation
-- Sources: [QuizVerse product site](https://quizverse.world/)
-- Editorial note: The product describes a concrete assessment workflow, but public deployment evidence and an independent evaluation are missing.
-- Last reviewed: 2026-07-09
+The pavement temperatures differ by 8°C across two locations. The air temperatures differ by only 1°C. At 01:05 the speaker changes what is being measured. The fixed example illustrates how to check a summary against its source. Remote model use can send lesson content off the device.
 
-## Kira Learning
+### OpenMAIC
 
-- Primary: [Kira Learning](https://www.kiralearning.com/)
-- Layer: Watchlist
-- For: Computer science teachers and students using curriculum, classroom management, and AI-supported learning tools
-- Evidence: Independent evaluation
-- Sources: [New Literacies review](https://newliteracies.ai/guides/kira-learning/), [Kira product site](https://www.kiralearning.com/)
-- Editorial note: An external guide reviews the product, but evidence of learning outcomes across named deployments remains limited.
-- Last reviewed: 2026-07-09
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/)
 
-## Cognii
+Start with a short document and compare a generated quiz question against its source. The teacher and classmates in the simulation are agents. Their answers cannot tell you what real students understood. Generating a class requires a configured model.
 
-- Primary: [Cognii](https://www.cognii.com/)
-- Layer: Watchlist
-- For: Learners receiving conversational tutoring and feedback on open responses
-- Evidence: Public deployment
-- Sources: [NSF award record](https://nsf.elsevierpure.com/en/projects/sbir-phase-ii-virtual-learning-assistants-for-open-response-asses), [Cognii product site](https://www.cognii.com/)
-- Editorial note: The public award record validates a serious development program, but a current named deployment and recent outcome evaluation are not sufficiently visible.
-- Last reviewed: 2026-07-09
+### Shiori
 
-## Nolej
+[MIT · code](https://github.com/kaorii-ako/Shiori-v1) · [Demo](https://shiori-v1.vercel.app/demo) · [Original contribution](https://github.com/KaynXu/awesome-ai-education/pull/3)
 
-- Primary: [Nolej](https://nolej.io/)
-- Layer: Watchlist
-- For: Learning designers converting source material into activities, assessments, flashcards, and reusable courseware
-- Evidence: Product documentation
-- Sources: [Nolej product site](https://nolej.io/)
-- Editorial note: The authoring workflow is explicit, but the review did not find enough public implementation evidence to support Main List placement.
-- Last reviewed: 2026-07-09
+The demo lets readers inspect the study planner without providing a key. For a self-hosted setup, the project documents Supabase and a model key for AI features. Review a generated flashcard against the source note before scheduling it for repetition.
 
-## Mindsmith
+## Classroom studies
 
-- Primary: [Mindsmith](https://www.mindsmith.ai/)
-- Layer: Watchlist
-- For: Learning designers creating lessons, training modules, assessments, and shareable e-learning content
-- Evidence: Product documentation
-- Sources: [Mindsmith product site](https://www.mindsmith.ai/)
-- Editorial note: The workflow is practical, but available public material is primarily vendor documentation rather than a named education deployment or independent evaluation.
-- Last reviewed: 2026-07-09
+### Revising a sonnet in France
 
-## Google Learn About
+[Adélaïde Chorin’s account](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/22)
 
-- Primary: [Google Learn About](https://learning.google.com/experiments/learn-about)
-- Layer: Watchlist
-- For: Learners exploring topics through interactive explanations, sources, and follow-up questions
-- Evidence: Product documentation
-- Sources: [Learn About experiment](https://learning.google.com/experiments/learn-about)
-- Editorial note: The learning interaction is clear, but the product is experimental and public evidence about sustained classroom use or learning outcomes remains limited.
-- Last reviewed: 2026-07-09
+At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instructions and revised its imperfect sonnet. The teacher also describes the chatbot’s opaque ranking of pupils. She retained responsibility for assessment. This is one teacher’s account of a class.
 
-## StudyArena
+### Maths without the tutor in Türkiye
 
-- Primary: [StudyArena](https://studyarena.com/)
-- Layer: Watchlist
-- For: Students comparing multiple AI-generated responses to a study question before choosing which answer is most useful
-- Evidence: Product documentation
-- Sources: [StudyArena product site](https://studyarena.com/), [StudyArena manifesto](https://studyarena.com/manifesto), [StudyArena pricing](https://studyarena.com/pricing), [Issue #9 submission and disclosure](https://github.com/KaynXu/awesome-ai-education/issues/9)
-- Editorial note: The blind-comparison workflow is concrete and publicly inspectable, but available adoption and outcome evidence is vendor-published and does not establish a named education deployment, independent evaluation, or learning outcomes. A named deployment or independent evaluation would support promotion.
-- Last reviewed: 2026-08-31
+[Field experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) · [Author copy (PDF)](https://hamsabastani.github.io/education_llm.pdf)
 
-## Corrigi
+Compare the practice results with the unaided exam. Students using the general chat interface did worse on the exam than the comparison group. With teacher-designed hints that loss largely disappeared. The study did not show a clear exam advantage for the hint-based tutor over the comparison group.
 
-- Primary: [Corrigi](https://corrigi.com/)
-- Layer: Watchlist
-- For: Teachers preparing and grading paper tests
-- Evidence: Product documentation
-- Sources: [Exam creation and grading workflow](https://corrigi.com/us/), [creator disclosure in #12](https://github.com/KaynXu/awesome-ai-education/issues/12)
-- Editorial note: The creator submitted Corrigi. The product guide shows how teachers prepare and scan tests. A named school deployment or independent evaluation of grading accuracy would support reconsideration for the Main List.
-- Last reviewed: 2026-12-14
+### After-school English in Nigeria
 
-## soclever
+[World Bank account of the Edo State trial](https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-)
 
-- Primary: [soclever](https://soclever.io/)
-- Layer: Watchlist
-- For: Self-directed learners studying a topic through short lessons and quizzes
-- Evidence: Product documentation
-- Sources: [Course example](https://soclever.io/), [feature access](https://soclever.io/pricing), [AI processing](https://soclever.io/privacy), [maker disclosure in #20](https://github.com/KaynXu/awesome-ai-education/pull/20)
-- Editorial note: The maker submitted soclever. The public example shows a course built from a topic. Comics and podcasts require a premium plan. A named education deployment or independent evaluation of learning outcomes would support a Main List review.
-- Last reviewed: 2026-12-14
+Students attended two sessions a week for six weeks. Teachers introduced a curriculum topic, guided the conversation and helped pupils spot errors. The programme improved assessed performance, but the design cannot separate the contribution of the chatbot from the extra time, peer interaction and teaching.
 
-## AI Code Detector
+### Physics at Harvard
 
-- Primary: [AI Code Detector](https://ai-code-detector.com/for-teachers)
-- Layer: Watchlist
-- For: Instructors reviewing flagged code with students and asking them to explain their work
-- Evidence: Product documentation
-- Sources: [Teacher workflow](https://ai-code-detector.com/for-teachers), [sample report using synthetic code](https://ai-code-detector.com/demo/intro-cs-assignment), [vendor evaluation](https://ai-code-detector.com/research/ai-code-detection-accuracy-2026), [maker disclosure in #24](https://github.com/KaynXu/awesome-ai-education/issues/24)
-- Editorial note: The maker submitted the tool and reports false positives on human-written code. A score alone cannot establish authorship or misconduct. A Main List review would need independent evidence on false positives in classroom assignments and how instructors handle disputed results.
-- Last reviewed: 2026-12-14
+[Instructor interview](https://www.harvard.edu/ai/2024/02/04/introducing-concepts-at-students-pace/) · [Randomised crossover study](https://www.nature.com/articles/s41598-025-97652-6)
+
+The two topics were surface tension and fluid flow. Students tried different teaching conditions across the two lessons. The researchers tested students immediately after a tailored physics tutorial or an active class. A general chat window or a test months later would be a different experiment.
+
+## Earlier reviews
+
+The [previous evidence ledger](https://github.com/KaynXu/awesome-ai-education/blob/3044598b0f0356473350f57d08155bba82535bfe/docs/evidence.md) preserves the original sources, dates and disclosures. The list used to publish a watchlist. New proposals now stay in [Issues](https://github.com/KaynXu/awesome-ai-education/issues) until the public material justifies a recommendation.
+
+<details>
+<summary>Why earlier entries moved off the front page</summary>
+
+### Eduaide
+
+The teacher story describes planning. A finished lesson with the teacher’s edits would let readers judge what changed.
+
+### Teachmate
+
+The school stories focus on workload. For planning time, this list points to the trial with a comparison group and a reusable guide.
+
+### Brisk Teaching
+
+The district stories document rollout. The current feedback section prioritises examples of the comments that reached students and what they revised.
+
+### Writable
+
+The research summaries cover writing pedagogy more broadly than the current AI features.
+
+### CENTURY Tech
+
+The study is useful for a specific adoption question. OATutor gives readers a closer look at the adaptive model and the hint materials.
+
+### Flint
+
+A product overview and a review listing left too little of a complete exchange between a pupil and a teacher to inspect.
+
+### Diffit
+
+We could not reliably reopen the classroom study at the recorded address. A stable source paired with an original and adapted text would help.
+
+### SchoolAI
+
+The vendor’s study discusses student thinking. A sequence of student responses and teacher interventions would make that claim easier to examine.
+
+### Merlyn
+
+Voice control for classroom equipment is a different task from working on a learner’s understanding.
+
+### Edthena AI Coach
+
+The research index covers several coaching products. The transcript example in M-Powering Teachers connects a specific intervention to a study.
+
+### Chalkie
+
+A generated worksheet alongside a teacher’s corrected copy would add something distinct to the planning section.
+
+### QuizVerse
+
+The recorded URL now displays Curio branding. We could not verify the old entry against the same product.
+
+### Kira Learning
+
+The primary site did not respond reliably during this review.
+
+### Cognii
+
+The grant record documents development. It leaves the current learner experience unclear.
+
+### Nolej
+
+The old link redirected. A stable lesson with the original material and a finished activity would be more useful.
+
+### Mindsmith
+
+The product tour shows course authoring. An example of how learners respond to an activity would add a different perspective.
+
+### Google Learn About
+
+The recorded link led to a signup page. We could not inspect a public learning session there.
+
+### StudyArena
+
+Blind voting elicits preferences. We would also want a worked example of how learners check a preferred answer for correctness.
+
+### Corrigi
+
+The guide describes printing and scanning. An example of a teacher resolving an ambiguous mark would make the grading process easier to evaluate.
+
+### soclever
+
+The course preview shows several ways to present a topic. A complete practice exchange with a wrong answer and a retry would show how the tutor responds.
+
+### AI Code Detector
+
+The maker’s synthetic sample illustrates the report format. The vendor also documents false positives. We do not recommend inferring authorship or misconduct from detection scores.
+
+</details>

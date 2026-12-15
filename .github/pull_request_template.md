@@ -1,31 +1,15 @@
-## Editorial Request
+## What should a reader open?
 
-- Requested layer: Main List / Open Source / Field Evidence / Watchlist / Policy or correction
-- Target users:
-- Education workflow:
-- Role of AI:
+<!-- Give a direct link and point to a specific example, timestamp, figure or line of code. For a correction, describe the error. -->
 
-## Evidence And Disclosure
+## Why this belongs here
 
-- Primary URL:
-- Strongest evidence URL:
-- Evidence owner: Independent / Education organization / Vendor / Open-source maintainers / Product documentation
-- Contributor affiliation:
-- Self-promotion or material relationship: No / Yes, explained above
+<!-- Name the teaching decision, how AI is involved and what this adds to the nearest entry. -->
 
-## Changed Files
+## Source and disclosure
 
-- [ ] `README.md`
-- [ ] `README.zh-CN.md`, if changed by the contributor
-- [ ] `docs/evidence.md`
-- [ ] Curation or contribution policy
+<!-- Who published it? What does it leave unanswered? State your relationship to the project, including any compensation, or write "None". -->
 
-## Review Checklist
-
-- [ ] This supports AI for educational practice, not general AI literacy.
-- [ ] The entry names a concrete workflow, target user, and evidence type.
-- [ ] Vendor-published evidence is labeled and unsupported marketing claims are absent.
-- [ ] I checked for duplicate project entries across workflow sections.
-- [ ] I opened every added or changed external link.
-- [ ] I disclosed my affiliation and material relationships.
-- [ ] I understand that maintainers make the final layer decision and ensure bilingual parity before merge.
+- [ ] I opened the links and checked the [selection criteria](https://github.com/KaynXu/awesome-ai-education/blob/main/docs/criteria.md).
+- [ ] I identified any vendor claims and removed student identifiers.
+- [ ] I updated the relevant language version. Maintainers can complete the translation and review notes.

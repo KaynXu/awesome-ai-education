@@ -1,56 +1,33 @@
-# Curation Criteria
+# What earns a place here?
 
-This repository is a field guide to AI that improves educational practice. It is selective by design.
+A colleague has five minutes before class. What would you open for them, and what should they look at?
 
-## Scope Boundary
+A useful submission answers both questions. A precise failure can teach as much as a success. The [MagicSchool reading audit](evidence.md#magicschool), for instance, earns its place because readers can inspect passages, prompts and judgements about reading level.
 
-In scope means AI supports a concrete workflow in teaching, learning, assessment, feedback, tutoring, curriculum, school operations, governance, or educator development. Education about AI, general prompt training, generic AI directories, and paper-only resources without a practical implementation are out of scope.
+## What we look for
 
-## Editorial Layers
+1. **A specific teaching or learning decision.** What question should a tutor ask next? Which feedback should a teacher change? How would you tell whether a student can solve the next problem alone?
+2. **Something readers can inspect.** Point to the exercise, sample output, recording, classroom account, code or study. Someone without a paid account should be able to see why it matters. A commercial tool can qualify through a public example.
+3. **A reason to choose this example.** Compare it with the closest entry. If the same task is already covered, suggest a sharper example, a different learner population, a useful comparison or a correction.
 
-- Main List: Practical resources with a clear target user, inspectable workflow, stable public URL, and public evidence.
-- Open Source: Education-focused codebases whose license, setup path, maintenance activity, and workflow can be inspected.
-- Field Evidence: Named implementations that show how a resource is used in an education setting.
-- Watchlist: Relevant resources that remain early, weakly evidenced, experimental, or difficult to inspect.
+The main link should take readers as close to the work as possible. Product tours, traffic figures and a list of features rarely answer all three questions. We keep proposals in Issues and do not publish a promotional queue.
 
-Open source is an important independent layer. A GitHub repository is not required for Main List admission.
+## Match the claim to the source
 
-## Main List Requirements
+| Source | What a reader can check | What to watch for |
+| --- | --- | --- |
+| Worked example or demonstration | A particular response and what the learner does next | A selected example can hide common mistakes. |
+| Teacher or school account | How people used it, where and under what constraints | Identify who published the story, especially when it is the vendor. |
+| Study | Who participated, the comparison, the outcome and when it was measured | Separate faster preparation, assisted performance, independent work and retention. |
+| Open-source project | The license, setup, recent maintenance and one concrete learning task | Check key requirements and external services. Code alone says little about learning. |
 
-Every entry must identify the target user, concrete education workflow, role of AI, primary URL, strongest evidence type, and matching evidence record. Popularity, marketing claims, or a large user count are not sufficient. A human maintainer must approve every Main List decision.
+For high-stakes decisions such as grading, pay attention to who can correct a mistake. We leave out answer-filling services, tools that infer misconduct from a score, generic AI directories and courses whose sole subject is how AI works.
 
-## Open Source Requirements
+## Editorial practice
 
-The repository must expose a license, usable setup path, meaningful education workflow, and recent maintenance activity. Self-hosting is recorded only when documentation supports it. Open code makes a project inspectable; it does not prove educational impact.
+- Maker submissions are welcome. State your role, sponsorship, affiliate links and any other material relationship. Link to the disclosure when it matters to the recommendation.
+- A maintainer can accept, narrow, replace or decline a submission. Keep a short reason in the review or [notes](evidence.md). A change in URL, owner, access, evidence or maintenance is a reason to take another look.
+- AI can help with research, translation and editing. State what was inspected. Never describe a demo as a classroom trial or imply a hands-on test that did not happen.
+- Keep the two lists in the same order with the same sources and qualifications. Contributors can start in either language.
 
-## Field Evidence Requirements
-
-A record must name the education setting, participants or scale when public, workflow, role of AI, and source owner. Vendor-published cases are welcome only when labeled `Vendor-reported case study`.
-
-## Watchlist Requirements
-
-A resource must still fit the scope and expose a usable public workflow. The evidence ledger must state what prevents Main List admission and what stronger evidence would change the decision.
-
-## Evidence Labels
-
-- Independent evaluation: A non-vendor source reports methods and findings.
-- Public deployment: A named education organization publicly describes real use.
-- Vendor case study: A named implementation is documented by the vendor.
-- Open source review: Code, license, setup, activity, and workflow are inspectable.
-- Product documentation: The workflow is supported by official documentation only.
-
-Labels describe source type. They are not grades, rankings, or endorsements. Product documentation alone normally belongs in Watchlist unless the workflow is unusually inspectable and the editorial note explains the exception.
-
-## Conflicts Of Interest
-
-Submitters must disclose employment, investment, sponsorship, client work, affiliate relationships, or other material connections. Self-submission is allowed, but disclosure never guarantees inclusion.
-
-## Review, Movement, And Removal
-
-Maintainers recheck entries when links break, products change scope, evidence is withdrawn, projects are archived, licenses disappear, or conflicts are discovered. The response may be a correction, move to Watchlist, promotion after stronger evidence, or removal. Removing a weak entry is as valuable as adding a strong one.
-
-AI may help discover candidates, gather sources, and draft text. It may not approve an entry or make the final layer decision.
-
-## Bilingual Merge Policy
-
-Contributors may submit in English only. Maintainers are responsible for matching structure, order, scope, and editorial decisions in `README.md` and `README.zh-CN.md` before merge.
+[Suggest a resource](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml) · [Report a classroom example](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml) · [Back to the list](../README.md)
