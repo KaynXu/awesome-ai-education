@@ -23,9 +23,12 @@ The main link should take readers as close to the work as possible. Product tour
 
 For high-stakes decisions such as grading, pay attention to who can correct a mistake. We leave out answer-filling services, tools that infer misconduct from a score, generic AI directories and courses whose sole subject is how AI works.
 
+## Conflicts of interest
+
+Maker submissions are welcome. State your role, sponsorship, affiliate links and any other material relationship. Link to the disclosure when it matters to the recommendation.
+
 ## Editorial practice
 
-- Maker submissions are welcome. State your role, sponsorship, affiliate links and any other material relationship. Link to the disclosure when it matters to the recommendation.
 - A maintainer can accept, narrow, replace or decline a submission. Keep a short reason in the review or [notes](evidence.md). A change in URL, owner, access, evidence or maintenance is a reason to take another look.
 - AI can help with research, translation and editing. State what was inspected. Never describe a demo as a classroom trial or imply a hands-on test that did not happen.
 - Keep the two lists in the same order with the same sources and qualifications. Contributors can start in either language.

@@ -12,6 +12,16 @@ Show us one thing you would put in front of a teacher or learner. A short submis
 
 This tells the reader where to look and what to do there. Say who made the example, what requires a login or payment, and how you are connected to the project. Use public or fictional examples and leave out identifiable student work.
 
+## Review a submission
+
+Anyone can help with an [open issue](https://github.com/KaynXu/awesome-ai-education/issues) or [pull request](https://github.com/KaynXu/awesome-ai-education/pulls). Pick one from someone else, try the example and leave a comment in the thread. Say where you looked, what you found and what you would change. Disclose any connection to the project.
+
+> I checked [the essay scores](docs/evidence.md#rate-my-essay). Two essays on the same prompt got 70 from the grader, yet their human scores were four points apart. I’d link the table so teachers can check the disagreement before relying on the score.
+
+Comments in either language are welcome. A maintainer handles the merge.
+
+也欢迎直接参与评审。挑一条别人的投稿，试一遍例题或核对原文，在原帖写下你查了哪一处、发现了什么、建议怎样改。如果与项目有关，请说明关系。
+
 ## Pull requests
 
 Read the [selection criteria](docs/criteria.md) and check the list for a similar entry. Use the closest existing section and keep the project link first.
