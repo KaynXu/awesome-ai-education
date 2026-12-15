@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Reviewed 14 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Reviewed 14 December 2026. Added ClassMate AI, Rate My Essay and AI University on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
 ## Lesson planning
 
@@ -17,6 +17,12 @@ The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Y
 ### MagicSchool
 
 Read the passage about patterns in motion in [Dojo’s audit](https://ourdojo.org/publications/magicschool-evaluation). Where would a reader need to stop and unpack a sentence? The [data](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv) include the prompts, generated texts and reasons for each judgement. An automated evaluator rated the passages. The researchers did not test third graders’ comprehension.
+
+### ClassMate AI
+
+[Vendor’s editing notes](https://classmateai.net/blog/adapt-reading-level-grade-6-to-grade-3) · [Reading pack (PDF)](https://classmateai.net/resources/ClassMate_AI_Reading_Sample.pdf) · [Founder submission](https://github.com/KaynXu/awesome-ai-education/issues/11)
+
+Cover page 4 and try question 2 on page 1. Can a pupil name both things clouds can hold using just this passage? The editors say the initial AI rewrite omitted ice crystals even though an answer still mentioned them. The published pack includes the correction. The grade labels describe the intended readers, with no independent measure of reading difficulty.
 
 ## Tutoring
 
@@ -46,6 +52,14 @@ The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/248389080
 
 [Section 6.4](https://arxiv.org/html/2602.16820v2#S6.SS4) documents why teaching assistants accepted, edited or dismissed comments. In the [economics course trial](https://arxiv.org/abs/2602.16820), students revised their essays after a teaching assistant reviewed the feedback. The study did not test sending generated comments straight to students.
 
+### Rate My Essay
+
+[Scoring method](https://ratemyessay.org/grading-accuracy) · [Scores and CSV](https://ratemyessay.org/grading-accuracy/data) · [Operator submission](https://github.com/KaynXu/awesome-ai-education/issues/30)
+
+Find `7526E274A25D` and `ED969486C983` in the vendor’s 5 December 2026 table. Both essays address summer projects. The grader gave both 70/100, which the vendor converts to 4/6. The human scores were 2/6 and 6/6. What would you want to read before giving either writer feedback?
+
+Recounting the 102 rows gives 55 exact matches and 98 within one point. The vendor set the conversion bands on an earlier run of the same essays. These counts check the published arithmetic. Performance on new prompts and the usefulness of the feedback for revision remain open questions.
+
 ### Curipod
 
 In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual), look for the screenshot of feedback on student writing. The opportunity to revise before the class ends is the useful detail. The vendor’s account cannot isolate the software’s effect on test scores.
@@ -56,13 +70,21 @@ In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studie
 
 ## Open source
 
-All five projects publish source, setup instructions and an example or study. License labels refer to the code. Recorded lessons, content libraries and external model services can have separate terms.
+These projects publish source, setup instructions and an example or study. License labels refer to the code. Recorded lessons, content libraries and external model services can have separate terms.
 
 ### OATutor
 
 [MIT · code](https://github.com/CAHLR/OATutor) · [Study materials](https://github.com/CAHLR/OATutor-GPT-Study) · [Published experiment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)
 
 The base system estimates mastery from a learner’s answers. The experiment compared different sources of hints. The authors report that many generated hints initially failed their quality checks. Check the authors’ method of sampling several responses to detect errors.
+
+### AI University
+
+[MIT · code](https://github.com/b1n9ui/ai-university) · [Interactive diagram](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual) · [English text](https://b1n9ui.github.io/ai-university/en/books/calculus-1/limit-intuition/) · [中文课文](https://b1n9ui.github.io/ai-university/books/calculus-1/limit-intuition/) · [Owner submission](https://github.com/KaynXu/awesome-ai-education/issues/17)
+
+In Calculus I, §2.1, set the distance from 1 to 0.01. The two readings are 1.99 and 2.01. Switch to the jump and set the distance again. The readings stay at 1 and 3. Ask why the readings approach the same number in only one graph, then check the algebra.
+
+AI generated the text before publication. The diagrams calculate locally without a model or sign-in. The project separates the MIT site code from the CC0 original text and says the lessons have not had individual human review. We checked this example only.
 
 ### Whiteboard AI Tutor
 
