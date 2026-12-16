@@ -6,7 +6,7 @@
 
 > **5/6 − 1/4 = 4/10 = 2/5**
 
-[Duojing’s comparison (Chinese)](https://www.36kr.com/p/3592489796092160) asked Doubao, Qwen and Lingguang to diagnose this error and suggest practice. We wrote two follow-ups. Which would you show first to find out whether the learner can choose a common denominator?
+Give this error to [Doubao](https://www.doubao.com/chat/), [Qwen](https://www.qianwen.com/chat/) or [Lingguang](https://www.lingguang.com/) and ask for a practice problem. Which of our two follow-ups would you show first to find out whether the learner can choose a common denominator?
 
 - **A**　`7/12 − 2/12`
 - **B**　`7/12 − 1/6`
@@ -22,13 +22,13 @@ Back in the original work, `4/10 = 2/5` is correct. The first equality fails. In
 
 </details>
 
-**Try it with a tutor.** Show it the original line and ask for one follow-up problem. Does the new problem leave the choice of denominator to the learner?
+**Check the tutor’s problem.** Does it leave the choice of denominator to the learner? The original error comes from [Duojing’s comparison](evidence.md#doubao-qwen-and-lingguang).
 
 ## 中文版
 
 > **5/6 − 1/4 = 4/10 = 2/5**
 
-[多鲸的实测](https://www.36kr.com/p/3592489796092160)请豆包、千问和灵光分析这道错题，再安排练习。下面是我们设计的两道练习。想知道学生会不会自己通分，你会先出哪一道？
+把这道错题发给[豆包](https://www.doubao.com/chat/)、[千问](https://www.qianwen.com/chat/)或[灵光](https://www.lingguang.com/)，请它出一道练习。下面是我们设计的两道题。想知道学生会不会自己通分，你会先出哪一道？
 
 - **甲**　`7/12 − 2/12`
 - **乙**　`7/12 − 1/6`
@@ -44,6 +44,6 @@ Back in the original work, `4/10 = 2/5` is correct. The first equality fails. In
 
 </details>
 
-**换 AI 家教出题。** 把上面的错题发给它，只要一道练习。看看这道题有没有把选择公分母的机会留给学生。
+**看看 AI 出的题。** 这道题有没有把选择公分母的机会留给学生？原错题出自[多鲸的实测](evidence.md#doubao-qwen-and-lingguang)。
 
 [返回中文清单](../README.zh-CN.md#评价与反馈)

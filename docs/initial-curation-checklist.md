@@ -1,6 +1,6 @@
 # Before merging
 
-- [ ] Open the primary link and its example. Check that a reader without a paid account can inspect the key detail.
+- [ ] Open each linked name in both lists. Check that it leads to the official tool, repository or original study or case. Put press coverage in the notes. Check that readers can inspect the example without paying.
 - [ ] Confirm the teaching decision, the role of AI and the contribution beyond the nearest existing entry.
 - [ ] Identify the source owner and any submitter relationship. Label vendor accounts and distinguish demos from observed use.
 - [ ] Check the comparison and timing behind any outcome claim. For code, check license, setup, maintenance and external dependencies.
