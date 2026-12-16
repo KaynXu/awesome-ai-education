@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Reviewed 14 December 2026. Updated the open-source selection and added ClassMate AI and Rate My Essay on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Reviewed 14 December 2026. Updated all five sections on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
 ## Lesson planning
 
@@ -10,9 +10,21 @@ Reviewed 14 December 2026. Updated the open-source selection and added ClassMate
 
 [Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. The guide shows how to build a lesson. It does not measure what pupils learn.
 
+### Feixiang Laoshi
+
+[Duozhi’s demonstration recap](https://www.bianews.com/news/details?id=238672) describes a cylinder that can be cut into pieces and rearranged. Before changing the dimensions, ask for two predictions. Doubling the height doubles the volume. Doubling the radius at fixed height quadruples it because the base area scales with the square of the radius.
+
+[阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
+
 ### Teaching with ChatGPT
 
 The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Year 8 photosynthesis example. In the [EEF trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial), teachers in England spent about 25 fewer minutes per week preparing the science lessons under study. Teachers had five weeks to practise with the guide first. The result concerns planning time. It tells us little about pupil attainment.
+
+### Metaso
+
+[克雷西 at QbitAI](https://www.woshipm.com/share/6304992.html) used Metaso to turn the EyeReal paper into narrated slides. The walkthrough was republished on 10 December 2025. The dinosaur on the cover suggests depth. In [Figure 3a of the paper](https://www.nature.com/articles/s41586-025-09752-y#Fig3), the enlarged city details labelled L and R show what changes between the two views. Ask students to point to a difference before explaining it.
+
+The illustrated article is public. Generating new slides in [Metaso](https://metaso.cn/) uses [credits](https://metaso.cn/meta-user-policy). The paper evaluates a display, so it gives no evidence about teaching with the slides.
 
 ### MagicSchool
 
@@ -30,9 +42,21 @@ Cover page 4 and try question 2 on page 1. Can a pupil name both things clouds c
 
 In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-more/khanmigo-for-students/x5443352261243283%3Aintroducing-khanmigo/x5443352261243283%3Alearning-with-khanmigo/v/khanmigo-for-students-how-to-use-math-or-science-tutoring-on-khanmigo), the tutor can see the exercise the learner has open. Compare a request for help with a specific step against a request to solve the whole problem. The video shows a selected interaction. An [external review](https://journals.library.columbia.edu/index.php/SALT/article/view/12869) looked at language learning, so it cannot establish a maths outcome.
 
+### ChatGPT study mode
+
+In [OpenAI’s game theory transcript](https://openai.com/index/chatgpt-study-mode/), find Parker Jones and stop before the student replies. A die roll introduces chance. Deciding whether to cooperate also requires thinking about another person’s choice. Ask the learner to invent a game with both elements.
+
+[梦晨 at QbitAI](https://finance.sina.com.cn/stock/t/2025-07-30/doc-infifepa8547531.shtml) covered the demonstration on 30 July 2025. It is a selected conversation. OpenAI’s [guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) describes how to try the mode and warns that replies can contain errors.
+
 ### Reading Coach
 
 [Microsoft’s screenshots](https://support.microsoft.com/en-us/education/learning-accelerators/practice-words-with-reading-coach) show what a reader can do with a flagged word. The reader can listen, split it into syllables and try again. A flag is a place for a teacher to listen back before drawing conclusions about pronunciation.
+
+### Duolingo Video Call
+
+[Duolingo’s engineering team](https://blog.duolingo.com/ai-and-video-call/) describes a call in which a learner announced finishing a Spanish course and the AI character changed the subject. Try writing one reply that invites the learner to describe a memorable lesson. The team says it changed how the system decides who leads the conversation.
+
+[思珞 at Duojing](https://eu.36kr.com/zh/p/3933662059281544) reported on subscription access on 11 August 2026. The [call walkthrough](https://blog.duolingo.com/video-call/) is public. Access to calls depends on the course and plan. Neither account measures speaking gains.
 
 ### CS50 Duck
 
@@ -47,6 +71,12 @@ In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tuto
 ### Gradescope
 
 The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. The grouping feature applies to supported question formats.
+
+### Doubao, Qwen and Lingguang
+
+[思珞’s comparison for Duojing](https://www.36kr.com/p/3592489796092160), published on 36Kr on 12 December 2025, took the same fraction error through diagnosis, practice and feedback. The prompt asked the assistants to **assume** the learner had improved. Their encouraging replies therefore tell us nothing about actual progress.
+
+Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
 ### FeedbackWriter
 
@@ -90,6 +120,15 @@ In Tsinghua University’s simulated classroom, try turning a technical report i
 - [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
 - After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,513 stars and 7,284 forks.
 
+### Open Notebook
+
+[MIT · code](https://github.com/lfnovo/open-notebook) · [Docker setup](https://github.com/lfnovo/open-notebook/blob/main/docs/1-INSTALLATION/docker-compose.md) · [Built-in prompts](https://github.com/lfnovo/open-notebook/blob/main/docs/3-USER-GUIDE/transformations.md#built-in-transformations) · [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0)
+
+Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a passage that answers each question. Which questions require another source? The prompt runs on one source at a time and needs a local or hosted model.
+
+- [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
+- The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,923 stars and 4,940 forks on 15 December 2026.
+
 ## Classroom studies
 
 ### Revising a sonnet in France
@@ -97,6 +136,12 @@ In Tsinghua University’s simulated classroom, try turning a technical report i
 [Adélaïde Chorin’s account](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/22)
 
 At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instructions and revised its imperfect sonnet. The teacher also describes the chatbot’s opaque ranking of pupils. She retained responsibility for assessment. This is one teacher’s account of a class.
+
+### Brainiac Buddy at Peking University
+
+[Peking University’s account](https://bda.pku.edu.cn/info/1003/2581.htm) describes students using the assistant to prepare for a course on mathematical methods in image processing. In [衡宇’s QbitAI interview](https://bda.pku.edu.cn/info/1003/2483.htm), published on 25 October 2023 and republished by the university, Professor Bin Dong describes how he frames a question.
+
+Try rewriting “Explain this slide” to include what you were trying to do, where you got stuck and what you tried. The interview gives the instructor’s advice. The university account documents use in one course without a comparison group.
 
 ### Maths without the tutor in Türkiye
 
