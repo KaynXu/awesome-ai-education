@@ -28,7 +28,7 @@ Comments in either language are welcome. A maintainer handles the merge.
 
 ## Pull requests
 
-Read the [selection criteria](docs/criteria.md) and check the list for a similar entry. Use the closest existing section and keep the project link first.
+Read the [selection criteria](docs/criteria.md) and check the list for a similar entry. Choose the closest section. Link each tool’s name to the official product or repository. For studies and classroom accounts, link the original paper or lesson. Put media coverage in the review notes.
 
 ```md
 - [**Name**](https://example.org/) - Describe one task and link to the [worked example](https://example.org/lesson).
@@ -38,4 +38,4 @@ Keep the explanation short. Put study details, access requirements and limitatio
 
 Run `npx --yes awesome-lint README.md` to check the English list. Reviewers also [check the links and both languages](docs/initial-curation-checklist.md).
 
-欢迎用中文投稿。请附上可以直接打开的例题、课堂记录、演示、代码或研究，指出具体看哪一处、能学到什么，并说明你与项目的关系。只提交中文也可以。
+欢迎用中文投稿。项目名链接官网、应用或代码仓库，媒体报道放在评审笔记里。请附上可以直接打开的例题、课堂记录、演示、代码或研究，指出具体看哪一处、能学到什么，并说明你与项目的关系。只提交中文也可以。

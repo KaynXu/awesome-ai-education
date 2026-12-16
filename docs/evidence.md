@@ -12,6 +12,8 @@ Reviewed 14 December 2026. Updated all five sections on 15 December 2026. These 
 
 ### Feixiang Laoshi
 
+[飞象老师 · Open the lesson builder](https://www.feixianglaoshi.com/)
+
 [Duozhi’s demonstration recap](https://www.bianews.com/news/details?id=238672) describes a cylinder that can be cut into pieces and rearranged. Before changing the dimensions, ask for two predictions. Doubling the height doubles the volume. Doubling the radius at fixed height quadruples it because the base area scales with the square of the radius.
 
 [阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
@@ -74,11 +76,15 @@ The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/248389080
 
 ### Doubao, Qwen and Lingguang
 
+[豆包 · Doubao](https://www.doubao.com/chat/) · [千问 · Qwen](https://www.qianwen.com/chat/) · [灵光 · Lingguang](https://www.lingguang.com/)
+
 [思珞’s comparison for Duojing](https://www.36kr.com/p/3592489796092160), published on 36Kr on 12 December 2025, took the same fraction error through diagnosis, practice and feedback. The prompt asked the assistants to **assume** the learner had improved. Their encouraging replies therefore tell us nothing about actual progress.
 
 Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
 ### FeedbackWriter
+
+We could verify the study and its examples but could not confirm a public app for this research tool.
 
 [Section 6.4](https://arxiv.org/html/2602.16820v2#S6.SS4) documents why teaching assistants accepted, edited or dismissed comments. In the [economics course trial](https://arxiv.org/abs/2602.16820), students revised their essays after a teaching assistant reviewed the feedback. The study did not test sending generated comments straight to students.
 
@@ -139,6 +145,8 @@ At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instr
 
 ### Brainiac Buddy at Peking University
 
+[北大问学](https://ask.pku.edu.cn/) is [restricted to Peking University teachers and students](https://hdipp.pku.edu.cn/sjzy/szpt/bdwxpt.htm). The university [built the platform around Brainiac Buddy](https://hdipp.pku.edu.cn/info/1277/2384.htm).
+
 [Peking University’s account](https://bda.pku.edu.cn/info/1003/2581.htm) describes students using the assistant to prepare for a course on mathematical methods in image processing. In [衡宇’s QbitAI interview](https://bda.pku.edu.cn/info/1003/2483.htm), published on 25 October 2023 and republished by the university, Professor Bin Dong describes how he frames a question.
 
 Try rewriting “Explain this slide” to include what you were trying to do, where you got stuck and what you tried. The interview gives the instructor’s advice. The university account documents use in one course without a comparison group.
@@ -151,7 +159,7 @@ Compare the practice results with the unaided exam. Students using the general c
 
 ### After-school English in Nigeria
 
-[World Bank account of the Edo State trial](https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-)
+[World Bank working paper](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099548105192529324) · [Full text (PDF)](https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf) · [World Bank account of the Edo State trial](https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-)
 
 Students attended two sessions a week for six weeks. Teachers introduced a curriculum topic, guided the conversation and helped pupils spot errors. The programme improved assessed performance, but the design cannot separate the contribution of the chatbot from the extra time, peer interaction and teaching.
 
