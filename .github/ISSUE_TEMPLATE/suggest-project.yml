@@ -33,7 +33,10 @@ body:
     id: contribution
     attributes:
       label: What does this add?
-      description: Compare it with the closest existing entry. Include any login, payment, language or model requirements.
+      description: |
+        Compare it with the closest existing entry. Include any login, payment, language or model requirements.
+        For open-source projects, link a bylined independent article and a recent fix or release. Describe community interest or outside use.
+        推荐开源项目时，请附上独立媒体署名报道、近期修复或版本链接，并说明社区关注或使用情况。
     validations:
       required: true
   - type: textarea

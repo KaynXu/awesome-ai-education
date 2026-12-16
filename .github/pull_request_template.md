@@ -10,6 +10,8 @@
 
 <!-- Who published it? What does it leave unanswered? State your relationship to the project, including any compensation, or write "None". -->
 
+<!-- For open-source projects, link a bylined independent article and a recent fix or release. Describe community interest or outside use. -->
+
 - [ ] I opened the links and checked the [selection criteria](https://github.com/KaynXu/awesome-ai-education/blob/main/docs/criteria.md).
 - [ ] I identified any vendor claims and removed student identifiers.
 - [ ] I updated the relevant language version. Maintainers can complete the translation and review notes.

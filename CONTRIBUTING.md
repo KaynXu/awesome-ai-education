@@ -8,9 +8,13 @@ Show us one thing you would put in front of a teacher or learner. A short submis
 
 ## A good submission
 
-> In this [Mandarin lesson](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air), skip to 01:05. The speaker switches from pavement temperature to air temperature. Ask a learner which reading belongs in their summary and how they checked it.
+> In [DeepTutor’s reading guide](https://deeptutor.info/manual/university/course-reading/), select one step in a proof. Ask the tutor which assumption the author used, then follow the citation. Can you explain the step without looking at the tutor’s answer?
 
 This tells the reader where to look and what to do there. Say who made the example, what requires a login or payment, and how you are connected to the project. Use public or fictional examples and leave out identifiable student work.
+
+For an [open-source project](docs/criteria.md#open-source-projects), include a bylined independent article about it, a sign of community interest and a link to a recent fix or release. For example, [unwire.hk covered DeepTutor’s PDF lessons](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/), and [a later update](https://github.com/HKUDS/DeepTutor/pull/3405) made it easier to check a citation in chat.
+
+推荐开源项目时，请附上独立媒体具体介绍该项目的署名报道、社区关注或实际使用的例子，以及近期版本或修复记录。[查看开源项目收录标准](docs/criteria.md#open-source-projects)。
 
 ## Review a submission
 
