@@ -52,12 +52,10 @@
 
 ## Open Source
 
-- [**OATutor**](https://github.com/CAHLR/OATutor) - Explore adaptive maths practice and [compare AI hints with tutor-written hints](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013).
-- [**AI University**](https://github.com/b1n9ui/ai-university) - Does a missing point rule out a limit? Switch between [a hole and a jump](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual) in an AI-authored calculus lesson.
-- [**Whiteboard AI Tutor**](https://github.com/molly554/whiteboard-ai-tutor) - [Replay two explanations](https://molly554.github.io/whiteboard-ai-tutor/compare.html) of the same problem side by side, one pen stroke at a time.
-- [**LearnNote**](https://github.com/hurry060215-tech/learnnote-assistant) - Jump to [01:05 in a Mandarin lesson](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air) to check what was 8°C cooler in the shade.
-- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - Build a [simulated class](https://open.maic.chat/) from a document, complete with slides and a whiteboard.
-- [**Shiori**](https://github.com/kaorii-ako/Shiori-v1) - Turn notes into flashcards and schedule reviews. [Explore the demo](https://shiori-v1.vercel.app/demo) without a key.
+- [**DeepTutor**](https://github.com/HKUDS/DeepTutor) - Select a line in a proof and ask HKU’s AI tutor which assumption it uses. [Check the cited page](https://deeptutor.info/manual/university/course-reading/), hide the answer and explain the step yourself. [unwire.hk coverage (Chinese)](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/).
+- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - Turn a technical report into a beginner lesson in [Tsinghua’s simulated classroom](https://open.maic.chat/). Follow [QbitAI’s walkthrough (Chinese)](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml) to simplify the outline before generating slides and a quiz.
+
+[Releases, media coverage and review notes](docs/evidence.md#open-source)
 
 <a name="field-evidence"></a>
 

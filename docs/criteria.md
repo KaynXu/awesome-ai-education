@@ -12,6 +12,18 @@ A useful submission answers both questions. A precise failure can teach as much 
 
 The main link should take readers as close to the work as possible. Product tours, traffic figures and a list of features rarely answer all three questions. We keep proposals in Issues and do not publish a promotional queue.
 
+## Open-source projects
+
+For the [Open Source section](../README.md#open-source), start with one teaching task a reader can inspect. Check the license, setup instructions and any required models or external services. Then look for three things together.
+
+- **Independent reporting** by a named journalist or editor. Link a story that explains the project or shows it in use. A passing mention, a directory listing, a sponsored tutorial or a team announcement is insufficient. Trace republications to the original outlet and count a story once.
+- **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md#open-source). There is no minimum star count.
+- **Ongoing maintenance** that matters to users. Open a recent release or a change on the default branch and describe what it fixed. A new push date can reflect a README edit.
+
+Link the example and the article from both lists. Record the author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
+
+开源项目要有可核对的教学示例、许可证和运行说明。首页优先介绍有独立媒体署名报道、社区关注和持续维护的项目。报道要具体介绍项目，转载只算一次。结合外部贡献、实际使用和 Star、Fork 数判断关注度，不设星数门槛。打开版本记录或默认分支的改动，看看最近解决了什么问题。媒体报道和社区热度都不能证明学习效果。
+
 ## Match the claim to the source
 
 | Source | What a reader can check | What to watch for |

@@ -52,12 +52,10 @@
 
 ## 开源项目
 
-- [**OATutor**](https://github.com/CAHLR/OATutor) - 探索自适应数学练习，比较[AI 和真人导师编写的提示](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)。
-- [**AI University**](https://github.com/b1n9ui/ai-university) - 函数在某点没有定义，极限还存在吗？在 AI 编写的微积分课里[比较两幅图](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual)，看看从两侧靠近时，函数值会不会趋向同一个数。
-- [**Whiteboard AI Tutor**](https://github.com/molly554/whiteboard-ai-tutor) - 把同一道题的[两段白板讲解](https://molly554.github.io/whiteboard-ai-tutor/compare.html)并排回放，逐笔比较解题思路。
-- [**LearnNote**](https://github.com/hurry060215-tech/learnnote-assistant) - 跳到[中文示例课的 01:05](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air)，核对树荫下低了 8°C 的究竟是路面温度还是气温。
-- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - 用一份材料生成带有课件和白板的[模拟课堂](https://open.maic.chat/)。
-- [**Shiori**](https://github.com/kaorii-ako/Shiori-v1) - 把笔记变成记忆卡片，安排间隔复习。[直接试用演示版](https://shiori-v1.vercel.app/demo)
+- [**DeepTutor**](https://github.com/HKUDS/DeepTutor) - 在香港大学 HKUDS 的 AI 家教里选中一行推导，问它用到了哪个假设。[翻到它引用的那一页](https://deeptutor.info/manual/university/course-reading/)，遮住回答，自己推一遍。[unwire.hk 报道](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/)
+- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - 用清华大学的[模拟课堂](https://open.maic.chat/)把技术报告讲给初学者听。跟着[量子位的示例](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml)，先精简大纲，再生成课件和测验。
+
+[查看版本、媒体报道和评审记录](docs/evidence.md#open-source)
 
 <a name="实践证据"></a>
 

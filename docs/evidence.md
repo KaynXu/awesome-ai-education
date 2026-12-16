@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Reviewed 14 December 2026. Added ClassMate AI, Rate My Essay and AI University on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Reviewed 14 December 2026. Updated the open-source selection and added ClassMate AI and Rate My Essay on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
 ## Lesson planning
 
@@ -70,45 +70,25 @@ In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studie
 
 ## Open source
 
-These projects publish source, setup instructions and an example or study. License labels refer to the code. Recorded lessons, content libraries and external model services can have separate terms.
+Reviewed 15 December 2026. Star and fork counts below are a snapshot of GitHub interest. The articles describe the software. We checked the linked guides, release notes and changes to the code. We did not deploy these systems or measure student learning. Licenses cover the code. Model services and course materials may have separate terms.
 
-### OATutor
+### DeepTutor
 
-[MIT · code](https://github.com/CAHLR/OATutor) · [Study materials](https://github.com/CAHLR/OATutor-GPT-Study) · [Published experiment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)
+[Apache 2.0 · code and setup](https://github.com/HKUDS/DeepTutor) · [Reading for class](https://deeptutor.info/manual/university/course-reading/) · [v1.7.7](https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7)
 
-The base system estimates mastery from a learner’s answers. The experiment compared different sources of hints. The authors report that many generated hints initially failed their quality checks. Check the authors’ method of sampling several responses to detect errors.
+The HKUDS team at the University of Hong Kong built a tutor that can refer back to a lecture PDF. Select a step in a proof, ask which assumption it uses and check the cited page. Does the author actually state that assumption there? Self-hosting requires a configured model provider.
 
-### AI University
-
-[MIT · code](https://github.com/b1n9ui/ai-university) · [Interactive diagram](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual) · [English text](https://b1n9ui.github.io/ai-university/en/books/calculus-1/limit-intuition/) · [中文课文](https://b1n9ui.github.io/ai-university/books/calculus-1/limit-intuition/) · [Owner submission](https://github.com/KaynXu/awesome-ai-education/issues/17)
-
-In Calculus I, §2.1, set the distance from 1 to 0.01. The two readings are 1.99 and 2.01. Switch to the jump and set the distance again. The readings stay at 1 and 3. Ask why the readings approach the same number in only one graph, then check the algebra.
-
-AI generated the text before publication. The diagrams calculate locally without a model or sign-in. The project separates the MIT site code from the CC0 original text and says the lessons have not had individual human review. We checked this example only.
-
-### Whiteboard AI Tutor
-
-[MIT · code](https://github.com/molly554/whiteboard-ai-tutor) · [Side-by-side player](https://molly554.github.io/whiteboard-ai-tutor/compare.html) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/25)
-
-Replay the same question twice and pause where a model changes the drawing. The player uses recorded lessons. Generating new ones requires a model API key. The maintainers judged the boards, without measuring student learning.
-
-### LearnNote
-
-[Apache 2.0 · code](https://github.com/hurry060215-tech/learnnote-assistant) · [Sample lesson in Chinese](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air) · [Developer submission](https://github.com/KaynXu/awesome-ai-education/issues/16)
-
-The pavement temperatures differ by 8°C across two locations. The air temperatures differ by only 1°C. At 01:05 the speaker changes what is being measured. The fixed example illustrates how to check a summary against its source. Remote model use can send lesson content off the device.
+- [OSCHINA](https://www.oschina.net/news/393206) covered the launch on 30 December 2025. [Vin in unwire.hk](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/) described PDF tutoring and practice questions on 10 April 2026.
+- The 13 December release lets readers [open a cited PDF beside the chat](https://github.com/HKUDS/DeepTutor/pull/3405) without losing their place. The repository had 67,681 stars and 8,173 forks.
 
 ### OpenMAIC
 
-[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/)
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.6.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)
 
-Start with a short document and compare a generated quiz question against its source. The teacher and classmates in the simulation are agents. Their answers cannot tell you what real students understood. Generating a class requires a configured model.
+In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
 
-### Shiori
-
-[MIT · code](https://github.com/kaorii-ako/Shiori-v1) · [Demo](https://shiori-v1.vercel.app/demo) · [Original contribution](https://github.com/KaynXu/awesome-ai-education/pull/3)
-
-The demo lets readers inspect the study planner without providing a key. For a self-hosted setup, the project documents Supabase and a model key for AI features. Review a generated flashcard against the source note before scheduling it for repetition.
+- [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
+- After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,513 stars and 7,284 forks.
 
 ## Classroom studies
 
@@ -140,8 +120,52 @@ The two topics were surface tension and fluid flow. Students tried different tea
 
 The [previous evidence ledger](https://github.com/KaynXu/awesome-ai-education/blob/3044598b0f0356473350f57d08155bba82535bfe/docs/evidence.md) preserves the original sources, dates and disclosures. The list used to publish a watchlist. New proposals now stay in [Issues](https://github.com/KaynXu/awesome-ai-education/issues) until the public material justifies a recommendation.
 
+On 15 December 2026 we moved five projects here after [reviewing their coverage, community interest and maintenance](criteria.md#open-source-projects). Their examples and contributor credits remain available below.
+
+### OATutor
+
+[MIT · code](https://github.com/CAHLR/OATutor) · [Study materials](https://github.com/CAHLR/OATutor-GPT-Study) · [Published experiment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)
+
+The base system estimates mastery from a learner’s answers. The experiment compared different sources of hints. The authors report that many generated hints initially failed their quality checks. Check the authors’ method of sampling several responses to detect errors.
+
+[UC Berkeley](https://ai.berkeley.edu/tools-training/ai-use-case-library/adaptive-tutoring-chemistry-education) documents a chemistry use case. The maths experiment recruited adults on Mechanical Turk. [Brooke Schultz in Education Week](https://www.edweek.org/technology/the-new-teachers-aides-ai-tutors/2025/02) mentions OATutor briefly in a wider story on AI tutors. The [November change to mastery scoring](https://github.com/CAHLR/OATutor/commit/376c67560c6f965d6be15a39f57de12a7ea35e89) shows continued work. We kept the research here because the article gives little detail on the project itself.
+
+### AI University
+
+[MIT · code](https://github.com/b1n9ui/ai-university) · [Interactive diagram](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual) · [English text](https://b1n9ui.github.io/ai-university/en/books/calculus-1/limit-intuition/) · [中文课文](https://b1n9ui.github.io/ai-university/books/calculus-1/limit-intuition/) · [Owner submission](https://github.com/KaynXu/awesome-ai-education/issues/17)
+
+In Calculus I, §2.1, set the distance from 1 to 0.01. The two readings are 1.99 and 2.01. Switch to the jump and set the distance again. The readings stay at 1 and 3. Ask why the readings approach the same number in only one graph, then check the algebra.
+
+AI generated the text before publication. The diagrams calculate locally without a model or sign-in. The project separates the MIT site code from the CC0 original text and says the lessons have not had individual human review. We checked this example only.
+
+The [27 October calculus update](https://github.com/b1n9ui/ai-university/commit/6777837dbd46ac8ee6476ea77ea6385dbc8d59f6) improved the lessons. We found little evidence of use beyond the project and no independent reporting on the lessons.
+
+### Whiteboard AI Tutor
+
+[MIT · code](https://github.com/molly554/whiteboard-ai-tutor) · [Side-by-side player](https://molly554.github.io/whiteboard-ai-tutor/compare.html) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/25)
+
+Replay the same question twice and pause where a model changes the drawing. The player uses recorded lessons. Generating new ones requires a model API key. The maintainers judged the boards, without measuring student learning.
+
+The [14 December gallery fix](https://github.com/molly554/whiteboard-ai-tutor/commit/485b35f024f59acfc864dae867b792b946861e95) and 619 stars show maintenance and community interest. We found the team’s own comparisons and directory listings, but no independent report on the project.
+
+### LearnNote
+
+[Apache 2.0 · code](https://github.com/hurry060215-tech/learnnote-assistant) · [Sample lesson in Chinese](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air) · [Developer submission](https://github.com/KaynXu/awesome-ai-education/issues/16)
+
+The pavement temperatures differ by 8°C across two locations. The air temperatures differ by only 1°C. At 01:05 the speaker changes what is being measured. The fixed example illustrates how to check a summary against its source. Remote model use can send lesson content off the device.
+
+[Version 0.2.24](https://github.com/hurry060215-tech/learnnote-assistant/commit/4b03b45c816d1b4b5ba27cb22ca8f1e49cf3a4e2) added practice linked to source material on 14 December. We could verify active development, but found little evidence of wider use or independent coverage.
+
+### Shiori
+
+[MIT · code](https://github.com/kaorii-ako/Shiori-v1) · [Demo](https://shiori-v1.vercel.app/demo) · [Original contribution](https://github.com/KaynXu/awesome-ai-education/pull/3)
+
+The demo lets readers inspect the study planner without providing a key. For a self-hosted setup, the project documents Supabase and a model key for AI features. Review a generated flashcard against the source note before scheduling it for repetition.
+
+The [last change on the default branch](https://github.com/kaorii-ako/Shiori-v1/commit/ccf7f3b7a1bfaec1c0102d24ac7174c762224283) was a due-date fix on 25 July. We could not verify more recent maintenance or independent coverage.
+
 <details>
-<summary>Why earlier entries moved off the front page</summary>
+<summary>Other earlier reviews</summary>
 
 ### Eduaide
 
@@ -161,7 +185,7 @@ The research summaries cover writing pedagogy more broadly than the current AI f
 
 ### CENTURY Tech
 
-The study is useful for a specific adoption question. OATutor gives readers a closer look at the adaptive model and the hint materials.
+The study is useful for a specific adoption question. [OATutor](#oatutor) gives readers a closer look at the adaptive model and the hint materials.
 
 ### Flint
 
