@@ -26,7 +26,7 @@
 
 ## 备课
 
-- [**Aila**](https://labs.thenational.academy/) - 围绕同一个易错点，设计一道课前题和一道课后题。[Oak 示例（PDF）](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf)
+- [**Aila**](https://labs.thenational.academy/) - 参照 [Oak 示例（PDF）](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf) 设计一道课前题和一道课后题，考查同一个易错点。创建教案需要免费的 Oak 账户。在[为期十周的试验（PDF）](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5)中，Aila 组小学教师每周记录的备课时间比对照组少约 49 分钟。
 - [**飞象老师**](https://www.feixianglaoshi.com/) - 生成一个能调整圆柱半径的互动课件。高度不变，半径变成两倍，体积会变成几倍？先让学生猜，再动手验证。
 - [**Teaching with ChatGPT**](https://teachingwithchatgpt.org.uk/explore) - 跟着教师指南编写练习题。在[英格兰的一项试验](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial)中，科学教师平均每周节省了约 25 分钟的备课时间。
 - [**秘塔 AI 搜索**](https://metaso.cn/) - 用“学点啥”把论文做成带讲解的课件。讲裸眼 3D 时，可以对照[论文图 3a](https://www.nature.com/articles/s41586-025-09752-y#Fig3)，找出左右眼看到的画面有哪些不同。
@@ -50,6 +50,7 @@
 
 - [**Gradescope**](https://www.gradescope.com/) - 先核对系统归到一组的答案是否真的相似，再按同一标准评分。[康奈尔大学指南](https://learn.canvas.cornell.edu/getting-started-with-gradescope/)
 - [**豆包**](https://www.doubao.com/chat/)、[**千问**](https://www.qianwen.com/chat/)、[**灵光**](https://www.lingguang.com/) - 把同一道错题 `5/6 − 1/4 = 4/10` 分别交给三个助手。[这两道练习](docs/fraction-check.md#中文版)中，哪一道能看出学生会不会自己通分？
+- [**QuizQuip**](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#ai-practice) - [开发者提供的 AI 练习](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7762659067)里有一块黏土（45 克，15 立方厘米），[章节讲义](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#density)里有一个方块（24 克，8 立方厘米）。为什么两者密度相同？生成新题需要免费账户。
 - [**FeedbackWriter 研究**](https://arxiv.org/abs/2602.16820) - 批改经济学论文时，助教如何决定哪些 AI 评语该[保留、修改或舍弃](https://arxiv.org/html/2602.16820v2#S6.SS4)？
 - [**Rate My Essay**](https://ratemyessay.org/) - 同题的两篇作文，AI 都打了 70/100，人工评分却分别是 2/6 和 6/6。[对照厂商公布的逐篇评分](https://ratemyessay.org/grading-accuracy/data)。
 - [**Curipod**](https://curipod.com/) - 在[厂商记录的 Ysleta 中学案例](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual)中，双语学习者收到反馈后，当堂修改了初稿。
@@ -69,6 +70,7 @@
 
 - [**法国学生改写十四行诗**](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) - 学生先给聊天机器人 [Mizou](https://mizou.com/) 讲清楚什么是对照手法，再动笔改写它生成的诗。原文是任课教师用法语写的课堂记录。
 - [**北大问学（Brainiac Buddy）**](https://ask.pku.edu.cn/) - 学生用 Brainiac Buddy 预习《图像处理中的数学方法》。这款助教后来成为北大问学的核心，平台限北京大学师生使用。
+- [**秘鲁教师审阅 AI 练习单**](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099309210012625906) - 一份小数乘法练习单有错，教师能看出来吗？在[问卷任务（PDF）](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=20)中，获得培训、AI 工具和后续支持的教师把练习单评为“好”的比例比对照组低 6.7 个百分点。
 - [**土耳其高中的数学试验**](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) - 使用通用聊天机器人的学生在练习时领先对照组，独立考试时却落后了。改用教师设计的提示后，这一下降基本消失。
 - [**尼日利亚的课后英语课**](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099548105192529324) - 埃多州学生参加六周课程后，英语成绩有所提高。试验同时包含教师指导和 AI 练习，无法单独判断 AI 的作用。
 - [**哈佛大学的物理课**](https://www.nature.com/articles/s41598-025-97652-6) - 在两次课的即时测验中，使用定制 AI 家教的学生比参加课堂活动的学生得分更高。研究没有测量长期记忆。

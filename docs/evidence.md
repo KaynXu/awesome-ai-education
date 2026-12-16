@@ -2,13 +2,15 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Reviewed 14 December 2026. Updated all five sections on 15 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Updated 16 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
 ## Lesson planning
 
 ### Aila
 
-[Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. The guide shows how to build a lesson. It does not measure what pupils learn.
+[Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. A free Oak account is required to create lessons.
+
+In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5), 108 English primary schools were randomly assigned to encourage or avoid Aila for ten weeks. Teachers in both groups could use other AI tools. Weekly diaries from 416 teachers put preparation time at about 2.5 hours in the Aila group and 3.3 in the comparison group. The researchers estimated a difference of 48.6 minutes per week. The trial measured planning time and resource quality, with no test of pupil learning.
 
 ### Feixiang Laoshi
 
@@ -82,6 +84,14 @@ The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/248389080
 
 Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
+### QuizQuip
+
+[Chapter 2 AI drills](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#ai-practice) · [Public density notes](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#density) · [Developer’s example](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7762659067)
+
+[SudoAI-DEV](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7720665295) builds and runs QuizQuip and submitted this exercise. The clay has a mass of 45 g and a volume of 15 cm³. If a learner picks 0.33 g/cm³, ask them to carry the units through the division. Dividing 15 cm³ by 45 g gives about 0.33 cm³/g, the reciprocal of density. The feedback checks the correct answer by multiplying 3 g/cm³ by 15 cm³ to recover 45 g. Compare that with the block in the public notes, where 24 g ÷ 8 cm³ also gives 3 g/cm³.
+
+On 16 December 2026 we checked the arithmetic, chapter links and [terms](https://quizquip.com/terms). The developer supplied the transcript. We did not run a signed-in drill. The chapter offers three free five-question drills per week with an account. The separate [test builder](https://quizquip.com/sg/ai-practice) draws from a question bank. One selected example cannot establish how consistently the system handles errors.
+
 ### FeedbackWriter
 
 We could verify the study and its examples but could not confirm a public app for this research tool.
@@ -150,6 +160,14 @@ At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instr
 [Peking University’s account](https://bda.pku.edu.cn/info/1003/2581.htm) describes students using the assistant to prepare for a course on mathematical methods in image processing. In [衡宇’s QbitAI interview](https://bda.pku.edu.cn/info/1003/2483.htm), published on 25 October 2023 and republished by the university, Professor Bin Dong describes how he frames a question.
 
 Try rewriting “Explain this slide” to include what you were trying to do, where you got stuck and what you tried. The interview gives the instructor’s advice. The university account documents use in one course without a comparison group.
+
+### Checking an AI worksheet in Peru
+
+[World Bank working paper](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099309210012625906) · [Survey task (PDF)](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=12) · [Table 5 (PDF)](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=20) · [Reproducibility package](https://reproducibility.worldbank.org/catalog/608)
+
+Would you use an AI-generated worksheet on multiplying decimals as submitted, change the content or fix the formatting? Carla Z. Glave and colleagues asked sixth-grade teachers in Lima to make that decision. Schools were randomly assigned to a programme offering training, an AI licence and follow-up, or to a comparison group.
+
+In the comparison group, 13.6% rated the flawed worksheet as good. For teachers in the programme, the estimated share was 6.7 percentage points lower (Table 5, column 3, 560 responses). [Table 3](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=19) shows no clear time savings on the tasks surveyed. This exercise measured teachers’ judgement. It cannot show whether their pupils got better at multiplying decimals.
 
 ### Maths without the tutor in Türkiye
 
