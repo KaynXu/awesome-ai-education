@@ -28,6 +28,7 @@
 
 - [**Aila**](https://labs.thenational.academy/) - 参照 [Oak 示例（PDF）](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf) 设计一道课前题和一道课后题，考查同一个易错点。创建教案需要免费的 Oak 账户。在[为期十周的试验（PDF）](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5)中，Aila 组小学教师每周记录的备课时间比对照组少约 49 分钟。
 - [**飞象老师**](https://www.feixianglaoshi.com/) - 生成一个能调整圆柱半径的互动课件。高度不变，半径变成两倍，体积会变成几倍？先让学生猜，再动手验证。
+- [**WeduBoard 出题白板**](https://weduboard.com/) - 圈选板书, 让 AI 出变式题. 把官网例题 `y = x² - 4x + 3` 的常数项改成 4, 再改成 5. 三条抛物线分别和 x 轴有几个交点? [开源代码](https://github.com/wy51ai/weduboard)
 - [**懂了鸭**](https://dongleya.qq.com/) - 汽车转弯时, 哪个后轮转的圈数更多? 打开[赛车过弯](https://dongleya.qq.com/community/items/plaza_mxrcxudq_yhwh), 点 `看原理`, 再点 `比胎迹`, 看看哪条路更长. 免登录.
 - [**Teaching with ChatGPT**](https://teachingwithchatgpt.org.uk/explore) - 跟着教师指南编写练习题。在[英格兰的一项试验](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial)中，科学教师平均每周节省了约 25 分钟的备课时间。
 - [**秘塔 AI 搜索**](https://metaso.cn/) - 用“学点啥”把论文做成带讲解的课件。讲裸眼 3D 时，可以对照[论文图 3a](https://www.nature.com/articles/s41586-025-09752-y#Fig3)，找出左右眼看到的画面有哪些不同。
