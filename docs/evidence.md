@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Updated 16 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Updated 17 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
 
 ## Lesson planning
 
@@ -19,6 +19,14 @@ In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2
 [Duozhi’s demonstration recap](https://www.bianews.com/news/details?id=238672) describes a cylinder that can be cut into pieces and rearranged. Before changing the dimensions, ask for two predictions. Doubling the height doubles the volume. Doubling the radius at fixed height quadruples it because the base area scales with the square of the radius.
 
 [阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
+
+### AhaDuck
+
+[懂了鸭](https://dongleya.qq.com/) | [赛车过弯 by 北京烤鸭](https://dongleya.qq.com/community/items/plaza_mxrcxudq_yhwh)
+
+Which rear wheel needs to turn faster? Pick `看原理`, then `比胎迹` to straighten the two tracks. Pause before `开差速` and ask for a prediction. In this left turn the right wheel travels farther. It turns three times while the left wheel turns twice. With equal tyres and no slipping, the longer path takes more revolutions. Ask pupils to sketch a right turn. Would the same wheel travel farther? For a fixed wheel spacing, the ratio of the two distances gets closer to 1 on a wider bend.
+
+[思珞 wrote about AI lesson creation for Duojing](https://www.36kr.com/p/4038398963733378). The article appeared on 36Kr on 23 October 2026. We tried this particular community simulation on 17 December 2026 without signing in. The site labels it AI-generated. We did not create a new card or observe a class.
 
 ### Teaching with ChatGPT
 
@@ -92,6 +100,16 @@ Our [two follow-up questions](fraction-check.md#english) have the same answer. O
 
 On 16 December 2026 we checked the arithmetic, chapter links and [terms](https://quizquip.com/terms). The developer supplied the transcript. We did not run a signed-in drill. The chapter offers three free five-question drills per week with an account. The separate [test builder](https://quizquip.com/sg/ai-practice) draws from a question bank. One selected example cannot establish how consistently the system handles errors.
 
+### Quill Reading for Evidence
+
+[Quill's four drafts](https://www.quill.org/tools/evidence/) | [Student reading on eligibility for school sports](https://www.quill.org/evidence/#/play?anonymous=true&uid=498)
+
+Open the reading and find the concern about pupils leaving school. In the demonstration, Quill asks the writer for a reason twice before pointing out the grammar error in `their worried`. Would you also change `will` to `could`? The words `they are worried` attribute a prediction to critics. The passage gives no measured increase in dropouts.
+
+The explanation above draft three mentions a statistic, but the displayed sentence contains no number. Ask what the 2.7% in the reading measures. It concerns pupils failing courses. We checked the reading and the published feedback on 17 December 2026 without signing in. We did not submit a new answer.
+
+[Stephen Rockwell, Sarah Kelley and Sarah Di Troia at Project Evident (PDF)](https://projectevident.org/wp-content/uploads/2025/10/FINAL-QUILL.ORG-CASE-STUDY-1.pdf#page=7) describe how Quill developed the feedback system in their September 2025 case study. The study of paragraph revision they cite tested a separate sentence-combining tool.
+
 ### FeedbackWriter
 
 We could verify the study and its examples but could not confirm a public app for this research tool.
@@ -112,11 +130,13 @@ In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studie
 
 ### M-Powering Teachers
 
+The [University of Maryland project page](https://edsi.umd.edu/projects/m-powering-teachers/app) has a public walkthrough and a waiting list. The [app](https://mpoweringteachers.stanford.edu/) requires sign-in. The [method guide](https://edsi.umd.edu/projects/m-powering-teachers/how-it-works) explains how the system checks for words a teacher repeats from a pupil. Try finding an exchange where the teacher repeats a phrase without developing the idea. Would you count it as a follow-up?
+
 [Stanford’s account](https://ed.stanford.edu/news/feedback-ai-driven-tool-improves-teaching-stanford-led-research-finds) includes an example of the feedback shown to instructors. Look at how the instructor’s next turn uses a student’s words. The [trial](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf) used transcripts from an online programming course. A noisy classroom with overlapping speech poses a different transcription problem.
 
 ## Open source
 
-Reviewed 15 December 2026. Star and fork counts below are a snapshot of GitHub interest. The articles describe the software. We checked the linked guides, release notes and changes to the code. We did not deploy these systems or measure student learning. Licenses cover the code. Model services and course materials may have separate terms.
+Reviewed 17 December 2026. Star and fork counts below are a snapshot of GitHub interest. The articles describe the software. We checked the linked guides, release notes and changes to the code. We did not deploy these systems or measure student learning. Licenses cover the code. Model services and course materials may have separate terms.
 
 ### DeepTutor
 
@@ -125,7 +145,7 @@ Reviewed 15 December 2026. Star and fork counts below are a snapshot of GitHub i
 The HKUDS team at the University of Hong Kong built a tutor that can refer back to a lecture PDF. Select a step in a proof, ask which assumption it uses and check the cited page. Does the author actually state that assumption there? Self-hosting requires a configured model provider.
 
 - [OSCHINA](https://www.oschina.net/news/393206) covered the launch on 30 December 2025. [Vin in unwire.hk](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/) described PDF tutoring and practice questions on 10 April 2026.
-- The 13 December release lets readers [open a cited PDF beside the chat](https://github.com/HKUDS/DeepTutor/pull/3405) without losing their place. The repository had 67,681 stars and 8,173 forks.
+- The [PDF preview contributed by lipeh1](https://github.com/HKUDS/DeepTutor/pull/3405) lets readers open a citation beside the chat in v1.7.7. The repository had 68,024 stars and 8,224 forks.
 
 ### OpenMAIC
 
@@ -134,7 +154,8 @@ The HKUDS team at the University of Hong Kong built a tutor that can refer back 
 In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
 
 - [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
-- After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,513 stars and 7,284 forks.
+- After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
+- A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
 
 ### Open Notebook
 
@@ -143,15 +164,24 @@ In Tsinghua University’s simulated classroom, try turning a technical report i
 Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a passage that answers each question. Which questions require another source? The prompt runs on one source at a time and needs a local or hosted model.
 
 - [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
-- The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,923 stars and 4,940 forks on 15 December 2026.
+- The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
+- The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
 
 ## Classroom studies
 
 ### Revising a sonnet in France
 
-[Adélaïde Chorin’s account](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/22)
+[Adélaïde Chorin's account](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) | [English summary by hrmonic](https://github.com/KaynXu/awesome-ai-education/issues/22)
 
-At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instructions and revised its imperfect sonnet. The teacher also describes the chatbot’s opaque ranking of pupils. She retained responsibility for assessment. This is one teacher’s account of a class.
+At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instructions and revised its imperfect sonnet. The teacher also describes the chatbot's opaque ranking of pupils. She retained responsibility for assessment. The academy published this classroom account on 20 November 2024.
+
+### Imagining the Past
+
+[Megan VanGorder, Teaching History, 16 January 2025](https://openjournals.bsu.edu/teachinghistory/article/view/5546) | [Source B and Figure 1 (PDF)](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=4) | [Figure 5 (PDF)](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=7)
+
+VanGorder reports that no photograph of Marie LeFevre Bailly survives. The written account of Odawa dress mentions silver brooches. The portrait shows her daughter Agatha Biddle wearing a shawl. Ask students to label each detail with its source before revealing the generated portrait of Marie. Would the daughter's shawl be enough evidence to say her mother wore one?
+
+VanGorder combined the portrait of Agatha with an earlier AI image. In Figure 5 the shawl is gone and VanGorder notes the missing brooches. The paper shows the instructor's own example and prompts. Students can compare the figures without an account or image generator. The paper does not measure learning gains.
 
 ### Brainiac Buddy at Peking University
 

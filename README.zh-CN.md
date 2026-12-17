@@ -28,6 +28,7 @@
 
 - [**Aila**](https://labs.thenational.academy/) - 参照 [Oak 示例（PDF）](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf) 设计一道课前题和一道课后题，考查同一个易错点。创建教案需要免费的 Oak 账户。在[为期十周的试验（PDF）](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5)中，Aila 组小学教师每周记录的备课时间比对照组少约 49 分钟。
 - [**飞象老师**](https://www.feixianglaoshi.com/) - 生成一个能调整圆柱半径的互动课件。高度不变，半径变成两倍，体积会变成几倍？先让学生猜，再动手验证。
+- [**懂了鸭**](https://dongleya.qq.com/) - 汽车转弯时, 哪个后轮转的圈数更多? 打开[赛车过弯](https://dongleya.qq.com/community/items/plaza_mxrcxudq_yhwh), 点 `看原理`, 再点 `比胎迹`, 看看哪条路更长. 免登录.
 - [**Teaching with ChatGPT**](https://teachingwithchatgpt.org.uk/explore) - 跟着教师指南编写练习题。在[英格兰的一项试验](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial)中，科学教师平均每周节省了约 25 分钟的备课时间。
 - [**秘塔 AI 搜索**](https://metaso.cn/) - 用“学点啥”把论文做成带讲解的课件。讲裸眼 3D 时，可以对照[论文图 3a](https://www.nature.com/articles/s41586-025-09752-y#Fig3)，找出左右眼看到的画面有哪些不同。
 - [**MagicSchool**](https://www.magicschool.ai/) - 生成分级阅读材料，再对照[两篇被评为偏难的三年级课文](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv)，看看哪些词需要先讲清楚。
@@ -51,10 +52,11 @@
 - [**Gradescope**](https://www.gradescope.com/) - 先核对系统归到一组的答案是否真的相似，再按同一标准评分。[康奈尔大学指南](https://learn.canvas.cornell.edu/getting-started-with-gradescope/)
 - [**豆包**](https://www.doubao.com/chat/)、[**千问**](https://www.qianwen.com/chat/)、[**灵光**](https://www.lingguang.com/) - 把同一道错题 `5/6 − 1/4 = 4/10` 分别交给三个助手。[这两道练习](docs/fraction-check.md#中文版)中，哪一道能看出学生会不会自己通分？
 - [**QuizQuip**](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#ai-practice) - [开发者提供的 AI 练习](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7762659067)里有一块黏土（45 克，15 立方厘米），[章节讲义](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#density)里有一个方块（24 克，8 立方厘米）。为什么两者密度相同？生成新题需要免费账户。
+- [**Quill Reading for Evidence**](https://www.quill.org/tools/evidence/) - [原文](https://www.quill.org/evidence/#/play?anonymous=true&uid=498)说禁赛可能让更多学生辍学. Quill 认可的示范答案把 `could` 换成了 `will`. 读到前面的 `they are worried`, 你觉得原意变了吗? 两页均可免登录查看.
 - [**FeedbackWriter 研究**](https://arxiv.org/abs/2602.16820) - 批改经济学论文时，助教如何决定哪些 AI 评语该[保留、修改或舍弃](https://arxiv.org/html/2602.16820v2#S6.SS4)？
 - [**Rate My Essay**](https://ratemyessay.org/) - 同题的两篇作文，AI 都打了 70/100，人工评分却分别是 2/6 和 6/6。[对照厂商公布的逐篇评分](https://ratemyessay.org/grading-accuracy/data)。
 - [**Curipod**](https://curipod.com/) - 在[厂商记录的 Ysleta 中学案例](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual)中，双语学习者收到反馈后，当堂修改了初稿。
-- [**M-Powering Teachers**](https://www.mpoweringteachers.com/) - 回看课堂对话，找出老师如何顺着学生的想法继续追问。[研究全文（PDF）](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf)
+- [**M-Powering Teachers**](https://edsi.umd.edu/projects/m-powering-teachers/app) - 看公开演示, 找出老师顺着学生的思路追问的那句话. 使用工具需要登录. [研究全文 (PDF)](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf)
 
 ## 开源项目
 
@@ -68,7 +70,8 @@
 
 ## 课堂实践与研究
 
-- [**法国学生改写十四行诗**](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) - 学生先给聊天机器人 [Mizou](https://mizou.com/) 讲清楚什么是对照手法，再动笔改写它生成的诗。原文是任课教师用法语写的课堂记录。
+- [**法国学生改写十四行诗**](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) - 学生先给聊天机器人 [Mizou](https://mizou.com/) 讲清楚什么是对照手法, 再动笔改写它生成的诗. 教师用法语记录了这堂课, 另有[英文摘要](https://github.com/KaynXu/awesome-ai-education/issues/22).
+- [**从史料到 AI 肖像**](https://openjournals.bsu.edu/teachinghistory/article/view/5546) - 历史课示范中, 教师用女儿的肖像作参考, 让 AI 画出母亲的样子. 对照[第 4 页的史料 (PDF)](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=4)和[图 5 的生成结果](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=7), 原画里的披肩去哪了?
 - [**北大问学（Brainiac Buddy）**](https://ask.pku.edu.cn/) - 学生用 Brainiac Buddy 预习《图像处理中的数学方法》。这款助教后来成为北大问学的核心，平台限北京大学师生使用。
 - [**秘鲁教师审阅 AI 练习单**](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099309210012625906) - 一份小数乘法练习单有错，教师能看出来吗？在[问卷任务（PDF）](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=20)中，获得培训、AI 工具和后续支持的教师把练习单评为“好”的比例比对照组低 6.7 个百分点。
 - [**土耳其高中的数学试验**](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) - 使用通用聊天机器人的学生在练习时领先对照组，独立考试时却落后了。改用教师设计的提示后，这一下降基本消失。
