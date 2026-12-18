@@ -35,10 +35,8 @@ body:
       description: |
         Tell us what stands out, any access limits and what you tried. Include a public source we can check.
         写写你觉得好用或不方便的地方, 有什么使用限制, 再附上可供核实的资料.
-        Link a release, feature or fix from the past three months. Include its date and what changed for users.
-        请附上最近三个月内的更新链接和日期, 说说具体改了什么. 近一个月有更新的优先.
-        For open-source projects, link the repository and a bylined independent article. Describe community interest or outside use.
-        推荐开源项目时, 请附上代码仓库和独立媒体署名报道, 并说明社区关注或使用情况.
+        For open-source projects only, link the repository and a feature, release or fix from the past three months. Describe the change, include a bylined independent article and mention outside use.
+        仅开源项目需提供近三个月的更新链接和改动说明, 并附上官方仓库, 独立媒体署名报道和社区使用情况. 其他产品无需提供更新日志.
     validations:
       required: true
   - type: textarea

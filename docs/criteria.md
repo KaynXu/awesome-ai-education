@@ -12,13 +12,13 @@ Link the project name to its official site, app or repository. Start with a plai
 
 首页介绍项目. 第一句说清楚它是什么, 再写适合谁用, 好用在哪儿, 哪些功能要付费或需要自己配置. 使用感受来自实际体验. 项目名直达官网, 应用或代码仓库. 例题, 课堂记录, 研究和媒体报道放进[评审笔记](evidence.md).
 
-## Recent updates
-
-Every project on the list must have a verifiable release, feature, or fix within the past three calendar months. We give priority to updates from the past month. Link a dated source in the [notes](evidence.md) and say what changed for teachers or learners. A new article about an old feature, an edited timestamp or a documentation-only commit does not count. Remove entries when we can no longer verify a recent change. The rule applies to tools, not the publication dates of research papers.
-
-首页只收录最近三个月内有实质更新的项目, 优先看近一个月有更新的. 在[笔记](evidence.md)里写清日期, 来源和老师或学生能用到的变化. 旧功能的新报道, 网页日期变动和只改文档的提交都不算. 超过三个月没有可核实的更新就撤下. 课堂研究按发表时间引用, 不受这条限制.
+<a name="recent-updates"></a>
 
 ## Open-source projects
+
+Only open-source projects need a substantive release, feature or fix within the past three months. Prioritise changes from the past month. Link a dated release or commit in the [review notes](evidence.md) and explain what changed for users. Documentation edits alone do not count. Check for newer changes before removing an entry. For other tools, check that people can still use the features described. A public changelog is optional.
+
+三个月的更新要求只适用于开源项目, 优先看近一个月有更新的. 在[评审笔记](evidence.md)中附上版本或提交链接和日期, 写明新增的功能或修复的问题. 只改文档不算. 撤下前再查一次最新版本和默认分支. 其他产品看介绍的功能是否还能用, 无需提供公开更新日志.
 
 List each project once, under its main use. Link the name to the official product and the `Open source` tag to its code. Check that the licence covers the project itself. If only the extension is open source, label the link `Open-source extension`. Link official companion code by name. A tutorial or demo alone does not qualify for a project tag. Record the [licence and setup](evidence.md#licences-and-releases), including required models or external services.
 
@@ -26,7 +26,7 @@ When reviewing a new open-source project, check its teaching features and look f
 
 - **Independent reporting** by a named journalist or editor. Link a story that explains the project or shows it in use. A passing mention, a directory listing, a sponsored tutorial or a team announcement is insufficient. Trace republications to the original outlet and count a story once.
 - **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md). There is no minimum star count.
-- **Ongoing maintenance** that matters to users. Open a recent release or a change on the default branch and describe what it fixed. Check the actual diff.
+- **Ongoing maintenance.** Check what changed in the release or commit, including any fixes since the last version.
 
 Record the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. When retiring an entry, leave the rationale in the pull request. Git preserves the original sources and credits.
 

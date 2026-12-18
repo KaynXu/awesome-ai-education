@@ -2,9 +2,9 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). We look for a release or fix from the [past three months](criteria.md#recent-updates).
+Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
-[Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments, assessment and feedback](#assignments-assessment-and-feedback) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
+[Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
 ## Lesson planning
 
@@ -17,6 +17,12 @@ Oak [fixed a bug on 5 November 2026](https://github.com/oaknational/oak-ai-lesso
 [Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. A free Oak account is required to create lessons.
 
 In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5), 108 English primary schools were randomly assigned to encourage or avoid Aila for ten weeks. Teachers in both groups could use other AI tools. Weekly diaries from 416 teachers put preparation time at about 2.5 hours in the Aila group and 3.3 in the comparison group. The researchers estimated a difference of 48.6 minutes per week. The trial measured planning time and resource quality, with no test of pupil learning.
+
+### Feixiang Laoshi
+
+[飞象老师](https://www.feixianglaoshi.com/) lists teaching games, animations and interactive lessons. Its resource gallery was open without an account on 17 December 2026. The maintainer could not determine how token usage converts to credits.
+
+[Duozhi](https://www.bianews.com/news/details?id=238672) described how teachers can turn a lesson plan into an interactive presentation. [阿槑 at Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable classroom activities on 12 November 2026. Feixiang Laoshi also hosts a [workshop for teachers](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/).
 
 ### AhaDuck
 
@@ -99,6 +105,12 @@ In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-
 
 Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
+### Reading Coach
+
+[Microsoft's getting started guide](https://support.microsoft.com/en-us/education/learning-accelerators/getting-started-with-reading-coach) explains account options, creating stories and bringing a passage from school.
+
+[Microsoft's screenshots](https://support.microsoft.com/en-us/education/learning-accelerators/practice-words-with-reading-coach) show how to hear a word, split it into syllables and practise it again.
+
 ### Duolingo Video Call
 
 [Duolingo reported on 3 November 2026](https://investors.duolingo.com/static-files/237bf3ed-3e73-40ea-a08b-aaea2e291266#page=9) that it was expanding unlimited Video Call access to new Super subscribers. The rollout was still in progress.
@@ -113,9 +125,9 @@ Our [two follow-up questions](fraction-check.md#english) have the same answer. O
 
 On 30 September 2026 the course team fixed a delay when students asked the [duck extension](https://github.com/cs50/ddb50.vsix/pull/25) for help in a new workspace. A [companion fix in help50](https://github.com/cs50/help50.vsix/pull/3) stopped a second click from sending the same question twice.
 
-<a name="assessment-and-feedback"></a>
+<a name="assessment-and-feedback"></a><a name="assignments-assessment-and-feedback"></a>
 
-## Assignments, assessment and feedback
+## Assignments and assessment
 
 ### WeduBoard
 
@@ -220,7 +232,6 @@ Students attended two sessions a week for six weeks. Teachers introduced a curri
 
 The two topics were surface tension and fluid flow. Students tried different teaching conditions across the two lessons. The researchers tested students immediately after a tailored physics tutorial or an active class. A general chat window or a test months later would be a different experiment.
 
-<a name="feixiang-laoshi"></a><a name="reading-coach"></a>
 <a name="tutor-copilot"></a><a name="quizquip"></a><a name="quill-reading-for-evidence"></a><a name="feedbackwriter"></a><a name="rate-my-essay"></a><a name="m-powering-teachers"></a>
 <a name="earlier-reviews"></a><a name="classmate-ai"></a><a name="teaching-with-chatgpt"></a><a name="metaso"></a><a name="oatutor"></a>
 <a name="ai-university"></a><a name="whiteboard-ai-tutor"></a><a name="learnnote"></a><a name="shiori"></a><a name="eduaide"></a>

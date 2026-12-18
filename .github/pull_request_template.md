@@ -10,9 +10,8 @@
 
 <!-- Who published it? What does it leave unanswered? State your relationship to the project, including any compensation, or write "None". -->
 
-<!-- For new entries, link a dated feature, fix or release from the past three months. Say what changed. 新项目请附最近三个月的更新日期, 链接和具体变化. -->
-
-<!-- For open-source projects, link the repository and a bylined independent article. Describe community interest or outside use. -->
+<!-- For open-source projects only, link the repository, a release or fix from the past three months and a bylined independent article. Describe the change and outside use.
+仅开源项目需提供近三个月的更新链接和改动说明, 并附上仓库, 独立媒体署名报道和社区使用情况. -->
 
 - [ ] I opened the links and checked the [selection criteria](https://github.com/KaynXu/awesome-ai-education/blob/main/docs/criteria.md).
 - [ ] I identified any vendor claims and removed student identifiers.
