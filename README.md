@@ -22,8 +22,6 @@
 
 - [**Aila**](https://labs.thenational.academy/) [`Open source`](https://github.com/oaknational/oak-ai-lesson-assistant) - A free lesson planner from Oak National Academy for teachers following the curriculum in England. Start with an existing Oak lesson or build your own. The lesson plan, slides, worksheet and two quizzes are all editable after download. Requires an Oak account.
 
-- [**Feixiang Laoshi**](https://www.feixianglaoshi.com/) - A Chinese platform for making teaching materials. It started out helping teachers spruce up their slides and now makes entire presentations, 3D simulations and classroom games. The interface is simple. Just describe what you want in a chat. I couldn't work out how tokens translate into credits, but I found it reasonably priced. The gallery of other teachers' work is well worth browsing.
-
 - [**AhaDuck**](https://dongleya.qq.com/) - A Chinese interactive learning platform from Tencent. Parents and teachers can turn a short description into a 3D demonstration, picture book or game. The gallery lets you try other people's interactive cards and adapt them for your own lessons.
 
 - [**MagicSchool**](https://www.magicschool.ai/) - An AI platform for planning and teaching school lessons. Teachers can adapt one article for several reading levels, or build a chatbot for the class, choose its sources and tell it when to ask a follow-up question. Basic planning tools are free. Sharing activities through Student Rooms requires a paid plan.
@@ -44,15 +42,9 @@
 
 - [**Doubao**](https://www.doubao.com/chat/) - ByteDance's Chinese AI assistant supports photos and voice calls. Children who are still learning to type can photograph a worksheet and explain where they got stuck in their own words. Particularly handy for equations that are awkward to enter on a phone.
 
-- [**Microsoft Reading Coach**](https://coach.microsoft.com/) - A free reading fluency app from Microsoft. Children can paste in a passage from school or choose a character and setting for an AI story. After they read aloud, the app picks out difficult words so they can listen, break them into syllables and try again. Requires a Microsoft account.
-
 - [**Duolingo Video Call**](https://www.duolingo.com/learn) - Conversation practice with Lily, Duolingo's purple-haired AI character. She starts the call, can pick up on something you told her last time and will slow down if you ask. Availability depends on your language course and subscription.
 
-- [**CS50 Duck**](https://cs50.ai/) - The AI teaching assistant for Harvard's introductory computer science course. The duck lives in the course's VS Code editor and helps students interpret errors. It is designed to offer debugging hints and leave the fix to the student.
-
-- [**Tutor CoPilot**](https://edunlp.stanford.edu/projects/tutor-copilot) - A Stanford research tool for maths tutors. It follows a live tutoring conversation and privately suggests a hint or question. The tutor decides what to say to the student. The team has published [demo code and a video tutorial](https://github.com/rosewang2008/tutor-copilot).
-
-- [**北大问学 (Peking University)**](https://ask.pku.edu.cn/) - Peking University's teaching platform is built around Brainiac Buddy, an AI assistant developed by Bin Dong's team. Instructors can organise course materials, plan a syllabus and draft exercises. Students can ask about lectures and papers. Access is limited to PKU faculty and students.
+- [**CS50 Duck**](https://cs50.ai/) [`Open-source extension`](https://github.com/cs50/ddb50.vsix) - The AI teaching assistant for Harvard's introductory computer science course, which has drawn over seven million enrolments on edX. Programmers sometimes spot a bug just by explaining their code to a rubber duck. In CS50 the duck lives in the editor and talks back. Click [help50](https://github.com/cs50/help50.vsix) after an error and it guides you through the problem, leaving you to write the fix.
 
 <a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a>
 
@@ -60,19 +52,9 @@
 
 - [**WeduBoard**](https://weduboard.com/) [`Open source`](https://github.com/wy51ai/weduboard) - A digital whiteboard for writing questions and assembling tests. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key.
 
-- [**Gradescope**](https://www.gradescope.com/) - A grading platform for large classes and teaching teams. Instructors can scan paper exams and divide the marking by question. AI groups similar answers for an instructor to check and score together. Automatic grouping requires an institutional licence and supports selected question types on fixed-layout assignments.
+- [**Gradescope**](https://www.gradescope.com/) - An online grading platform for teams marking the same exam. Scan the papers and divide the questions among graders. If someone spots a valid solution halfway through, changing a rubric item updates every paper already marked with it. With an institutional licence, AI can group similar answers on some fixed-template questions for a grader to review and score together.
 
-- [**QuizQuip**](https://quizquip.com/) - A revision site for Singapore secondary courses, Cambridge IGCSE and UK GCSE. Chapter notes are free to read without signing in. Selected chapters offer five-question AI quizzes with explanations that link back to the relevant section. A free account includes three of these quizzes per week.
-
-- [**Quill Reading for Evidence**](https://www.quill.org/tools/evidence/) - An English reading and writing tool for grades 8 to 12. Students read a nonfiction passage and support a claim in their own words. As they revise, Quill gives feedback on whether the evidence is specific and actually supports the claim. The sample activity is open without an account.
-
-- [**FeedbackWriter**](https://arxiv.org/abs/2602.16820) - A research prototype for teaching assistants marking university essays. It drafts comments against a rubric as the assistant reads. The assistant can edit, keep or discard each suggestion before students see it. The link leads to the paper. We could not find a public app.
-
-- [**Rate My Essay**](https://ratemyessay.org/) - An English essay checker that gives a score out of 100 and suggests three edits. You can submit one essay a day for free without an account. The team publishes AI and human scores for individual essays, including cases where the two disagree by a wide margin.
-
-- [**Curipod**](https://curipod.com/) - A platform for whole-class writing lessons. Teachers display a text and a writing prompt while students respond on their own devices. Each student gets immediate AI feedback, leaving time for discussion and a second draft in the same lesson.
-
-- [**M-Powering Teachers**](https://edsi.umd.edu/projects/m-powering-teachers/app) - A tool for teachers reviewing recordings of their own lessons. It transcribes the class, measures teacher talk time and flags open questions and moments when a teacher builds on a student's idea. The public site has a walkthrough and a waiting list.
+- [**Curipod**](https://curipod.com/) - A classroom reading and writing platform for grades 3 to 12. Lessons pair published texts with writing prompts. Students write at the same time and each gets AI feedback on one strength and one thing to improve. The teacher can project a few responses for discussion while everyone still has time to revise.
 
 <a name="open-source"></a><a name="field-evidence"></a><a name="classroom-studies"></a>
 

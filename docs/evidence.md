@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on ease of use and price for Feixiang Laoshi are the maintainer's own. Each section identifies what we checked.
+Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). We look for a release or fix from the [past three months](criteria.md#recent-updates).
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments, assessment and feedback](#assignments-assessment-and-feedback) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -10,21 +10,17 @@ Updated 17 December 2026. These notes collect the sources behind the [project de
 
 ### Aila
 
+Oak [fixed a bug on 5 November 2026](https://github.com/oaknational/oak-ai-lesson-assistant/pull/1192) that could stop Aila from generating a glossary or a quiz when the lesson plan used the wrong format.
+
 [Oak's sample lesson (PDF)](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf) illustrates the planning process. The downloadable materials are listed on the [Aila homepage](https://labs.thenational.academy/).
 
 [Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. A free Oak account is required to create lessons.
 
 In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/aila-lesson-planning_teacher-choices_evaluation-report.pdf#page=5), 108 English primary schools were randomly assigned to encourage or avoid Aila for ten weeks. Teachers in both groups could use other AI tools. Weekly diaries from 416 teachers put preparation time at about 2.5 hours in the Aila group and 3.3 in the comparison group. The researchers estimated a difference of 48.6 minutes per week. The trial measured planning time and resource quality, with no test of pupil learning.
 
-### Feixiang Laoshi
-
-[飞象老师](https://www.feixianglaoshi.com/) lists teaching games, animations and interactive lessons. Its resource gallery was open without an account on 17 December 2026. The maintainer could not determine how token usage converts to credits.
-
-[Duozhi’s demonstration recap](https://www.bianews.com/news/details?id=238672) describes a cylinder that can be cut into pieces and rearranged. Before changing the dimensions, ask for two predictions. Doubling the height doubles the volume. Doubling the radius at fixed height quadruples it because the base area scales with the square of the radius.
-
-[阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
-
 ### AhaDuck
+
+[IT Home](https://m.ithome.com/html/1016145.htm) reported the launch of Tencent's interactive lesson beta on 21 October 2026.
 
 [懂了鸭](https://dongleya.qq.com/) | [赛车过弯 by 北京烤鸭](https://dongleya.qq.com/community/items/plaza_mxrcxudq_yhwh)
 
@@ -33,6 +29,8 @@ Which rear wheel needs to turn faster? Pick `看原理`, then `比胎迹` to str
 [思珞 wrote about AI lesson creation for Duojing](https://www.36kr.com/p/4038398963733378). The article appeared on 36Kr on 23 October 2026. We tried this particular community simulation on 17 December 2026 without signing in. The site labels it AI-generated. We did not create a new card or observe a class.
 
 ### MagicSchool
+
+[On 8 December 2026](https://www.magicschool.ai/blog-posts/whats-new-december-2026), MagicSchool added Student Profiles. Teachers in participating districts can see a student's quiz results and activity in Student Rooms together.
 
 [MagicSchool](https://www.magicschool.ai/) lets teachers adapt reading material and [configure a chatbot](https://www.magicschool.ai/tools/custom-chatbot) with their own files and instructions. The [pricing table](https://www.magicschool.ai/pricing) lists Student Rooms under Plus and Enterprise. Teachers can use the basic planning tools for free.
 
@@ -77,6 +75,8 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 
 ### Khanmigo
 
+[In October 2026](https://blog.khanacademy.org/five-ways-khan-academy-is-making-student-practice-more-motivating/), Khan Academy described new guided practice missions and rewards students can use to customise Khanmigo. The [16 December help page](https://support.khanacademy.org/hc/en-us/articles/42456050422157-How-can-my-students-customize-Khanmigo) describes the pilot. The diagram tool is a separate feature.
+
 [Khan Academy's FAQ](https://khanmigo.ai/) distinguishes free tools for teachers from [individual tutoring subscriptions](https://www.khanmigo.ai/learners) in the US. The [teacher tools page](https://support.khanacademy.org/hc/en-us/articles/28467553186317-What-locales-are-Khanmigo-s-Free-Teacher-Tools-available-in) lists regional availability. [Schools and districts](https://support.khanacademy.org/hc/en-us/articles/14799155077261-Can-I-give-my-students-access-to-Khanmigo) can arrange classroom access separately.
 
 On 27 August 2026, [Khan Academy](https://blog.khanacademy.org/new-ai-tools-bring-interactive-diagrams-and-targeted-practice-thanks-to-khan-academys-partnership-with-google-org/) described a change to maths and science tutoring. When a student moves a line segment on a graph, Khanmigo can respond to its new position.
@@ -85,7 +85,7 @@ In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-
 
 ### ChatGPT study mode
 
-[OpenAI's study mode guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) covers file uploads, follow-up questions and quizzes. [Interactive maths and science diagrams](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/) arrived on 10 March 2026. Students can change a variable inside the conversation and see how the graph changes. [Interactive controls](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt) also appear in ordinary chats. Their availability depends on the question and the tools enabled in that chat.
+[OpenAI's study mode guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) covers file uploads, follow-up questions and quizzes. [Interactive maths and science diagrams](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/) arrived on 10 March 2026. Students can change a variable inside the conversation and see how the graph changes. [Interactive controls](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt) also appear in ordinary chats. On [7 October 2026](https://openai.com/index/gpt-6-for-everyone/), OpenAI extended interactive replies to all plans. The controls depend on the question and the tools enabled in that chat.
 
 [梦晨 at QbitAI](https://finance.sina.com.cn/stock/t/2025-07-30/doc-infifepa8547531.shtml) covered [OpenAI's study mode demonstration](https://openai.com/index/chatgpt-study-mode/) on 30 July 2025. The transcript predates the interactive diagrams.
 
@@ -93,19 +93,15 @@ In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-
 
 ### Doubao
 
-[Doubao](https://www.doubao.com/chat/) supports photo input and voice conversations in its [mobile app](https://apps.apple.com/cn/app/id6459478672).
+[Doubao](https://www.doubao.com/chat/) supports photo input and voice conversations in its [mobile app](https://apps.apple.com/cn/app/id6459478672). The version history for 1 December 2026 lists document and office tasks in version 16.0.0. This is an app update, not a measure of tutoring quality.
 
 [思珞's comparison for Duojing](https://www.36kr.com/p/3592489796092160), published on 36Kr on 12 December 2025, took the same fraction error through diagnosis, practice and feedback. The prompt asked the assistants to assume the learner had improved. The replies tell us nothing about actual progress.
 
 Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
-### Reading Coach
-
-[Microsoft's getting started guide](https://support.microsoft.com/en-us/education/learning-accelerators/getting-started-with-reading-coach) explains account options, creating stories and bringing a passage from school.
-
-[Microsoft’s screenshots](https://support.microsoft.com/en-us/education/learning-accelerators/practice-words-with-reading-coach) show what a reader can do with a flagged word. The reader can listen, split it into syllables and try again. A flag is a place for a teacher to listen back before drawing conclusions about pronunciation.
-
 ### Duolingo Video Call
+
+[Duolingo reported on 3 November 2026](https://investors.duolingo.com/static-files/237bf3ed-3e73-40ea-a08b-aaea2e291266#page=9) that it was expanding unlimited Video Call access to new Super subscribers. The rollout was still in progress.
 
 [Duolingo’s engineering team](https://blog.duolingo.com/ai-and-video-call/) describes a call in which a learner announced finishing a Spanish course and the AI character changed the subject. Try writing one reply that invites the learner to describe a memorable lesson. The team says it changed how the system decides who leads the conversation.
 
@@ -113,11 +109,9 @@ Our [two follow-up questions](fraction-check.md#english) have the same answer. O
 
 ### CS50 Duck
 
-The [course rules](https://cs50.readthedocs.io/cs50.ai/) and [teaching team’s paper](https://cs.harvard.edu/malan/publications/V1fp0567-liu.pdf) belong together. The duck can discuss a bug inside the course environment. The instructors also spell out which forms of assistance they permit. Other courses set their own boundaries.
+[CS50's guide](https://cs50.readthedocs.io/cs50.ai/) explains how the duck uses ChatGPT to give hints in VS Code. [David Malan](https://news.harvard.edu/gazette/story/2026/09/taming-the-duck-for-starters/) described the design and its limits in a Harvard Gazette interview on 25 September 2026. The [teaching team's paper](https://cs.harvard.edu/malan/publications/V1fp0567-liu.pdf) covers the implementation. The enrolment figure comes from [edX](https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science) on 17 December 2026. It counts enrolments in the course across years. The number of people who used the duck is unknown.
 
-### Tutor CoPilot
-
-In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tutor-copilot-human-ai-approach-scaling-real-time-expertise), a human tutor chose how to respond to suggestions. Pupils whose tutors had access were four percentage points more likely to master a topic. The [research team](https://arxiv.org/abs/2410.03017) also reports suggestions pitched at the wrong grade level. This study tested support for a human tutor. The [public repository](https://github.com/rosewang2008/tutor-copilot) contains a tutorial notebook. The full tutoring system is not included.
+On 30 September 2026 the course team fixed a delay when students asked the [duck extension](https://github.com/cs50/ddb50.vsix/pull/25) for help in a new workspace. A [companion fix in help50](https://github.com/cs50/help50.vsix/pull/3) stopped a second click from sending the same question twice.
 
 <a name="assessment-and-feedback"></a>
 
@@ -137,53 +131,15 @@ For a geometry check, remove the right-angle condition from the [built-in triang
 
 ### Gradescope
 
-The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. AI grouping needs an institutional licence and supports multiple choice, maths and text blanks on fixed-template assignments.
+[Dave Doty at UC Davis](https://wheel.ucdavis.edu/blog/uc-davis-faculty-testimonials-gradescope) describes adjusting a shared rubric with teaching assistants as they mark exams. A [rubric edit](https://guides.gradescope.com/hc/en-us/articles/22237994239885-Managing-Regrade-Requests) changes all submissions graded with that item. The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a group before scoring. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes the limits on automatic grouping.
 
-### QuizQuip
-
-[QuizQuip](https://quizquip.com/) lists the supported syllabuses and free account limits. The links below lead to one Singapore science chapter.
-
-[Chapter 2 AI drills](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#ai-practice) · [Public density notes](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#density) · [Developer’s example](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7762659067)
-
-[SudoAI-DEV](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7720665295) builds and runs QuizQuip and submitted this exercise. The clay has a mass of 45 g and a volume of 15 cm³. If a learner picks 0.33 g/cm³, ask them to carry the units through the division. Dividing 15 cm³ by 45 g gives about 0.33 cm³/g, the reciprocal of density. The feedback checks the correct answer by multiplying 3 g/cm³ by 15 cm³ to recover 45 g. Compare that with the block in the public notes, where 24 g ÷ 8 cm³ also gives 3 g/cm³.
-
-On 16 December 2026 we checked the arithmetic, chapter links and [terms](https://quizquip.com/terms). The developer supplied the transcript. We did not run a signed-in drill. The chapter offers three free five-question drills per week with an account. The separate [test builder](https://quizquip.com/sg/ai-practice) draws from a question bank. One selected example cannot establish how consistently the system handles errors.
-
-### Quill Reading for Evidence
-
-[Quill's four drafts](https://www.quill.org/tools/evidence/) | [Student reading on eligibility for school sports](https://www.quill.org/evidence/#/play?anonymous=true&uid=498)
-
-Open the reading and find the concern about pupils leaving school. In the demonstration, Quill asks the writer for a reason twice before pointing out the grammar error in `their worried`. Would you also change `will` to `could`? The words `they are worried` attribute a prediction to critics. The passage gives no measured increase in dropouts.
-
-The explanation above draft three mentions a statistic, but the displayed sentence contains no number. Ask what the 2.7% in the reading measures. It concerns pupils failing courses. We checked the reading and the published feedback on 17 December 2026 without signing in. We did not submit a new answer.
-
-[Stephen Rockwell, Sarah Kelley and Sarah Di Troia at Project Evident (PDF)](https://projectevident.org/wp-content/uploads/2025/10/FINAL-QUILL.ORG-CASE-STUDY-1.pdf#page=7) describe how Quill developed the feedback system in their September 2025 case study. The study of paragraph revision they cite tested a separate sentence-combining tool.
-
-### FeedbackWriter
-
-We could verify the study and its examples but could not confirm a public app for this research tool.
-
-[Section 6.4](https://arxiv.org/html/2602.16820v2#S6.SS4) documents why teaching assistants accepted, edited or dismissed comments. In the [economics course trial](https://arxiv.org/abs/2602.16820), students revised their essays after a teaching assistant reviewed the feedback. The study did not test sending generated comments straight to students.
-
-### Rate My Essay
-
-The [submission page](https://ratemyessay.org/) offers one free essay per day without an account, with a score and three revision suggestions.
-
-[Scoring method](https://ratemyessay.org/grading-accuracy) · [Scores and CSV](https://ratemyessay.org/grading-accuracy/data) · [Operator submission](https://github.com/KaynXu/awesome-ai-education/issues/30)
-
-Find `7526E274A25D` and `ED969486C983` in the vendor’s 5 December 2026 table. Both essays address summer projects. The grader gave both 70/100, which the vendor converts to 4/6. The human scores were 2/6 and 6/6. What would you want to read before giving either writer feedback?
-
-Recounting the 102 rows gives 55 exact matches and 98 within one point. The vendor set the conversion bands on an earlier run of the same essays. These counts check the published arithmetic. Performance on new prompts and the usefulness of the feedback for revision remain open questions.
+The [28 September 2026 release](https://guides.gradescope.com/hc/en-us/articles/27893715730829-Gradescope-Release-Notes) upgraded the platform to handle peak grading loads. The release notes describe changes to web frameworks and operating systems. They do not mention a change to AI grouping.
 
 ### Curipod
 
-In [Curipod’s account of Ysleta Middle School](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual), look for the screenshot of feedback on student writing. The opportunity to revise before the class ends is the useful detail. The vendor’s account cannot isolate the software’s effect on test scores.
+On [3 November 2026](https://curipod.com/c/blog-posts/what-is-curipod-premade-curriculum-aligned-writing-practice) Curipod announced ready-made writing practice for grades 3 to 12 using published texts. Students can revise after seeing feedback and discussing selected responses as a class.
 
-### M-Powering Teachers
-
-The [University of Maryland project page](https://edsi.umd.edu/projects/m-powering-teachers/app) has a public walkthrough and a waiting list. The [app](https://mpoweringteachers.stanford.edu/) requires sign-in. The [method guide](https://edsi.umd.edu/projects/m-powering-teachers/how-it-works) explains how the system checks for words a teacher repeats from a pupil. Try finding an exchange where the teacher repeats a phrase without developing the idea. Would you count it as a follow-up?
-
-[Stanford’s account](https://ed.stanford.edu/news/feedback-ai-driven-tool-improves-teaching-stanford-led-research-finds) includes an example of the feedback shown to instructors. Look at how the instructor’s next turn uses a student’s words. The [trial](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf) used transcripts from an online programming course. A noisy classroom with overlapping speech poses a different transcription problem.
+[Spanish teacher Maris Hawkins](https://marishawkins.wordpress.com/2023/11/19/dipping-your-toes-in-ai-aka-ai-for-the-busy-teacher-curipod-feedback/) tested how changing the teacher's instructions affected the language and focus of feedback. [Curipod's account of Ysleta Middle School](https://curipod.com/case-studies/curipod-case-study-ysleta-bilingual) includes a screenshot of feedback on student writing. The school account comes from the vendor.
 
 <a name="open-source"></a>
 
@@ -197,6 +153,7 @@ The `Open source` tag links to the project's code. The licence applies to that c
 | [DeepTutor](#deeptutor) | [Apache 2.0](https://github.com/HKUDS/DeepTutor/blob/main/LICENSE) | [Model setup and downloads](https://deeptutor.info/) |
 | [OpenMAIC](#openmaic) | [MIT](https://github.com/THU-MAIC/OpenMAIC/blob/main/LICENSE) | [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) |
 | [Open Notebook](#open-notebook) | [MIT](https://github.com/lfnovo/open-notebook/blob/main/LICENSE) | [Docker setup](https://github.com/lfnovo/open-notebook/blob/main/docs/1-INSTALLATION/docker-compose.md) |
+| [CS50 Duck](#cs50-duck) | [GPL 3.0](https://github.com/cs50/ddb50.vsix/blob/ai-duck/LICENSE) | [VS Code extension](https://github.com/cs50/ddb50.vsix) for [CS50.ai](https://cs50.ai/). The licence covers the extension. |
 | [WeduBoard](#weduboard) | [AGPL 3.0](https://github.com/wy51ai/weduboard/blob/main/LICENSE) | [Offline features and model setup](https://github.com/wy51ai/weduboard#readme) |
 
 We checked the licences on 17 December 2026. Star and fork counts for DeepTutor, OpenMAIC and Open Notebook are from 17 December 2026. We checked their guides, releases and code changes without deploying the systems or measuring learning outcomes.
@@ -263,6 +220,8 @@ Students attended two sessions a week for six weeks. Teachers introduced a curri
 
 The two topics were surface tension and fluid flow. Students tried different teaching conditions across the two lessons. The researchers tested students immediately after a tailored physics tutorial or an active class. A general chat window or a test months later would be a different experiment.
 
+<a name="feixiang-laoshi"></a><a name="reading-coach"></a>
+<a name="tutor-copilot"></a><a name="quizquip"></a><a name="quill-reading-for-evidence"></a><a name="feedbackwriter"></a><a name="rate-my-essay"></a><a name="m-powering-teachers"></a>
 <a name="earlier-reviews"></a><a name="classmate-ai"></a><a name="teaching-with-chatgpt"></a><a name="metaso"></a><a name="oatutor"></a>
 <a name="ai-university"></a><a name="whiteboard-ai-tutor"></a><a name="learnnote"></a><a name="shiori"></a><a name="eduaide"></a>
 <a name="teachmate"></a><a name="brisk-teaching"></a><a name="writable"></a><a name="century-tech"></a><a name="flint"></a>
