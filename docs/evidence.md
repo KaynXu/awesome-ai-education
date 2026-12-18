@@ -4,7 +4,7 @@
 
 Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on ease of use and price for Feixiang Laoshi are the maintainer's own. Each section identifies what we checked.
 
-[Lesson planning](#lesson-planning) | [Tutoring](#tutoring) | [Assessment and feedback](#assessment-and-feedback) | [Open source](#open-source) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
+[Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments, assessment and feedback](#assignments-assessment-and-feedback) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
 ## Lesson planning
 
@@ -24,18 +24,6 @@ In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2
 
 [阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
 
-### WeduBoard
-
-The [developer's setup and feature guide](https://github.com/wy51ai/weduboard#readme) separates the offline board and exam editor from the AI features. The latter can use a local model or an API provider.
-
-[WY's release announcement](https://x.com/akokoi1/status/2133574659170062826) | [Whiteboard demo](https://weduboard.com/) | [Source code](https://github.com/wy51ai/weduboard)
-
-The homepage shows how to complete the square for `y = x² - 4x + 3`. Our follow-up keeps the axis of symmetry at `x = 2` and moves the vertex up one unit at a time. The first graph crosses the x-axis at 1 and 3. The second touches it at 2. The third stays above it. Ask students to predict each change before calculating the roots.
-
-For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.8/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
-
-[Version 0.2.8](https://github.com/wy51ai/weduboard/releases/tag/v0.2.8), checked 17 December 2026, supports offline whiteboard work and [paper assembly](https://github.com/wy51ai/weduboard/blob/v0.2.8/docs/EXAM-PAPER.md#L32-L48). AI generation needs a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.8/LICENSE) and commercial licensing.
-
 ### AhaDuck
 
 [懂了鸭](https://dongleya.qq.com/) | [赛车过弯 by 北京烤鸭](https://dongleya.qq.com/community/items/plaza_mxrcxudq_yhwh)
@@ -43,16 +31,6 @@ For a geometry check, remove the right-angle condition from the [built-in triang
 Which rear wheel needs to turn faster? Pick `看原理`, then `比胎迹` to straighten the two tracks. Pause before `开差速` and ask for a prediction. In this left turn the right wheel travels farther. It turns three times while the left wheel turns twice. With equal tyres and no slipping, the longer path takes more revolutions. Ask pupils to sketch a right turn. Would the same wheel travel farther? For a fixed wheel spacing, the ratio of the two distances gets closer to 1 on a wider bend.
 
 [思珞 wrote about AI lesson creation for Duojing](https://www.36kr.com/p/4038398963733378). The article appeared on 36Kr on 23 October 2026. We tried this particular community simulation on 17 December 2026 without signing in. The site labels it AI-generated. We did not create a new card or observe a class.
-
-### Teaching with ChatGPT
-
-The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Year 8 photosynthesis example. In the [EEF trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial), teachers in England spent about 25 fewer minutes per week preparing the science lessons under study. Teachers had five weeks to practise with the guide first. The result concerns planning time. It tells us little about pupil attainment.
-
-### Metaso
-
-[克雷西 at QbitAI](https://www.woshipm.com/share/6304992.html) used Metaso to turn the EyeReal paper into narrated slides. The walkthrough was republished on 10 December 2025. The dinosaur on the cover suggests depth. In [Figure 3a of the paper](https://www.nature.com/articles/s41586-025-09752-y#Fig3), the enlarged city details labelled L and R show what changes between the two views. Ask students to point to a difference before explaining it.
-
-The illustrated article is public. Generating new slides in [Metaso](https://metaso.cn/) uses [credits](https://metaso.cn/meta-user-policy). The paper evaluates a display, so it gives no evidence about teaching with the slides.
 
 ### MagicSchool
 
@@ -68,9 +46,40 @@ Read the passage about patterns in motion in [Dojo’s audit](https://ourdojo.or
 
 Cover page 4 and try question 2 on page 1. Can a pupil name both things clouds can hold using just this passage? The editors say the initial AI rewrite omitted ice crystals even though an answer still mentioned them. The published pack includes the correction. The grade labels describe the intended readers, with no independent measure of reading difficulty.
 
-## Tutoring
+<a name="tutoring"></a>
+
+## Self-study and tutoring
 
 [Comparing tutors with the same percentage problem](tutor-check.md) | [用一道百分数错题比较 AI 家教](tutor-check.md#中文版)
+
+### DeepTutor
+
+[Apache 2.0 · code and setup](https://github.com/HKUDS/DeepTutor) · [Reading for class](https://deeptutor.info/manual/university/course-reading/) · [v1.7.7](https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7)
+
+DeepTutor can search a collection of course materials and show the cited PDF page beside the chat. The [resources guide](https://deeptutor.info/docs/learning-workspace/resources/) describes how to bring an earlier conversation into a new one. The [memory panel](https://deeptutor.info/docs/learning-workspace/memory/) shows which chats, notes and quizzes informed its summaries. Self-hosting requires a configured model provider.
+
+- [OSCHINA](https://www.oschina.net/news/393206) covered the launch on 30 December 2025. [Vin in unwire.hk](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/) described PDF tutoring and practice questions on 10 April 2026.
+- The [PDF preview contributed by lipeh1](https://github.com/HKUDS/DeepTutor/pull/3405) lets readers open a citation beside the chat in v1.7.7. The repository had 68,024 stars and 8,224 forks.
+
+### OpenMAIC
+
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.6.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)
+
+In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
+
+- [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
+- After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
+- A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
+
+### Open Notebook
+
+[MIT · code](https://github.com/lfnovo/open-notebook) · [Docker setup](https://github.com/lfnovo/open-notebook/blob/main/docs/1-INSTALLATION/docker-compose.md) · [Built-in prompts](https://github.com/lfnovo/open-notebook/blob/main/docs/3-USER-GUIDE/transformations.md#built-in-transformations) · [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0)
+
+Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a passage that answers each question. Which questions require another source? The prompt runs on one source at a time and needs a local or hosted model.
+
+- [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
+- The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
+- The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
 
 ### Khanmigo
 
@@ -102,9 +111,23 @@ The [course rules](https://cs50.readthedocs.io/cs50.ai/) and [teaching team’s 
 
 ### Tutor CoPilot
 
-In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tutor-copilot-human-ai-approach-scaling-real-time-expertise), a human tutor chose how to respond to suggestions. Pupils whose tutors had access were four percentage points more likely to master a topic. The [research team](https://arxiv.org/abs/2410.03017) also reports suggestions pitched at the wrong grade level. This study tested support for a human tutor.
+In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tutor-copilot-human-ai-approach-scaling-real-time-expertise), a human tutor chose how to respond to suggestions. Pupils whose tutors had access were four percentage points more likely to master a topic. The [research team](https://arxiv.org/abs/2410.03017) also reports suggestions pitched at the wrong grade level. This study tested support for a human tutor. The [public repository](https://github.com/rosewang2008/tutor-copilot) contains a tutorial notebook. The full tutoring system is not included.
 
-## Assessment and feedback
+<a name="assessment-and-feedback"></a>
+
+## Assignments, assessment and feedback
+
+### WeduBoard
+
+The [developer's setup and feature guide](https://github.com/wy51ai/weduboard#readme) separates the offline board and exam editor from the AI features. The latter can use a local model or an API provider.
+
+[WY's release announcement](https://x.com/akokoi1/status/2133574659170062826) | [Whiteboard demo](https://weduboard.com/) | [Source code](https://github.com/wy51ai/weduboard)
+
+The homepage shows how to complete the square for `y = x² - 4x + 3`. Our follow-up keeps the axis of symmetry at `x = 2` and moves the vertex up one unit at a time. The first graph crosses the x-axis at 1 and 3. The second touches it at 2. The third stays above it. Ask students to predict each change before calculating the roots.
+
+For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.8/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
+
+[Version 0.2.8](https://github.com/wy51ai/weduboard/releases/tag/v0.2.8), checked 17 December 2026, supports offline whiteboard work and [paper assembly](https://github.com/wy51ai/weduboard/blob/v0.2.8/docs/EXAM-PAPER.md#L32-L48). AI generation needs a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.8/LICENSE) and commercial licensing.
 
 ### Gradescope
 
@@ -166,38 +189,21 @@ The [University of Maryland project page](https://edsi.umd.edu/projects/m-poweri
 
 [Stanford’s account](https://ed.stanford.edu/news/feedback-ai-driven-tool-improves-teaching-stanford-led-research-finds) includes an example of the feedback shown to instructors. Look at how the instructor’s next turn uses a student’s words. The [trial](https://web.stanford.edu/~cpiech/bio/papers/teacherfeedback.pdf) used transcripts from an online programming course. A noisy classroom with overlapping speech poses a different transcription problem.
 
-## Open source
+<a name="open-source"></a>
 
-Reviewed 17 December 2026. Star and fork counts below are a snapshot of GitHub interest. The articles describe the software. We checked the linked guides, release notes and changes to the code. We did not deploy these systems or measure student learning. Licenses cover the code. Model services and course materials may have separate terms.
+## Licences and releases
 
-### DeepTutor
+The `Open source` tag links to the project's code. The licence applies to that code. Hosted services, models and teaching materials can have separate terms.
 
-[Apache 2.0 · code and setup](https://github.com/HKUDS/DeepTutor) · [Reading for class](https://deeptutor.info/manual/university/course-reading/) · [v1.7.7](https://github.com/HKUDS/DeepTutor/releases/tag/v1.7.7)
+| Project | Code licence | Setup and maintenance notes |
+| --- | --- | --- |
+| [Aila](#aila) | [MIT](https://github.com/oaknational/oak-ai-lesson-assistant/blob/main/LICENSE) | [Oak](https://github.com/oaknational/oak-ai-lesson-assistant#readme) wrote the setup instructions for its own team. They may be incomplete for other users. |
+| [DeepTutor](#deeptutor) | [Apache 2.0](https://github.com/HKUDS/DeepTutor/blob/main/LICENSE) | [Model setup and downloads](https://deeptutor.info/) |
+| [OpenMAIC](#openmaic) | [MIT](https://github.com/THU-MAIC/OpenMAIC/blob/main/LICENSE) | [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) |
+| [Open Notebook](#open-notebook) | [MIT](https://github.com/lfnovo/open-notebook/blob/main/LICENSE) | [Docker setup](https://github.com/lfnovo/open-notebook/blob/main/docs/1-INSTALLATION/docker-compose.md) |
+| [WeduBoard](#weduboard) | [AGPL 3.0](https://github.com/wy51ai/weduboard/blob/main/LICENSE) | [Offline features and model setup](https://github.com/wy51ai/weduboard#readme) |
 
-The HKUDS team at the University of Hong Kong built a tutor that can refer back to a lecture PDF. Select a step in a proof, ask which assumption it uses and check the cited page. Does the author actually state that assumption there? Self-hosting requires a configured model provider.
-
-- [OSCHINA](https://www.oschina.net/news/393206) covered the launch on 30 December 2025. [Vin in unwire.hk](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/) described PDF tutoring and practice questions on 10 April 2026.
-- The [PDF preview contributed by lipeh1](https://github.com/HKUDS/DeepTutor/pull/3405) lets readers open a citation beside the chat in v1.7.7. The repository had 68,024 stars and 8,224 forks.
-
-### OpenMAIC
-
-[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.6.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)
-
-In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
-
-- [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
-- After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
-- A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
-
-### Open Notebook
-
-[MIT · code](https://github.com/lfnovo/open-notebook) · [Docker setup](https://github.com/lfnovo/open-notebook/blob/main/docs/1-INSTALLATION/docker-compose.md) · [Built-in prompts](https://github.com/lfnovo/open-notebook/blob/main/docs/3-USER-GUIDE/transformations.md#built-in-transformations) · [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0)
-
-Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a passage that answers each question. Which questions require another source? The prompt runs on one source at a time and needs a local or hosted model.
-
-- [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
-- The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
-- The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
+We checked the licences on 17 December 2026. Star and fork counts for DeepTutor, OpenMAIC and Open Notebook are from 17 December 2026. We checked their guides, releases and code changes without deploying the systems or measuring learning outcomes.
 
 ## Classroom studies
 
@@ -312,13 +318,25 @@ The [last change on the default branch](https://github.com/kaorii-ako/Shiori-v1/
 <details>
 <summary>Other earlier reviews</summary>
 
+We retired the ChatGPT planning guide and the Metaso slide walkthrough on 17 December 2026. The original sources remain here for reference.
+
+### Teaching with ChatGPT
+
+The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Year 8 photosynthesis example. In the [EEF trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial), teachers in England spent about 25 fewer minutes per week preparing the science lessons under study. Teachers had five weeks to practise with the guide first. The result concerns planning time. It tells us little about pupil attainment.
+
+### Metaso
+
+[克雷西 at QbitAI](https://www.woshipm.com/share/6304992.html) used Metaso to turn the EyeReal paper into narrated slides. The walkthrough was republished on 10 December 2025. The dinosaur on the cover suggests depth. In [Figure 3a of the paper](https://www.nature.com/articles/s41586-025-09752-y#Fig3), the enlarged city details labelled L and R show what changes between the two views. Ask students to point to a difference before explaining it.
+
+The illustrated article is public. Generating new slides in [Metaso](https://metaso.cn/) uses [credits](https://metaso.cn/meta-user-policy). The paper evaluates a display, so it gives no evidence about teaching with the slides.
+
 ### Eduaide
 
 The teacher story describes planning. A finished lesson with the teacher’s edits would let readers judge what changed.
 
 ### Teachmate
 
-The school stories focus on workload. For planning time, this list points to the trial with a comparison group and a reusable guide.
+The school stories focus on workload. The [ChatGPT trial](#teaching-with-chatgpt) used a comparison group and a reusable guide to study planning time.
 
 ### Brisk Teaching
 

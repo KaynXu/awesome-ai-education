@@ -14,15 +14,19 @@ Link the project name to its official site, app or repository. Start with a plai
 
 ## Open-source projects
 
-For the [Open Source section](../README.md#open-source), check the project's teaching features, license, setup instructions and any required models or external services. Then look for three things together.
+List each project once, under its main use. Link the name to the official product and the `Open source` tag to its code. Check that the licence covers the project itself. A tutorial or demo alone does not qualify for the tag. Record the [licence and setup](evidence.md#licences-and-releases), including required models or external services.
+
+When reviewing a new open-source project, check its teaching features and look for three things together.
 
 - **Independent reporting** by a named journalist or editor. Link a story that explains the project or shows it in use. A passing mention, a directory listing, a sponsored tutorial or a team announcement is insufficient. Trace republications to the original outlet and count a story once.
-- **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md#open-source). There is no minimum star count.
+- **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md). There is no minimum star count.
 - **Ongoing maintenance** that matters to users. Open a recent release or a change on the default branch and describe what it fixed. A new push date can reflect a README edit.
 
-Link the repository first in both lists. A second link can open the hosted app. Put the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
+Record the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
 
-开源项目要有可核对的教学示例、许可证和运行说明。首页优先介绍有独立媒体署名报道、社区关注和持续维护的项目。报道要具体介绍项目，转载只算一次。结合外部贡献、实际使用和 Star、Fork 数判断关注度，不设星数门槛。打开版本记录或默认分支的改动，看看最近解决了什么问题。媒体报道和社区热度都不能证明学习效果。
+每个项目按主要用途只收录一次. 项目名链接官网或应用, `开源` 标签链接官方代码仓库. 确认开源许可覆盖项目本身, 只有教程或演示代码的项目不加标签. 在评审笔记里写明许可证, 运行方式和所需的模型或服务.
+
+推荐开源项目时, 要能核对它的教学功能. 优先看有独立媒体署名报道, 社区关注和持续维护的项目. 报道要具体介绍项目, 转载只算一次. 结合外部贡献, 实际使用和 Star, Fork 数判断关注度, 不设星数门槛. 打开版本记录或默认分支的改动, 看看最近解决了什么问题. 媒体报道和社区热度都不能证明学习效果.
 
 ## Match the claim to the source
 

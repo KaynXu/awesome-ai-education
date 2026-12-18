@@ -46,4 +46,4 @@ Back in the original work, `4/10 = 2/5` is correct. The first equality fails. In
 
 **看看 AI 出的题。** 这道题有没有把选择公分母的机会留给学生？原错题出自[多鲸的实测](evidence.md#doubao-qwen-and-lingguang)。
 
-[返回中文清单](../README.zh-CN.md#评价与反馈)
+[返回中文清单](../README.zh-CN.md#出题-作业批改与反馈)

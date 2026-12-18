@@ -13,33 +13,32 @@
 ## 目录
 
 - [**备课**](#备课)
-- [**学习辅导**](#学习辅导)
-- [**评价与反馈**](#评价与反馈)
-- [**开源项目**](#开源项目)
+- [**自学与辅导**](#自学与辅导)
+- [**出题, 作业批改与反馈**](#出题-作业批改与反馈)
 
 <a name="教学与备课"></a><a name="内容与课程"></a>
 
 ## 备课
 
-- [**Aila**](https://labs.thenational.academy/) - 英国 Oak National Academy 推出的免费 AI 备课助手, 采用英格兰的课程标准. 可以从头备一节课, 也可以从 Oak 现成的课程里挑一节改. 教案, 幻灯片, 练习单和课前课后的小测都能下载编辑. 需要 Oak 账号.
+- [**Aila**](https://labs.thenational.academy/) [`开源`](https://github.com/oaknational/oak-ai-lesson-assistant) - 英国 Oak National Academy 推出的免费 AI 备课助手, 采用英格兰的课程标准. 可以从头备一节课, 也可以从 Oak 现成的课程里挑一节改. 教案, 幻灯片, 练习单和课前课后的小测都能下载编辑. 需要 Oak 账号.
 
 - [**飞象老师**](https://www.feixianglaoshi.com/) - 一个制作课程材料的平台. 最初只是想用 AI 给老师们的课件添砖加瓦, 现在已经能做 PPT, 3D 模拟和课堂游戏了. 界面简洁, 很容易上手, 像和 Agent 聊天一样, 把想法说出来就能生成课件. 采用积分制, Token 和积分具体怎么换算我没弄明白, 但用下来总体不算贵. 资源广场上有很多其他老师做的课件, 非常值得一看.
 
-- [**WeduBoard 出题白板**](https://weduboard.com/) - 一款能直接拿板书出题的开源白板. 圈一下手写的题目或贴进来的截图, 就能让 AI 出几道变式题. 上课投屏时可以先把答案藏起来, 课后从题库挑几道组卷, 分别导出学生版和教师版 PDF. 白板和组卷离线就能用, AI 识题和出题需要自己配本地模型或填 API Key. [源码](https://github.com/wy51ai/weduboard)
-
 - [**懂了鸭**](https://dongleya.qq.com/) - 腾讯做的互动学习平台. 家长和老师用几句话就能把一个知识点做成互动绘本, 3D 演示或小游戏. 这些作品在懂了鸭里叫 "奇妙卡". 广场上有很多现成的卡片可以直接玩, 也可以拿来改.
-
-- [**Teaching with ChatGPT**](https://teachingwithchatgpt.org.uk/explore) - 一份免费的英文指南, 教中小学老师怎么用 ChatGPT 备课. 里面保留了老师和 ChatGPT 来回修改的对话. 初稿出来以后, 老师是怎么接着提要求, 调整难度, 把个人练习改成全班活动的, 都能看得到.
-
-- [**秘塔 AI 搜索**](https://metaso.cn/) - 一个能把资料做成有声课件的 AI 搜索引擎. 首页的 "学点啥" 可以直接读论文, 文档和网页, 自动生成带语音讲解的 PPT. 播放时遇到陌生的术语, 点一下就能看解释. 生成课件会消耗积分.
 
 - [**MagicSchool**](https://www.magicschool.ai/) - 面向中小学老师的 AI 工具箱, 有免费版. 备课, 出题, 写评语都有单独的入口. 其中的分级阅读工具能把同一篇文章改成几种难度, 方便英语水平不同的学生一起读. 标的年级不一定准, 有些文章改完还是偏难.
 
 - [**ClassMate AI**](https://classmateai.net/) - 一款帮老师成套准备英文教学材料的备课工具. 输入一个主题, 教案, 练习单, 小测和评分标准就都配齐了. 也可以单独改写一篇阅读材料, 或者写成绩单评语. 学生不用注册, 老师可以免费试用 7 天.
 
-<a name="辅导与学习支持"></a>
+<a name="辅导与学习支持"></a><a name="学习辅导"></a>
 
-## 学习辅导
+## 自学与辅导
+
+- [**DeepTutor**](https://deeptutor.info/) [`开源`](https://github.com/HKUDS/DeepTutor) - 香港大学 HKUDS 团队做的 AI 自学助手. 记忆和资料检索做得尤其好. 把一门课的教材, 讲义和论文放在一起, 它就能从里面找答案, 点开引用还能直接翻到原文那一页. 下次接着学时, 还能调出上次的对话, 看它从笔记和练习里记住了什么. 自己部署需要配置模型.
+
+- [**OpenMAIC**](https://open.maic.chat/) [`开源`](https://github.com/THU-MAIC/OpenMAIC) - 清华大学团队做的 AI 互动课堂. 上传一份资料, 它就能照着资料给你上一堂课, 连老师和同学都是 AI 扮演的. 老师会翻课件, 写板书, 讲到一半可以随时打断它提问, 还可以和同学讨论.
+
+- [**Open Notebook**](https://www.open-notebook.ai/) [`开源`](https://github.com/lfnovo/open-notebook) - 一款类似 NotebookLM 的笔记软件, 可以自己部署. PDF, 网页, 视频和录音都能放进同一本笔记里. 提问时可以同时查多份资料, 回答附有出处. 还可以把资料做成多人对谈的播客. 支持本地模型和云端 API.
 
 - [**Khanmigo**](https://khanmigo.ai/) - 可汗学院的 AI 家教. 在可汗学院做练习时, 它能看到你正在做的题, 不用再把题目复制到另一个聊天窗口里. 卡在哪一步就从哪一步开始聊. 学生个人订阅目前只对美国用户开放, 教师备课工具可以免费用.
 
@@ -55,9 +54,11 @@
 
 - [**北大问学**](https://ask.pku.edu.cn/) - 北京大学的校内 AI 教学平台, 核心是董彬团队开发的助教 Brainiac Buddy. 老师可以用课程资料建知识库, 拟教学大纲, 出练习题. 学生可以就课件内容提问, 也能用它读文献. 仅限北大师生使用.
 
-<a name="教师发展与教练"></a>
+<a name="教师发展与教练"></a><a name="评价与反馈"></a>
 
-## 评价与反馈
+## 出题, 作业批改与反馈
+
+- [**WeduBoard 出题白板**](https://weduboard.com/) [`开源`](https://github.com/wy51ai/weduboard) - 一款能直接拿板书出题和组卷的电子白板. 圈一下手写的题目或贴进来的截图, 就能让 AI 出几道变式题. 上课投屏时可以先把答案藏起来, 课后从题库挑几道组卷, 分别导出学生版和教师版 PDF. 白板和组卷离线就能用, AI 识题和出题需要自己配本地模型或填 API Key.
 
 - [**Gradescope**](https://www.gradescope.com/) - 一款适合大班课的在线阅卷平台. 纸质试卷扫描上传后, 几位助教可以按题分工批改. AI 会把同一道题的相似答案分到一组, 老师确认后就能整组给分. 自动分组需要学校购买授权, 只支持固定版式试卷上的部分题型.
 
@@ -79,17 +80,9 @@
 
 - [**M-Powering Teachers**](https://edsi.umd.edu/projects/m-powering-teachers/app) - 一款帮老师回顾课堂互动的录音分析工具. 它能把课堂录音转成文字, 统计老师讲了多长时间, 找出开放式提问, 还会标出老师接着学生的回答往下讲的片段. 官网有演示, 目前试用需要排队申请.
 
-## 开源项目
+<a name="开源项目"></a><a name="实践证据"></a><a name="课堂实践与研究"></a>
 
-- [**DeepTutor**](https://github.com/HKUDS/DeepTutor) - 香港大学 HKUDS 团队开源的 AI 家教. 可以把教材, 讲义和论文按课程整理起来. 读 PDF 时选中一段就能提问, 引用的原文可以在对话旁边直接打开, 不用自己来回翻页. 笔记能导出成 Markdown, 也可以保存带批注的 PDF. 自己部署需要配置模型.
-
-- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - 清华大学团队做的开源 AI 模拟课堂. 给它一个主题或一份资料, 它会安排一堂课, 连老师和同学都由 AI 扮演. 老师能边讲边写板书, 你可以随时插话提问, 也能和同学讨论. 想体验可以直接去[网页版](https://open.maic.chat/).
-
-- [**Open Notebook**](https://github.com/lfnovo/open-notebook) - 一款类似 NotebookLM 的开源笔记软件, 可以自己部署. PDF, 网页, 视频和录音都能放进同一本笔记里. 提问时可以同时查多份资料, 回答附有出处. 还可以把资料做成多人对谈的播客. 支持本地模型和云端 API.
-
-<a name="实践证据"></a><a name="课堂实践与研究"></a>
-
-[课堂实践与研究](docs/evidence.md#课堂实践与研究) | [开源项目的版本与评审记录](docs/evidence.md#open-source)
+[课堂实践与研究](docs/evidence.md#课堂实践与研究) | [开源许可与版本记录](docs/evidence.md#licences-and-releases)
 
 <a name="策展方式"></a><a name="观察名单"></a><a name="学校运营与治理"></a>
 

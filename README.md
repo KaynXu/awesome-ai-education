@@ -13,33 +13,32 @@
 ## Contents
 
 - [**Lesson Planning**](#lesson-planning)
-- [**Tutoring**](#tutoring)
-- [**Assessment and Feedback**](#assessment-and-feedback)
-- [**Open Source**](#open-source)
+- [**Self-Study and Tutoring**](#self-study-and-tutoring)
+- [**Assignments, Assessment and Feedback**](#assignments-assessment-and-feedback)
 
 <a name="teaching-and-lesson-design"></a><a name="content-and-curriculum"></a>
 
 ## Lesson Planning
 
-- [**Aila**](https://labs.thenational.academy/) - A free lesson planner from Oak National Academy for teachers following the curriculum in England. Start with an existing Oak lesson or build your own. The lesson plan, slides, worksheet and two quizzes are all editable after download. Requires an Oak account.
+- [**Aila**](https://labs.thenational.academy/) [`Open source`](https://github.com/oaknational/oak-ai-lesson-assistant) - A free lesson planner from Oak National Academy for teachers following the curriculum in England. Start with an existing Oak lesson or build your own. The lesson plan, slides, worksheet and two quizzes are all editable after download. Requires an Oak account.
 
 - [**Feixiang Laoshi**](https://www.feixianglaoshi.com/) - A Chinese platform for making teaching materials. It started out helping teachers spruce up their slides and now makes entire presentations, 3D simulations and classroom games. The interface is simple. Just describe what you want in a chat. I couldn't work out how tokens translate into credits, but I found it reasonably priced. The gallery of other teachers' work is well worth browsing.
 
-- [**WeduBoard**](https://weduboard.com/) - An open-source whiteboard for teachers who write their own questions. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key. [Source code](https://github.com/wy51ai/weduboard).
-
 - [**AhaDuck**](https://dongleya.qq.com/) - A Chinese interactive learning platform from Tencent. Parents and teachers can turn a short description into a 3D demonstration, picture book or game. The gallery lets you try other people's interactive cards and adapt them for your own lessons.
-
-- [**Teaching with ChatGPT**](https://teachingwithchatgpt.org.uk/explore) - A free guide in English for primary and secondary teachers. It includes the actual ChatGPT conversations, from the initial request to the follow-ups teachers use to change the reading level or turn an individual task into a whole-class activity.
-
-- [**Metaso**](https://metaso.cn/) - A Chinese AI search engine that also makes narrated slide decks. Its "学点啥" feature accepts papers, documents and web links. While the slides play, you can click an unfamiliar term for an explanation. Generating a deck uses credits.
 
 - [**MagicSchool**](https://www.magicschool.ai/) - A collection of AI tools for school teachers, with separate forms for planning lessons, making quizzes and writing feedback. The reading tools can adapt one text for several grades. The results sometimes read well above the requested level. A free plan is available.
 
 - [**ClassMate AI**](https://classmateai.net/) - A lesson planning tool for teachers working in English. One topic gives you a matching lesson plan, worksheet, quiz and marking rubric. Separate tools adapt reading passages and draft report card comments. Teachers get a seven-day free trial. Students don't need accounts.
 
-<a name="tutoring-and-learner-support"></a>
+<a name="tutoring-and-learner-support"></a><a name="tutoring"></a>
 
-## Tutoring
+## Self-Study and Tutoring
+
+- [**DeepTutor**](https://deeptutor.info/) [`Open source`](https://github.com/HKUDS/DeepTutor) - An AI study companion from HKUDS at the University of Hong Kong. Its strengths are memory and source retrieval. It searches your textbooks, lecture notes and papers, then opens the cited page alongside its answer. You can pick up an earlier conversation and see what it remembers from your notes and quizzes. Self-hosting requires a model.
+
+- [**OpenMAIC**](https://open.maic.chat/) [`Open source`](https://github.com/THU-MAIC/OpenMAIC) - An interactive classroom from Tsinghua University. Upload course materials and it builds a lesson around them, complete with an AI teacher and classmates. The teacher talks through the slides and writes on a whiteboard. You can interrupt with questions or join a class discussion.
+
+- [**Open Notebook**](https://www.open-notebook.ai/) [`Open source`](https://github.com/lfnovo/open-notebook) - A self-hosted alternative to NotebookLM. Keep PDFs, web pages, videos and audio in one notebook, ask questions across them and follow citations back to the source. It can also turn the material into a podcast with several speakers. You choose the models, including local ones.
 
 - [**Khanmigo**](https://khanmigo.ai/) - Khan Academy's AI tutor can see the exercise you have open. You can ask about the step you are stuck on without copying the problem into a separate chat. Individual tutoring subscriptions are currently limited to the US. Teachers can use the planning tools for free.
 
@@ -55,9 +54,11 @@
 
 - [**北大问学 (Peking University)**](https://ask.pku.edu.cn/) - Peking University's teaching platform is built around Brainiac Buddy, an AI assistant developed by Bin Dong's team. Instructors can organise course materials, plan a syllabus and draft exercises. Students can ask about lectures and papers. Access is limited to PKU faculty and students.
 
-<a name="teacher-development-and-coaching"></a>
+<a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a>
 
-## Assessment and Feedback
+## Assignments, Assessment and Feedback
+
+- [**WeduBoard**](https://weduboard.com/) [`Open source`](https://github.com/wy51ai/weduboard) - A digital whiteboard for writing questions and assembling tests. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key.
 
 - [**Gradescope**](https://www.gradescope.com/) - A grading platform for large classes and teaching teams. Instructors can scan paper exams and divide the marking by question. AI groups similar answers for an instructor to check and score together. Automatic grouping requires an institutional licence and supports selected question types on fixed-layout assignments.
 
@@ -79,17 +80,9 @@
 
 - [**M-Powering Teachers**](https://edsi.umd.edu/projects/m-powering-teachers/app) - A tool for teachers reviewing recordings of their own lessons. It transcribes the class, measures teacher talk time and flags open questions and moments when a teacher builds on a student's idea. The public site has a walkthrough and a waiting list.
 
-## Open Source
+<a name="open-source"></a><a name="field-evidence"></a><a name="classroom-studies"></a>
 
-- [**DeepTutor**](https://github.com/HKUDS/DeepTutor) - An open-source tutor from HKUDS at the University of Hong Kong. Build a course library from textbooks, lecture notes and papers. You can ask about a passage while reading a PDF, open the cited page beside the chat and export notes as Markdown or an annotated PDF. Self-hosting requires a model.
-
-- [**OpenMAIC**](https://github.com/THU-MAIC/OpenMAIC) - An open-source virtual classroom from Tsinghua University. Give it a topic or document and it builds a lesson with an AI teacher and classmates. The teacher can talk through slides and draw on a whiteboard. You can interrupt with a question or join a discussion. [Web app](https://open.maic.chat/).
-
-- [**Open Notebook**](https://github.com/lfnovo/open-notebook) - A self-hosted alternative to NotebookLM. Keep PDFs, web pages, videos and audio in one notebook, ask questions across them and follow citations back to the source. It can also turn the material into a podcast with several speakers. You choose the models, including local ones.
-
-<a name="field-evidence"></a><a name="classroom-studies"></a>
-
-[Classroom studies](docs/evidence.md#classroom-studies) | [Open-source releases and reviews](docs/evidence.md#open-source)
+[Classroom studies](docs/evidence.md#classroom-studies) | [Licences and releases](docs/evidence.md#licences-and-releases)
 
 <a name="how-curation-works"></a><a name="watchlist"></a><a name="school-operations-and-governance"></a>
 
