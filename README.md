@@ -56,6 +56,8 @@
 
 - [**WeduBoard**](https://weduboard.com/) [`Open source`](https://github.com/wy51ai/weduboard) - A digital whiteboard for writing questions and assembling tests. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key.
 
+- [**Medly**](https://www.medlyai.com/uk) - A well-rounded AI revision platform for GCSE, IGCSE and A-Level students. Past papers and mark schemes are organised by exam board. You can write directly on screen or upload an entire paper you've completed by hand. For each question, Medly shows where you lost marks, what the mark scheme expected and which parts of the syllabus to revisit. It marks one uploaded paper a day for free.
+
 - [**Gradescope**](https://www.gradescope.com/) - An online grading platform for teams marking the same exam. Scan the papers and divide the questions among graders. If someone spots a valid solution halfway through, changing a rubric item updates every paper already marked with it. With an institutional licence, AI can group similar answers on some fixed-template questions for a grader to review and score together.
 
 - [**Curipod**](https://curipod.com/) - A classroom reading and writing platform for grades 3 to 12. Lessons pair published texts with writing prompts. Students write at the same time and each gets AI feedback on one strength and one thing to improve. The teacher can project a few responses for discussion while everyone still has time to revise.
