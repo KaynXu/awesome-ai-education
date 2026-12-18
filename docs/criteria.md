@@ -22,7 +22,7 @@ When reviewing a new open-source project, check its teaching features and look f
 - **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md). There is no minimum star count.
 - **Ongoing maintenance** that matters to users. Open a recent release or a change on the default branch and describe what it fixed. A new push date can reflect a README edit.
 
-Record the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
+Record the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. When retiring an entry, leave the rationale in the pull request. Git preserves the original sources and credits.
 
 每个项目按主要用途只收录一次. 项目名链接官网或应用, `开源` 标签链接官方代码仓库. 确认开源许可覆盖项目本身, 只有教程或演示代码的项目不加标签. 在评审笔记里写明许可证, 运行方式和所需的模型或服务.
 

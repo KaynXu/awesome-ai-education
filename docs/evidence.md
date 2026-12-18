@@ -1,6 +1,6 @@
 # Review notes
 
-[English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
+[English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
 Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on ease of use and price for Feixiang Laoshi are the maintainer's own. Each section identifies what we checked.
 
@@ -34,17 +34,11 @@ Which rear wheel needs to turn faster? Pick `看原理`, then `比胎迹` to str
 
 ### MagicSchool
 
-The [product page](https://www.magicschool.ai/) describes the teaching tools. [Plan details](https://www.magicschool.ai/pricing) list the free tier for teachers.
+[MagicSchool](https://www.magicschool.ai/) lets teachers adapt reading material and [configure a chatbot](https://www.magicschool.ai/tools/custom-chatbot) with their own files and instructions. The [pricing table](https://www.magicschool.ai/pricing) lists Student Rooms under Plus and Enterprise. Teachers can use the basic planning tools for free.
 
-Read the passage about patterns in motion in [Dojo’s audit](https://ourdojo.org/publications/magicschool-evaluation). Where would a reader need to stop and unpack a sentence? The [data](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv) include the prompts, generated texts and reasons for each judgement. An automated evaluator rated the passages. The researchers did not test third graders’ comprehension.
+[Leigh Paterson at KUNC](https://www.kunc.org/news/2026-05-11/most-colorado-teachers-use-ai-heres-what-that-looks-like-in-class) interviewed Stephen Kelly, a teacher at Broomfield High School in Colorado, on how he set up tutors to ask follow-up questions before giving answers. The report appeared on 11 May 2026. [思珞 at Duojing](https://www.36kr.com/p/3937907925040262) covered the shift from individual teacher accounts to district purchases on 14 August 2026.
 
-### ClassMate AI
-
-[ClassMate AI](https://classmateai.net/) lists the lesson kit, individual tools and a seven-day trial. Students do not need accounts.
-
-[Vendor’s editing notes](https://classmateai.net/blog/adapt-reading-level-grade-6-to-grade-3) · [Reading pack (PDF)](https://classmateai.net/resources/ClassMate_AI_Reading_Sample.pdf) · [Founder submission](https://github.com/KaynXu/awesome-ai-education/issues/11)
-
-Cover page 4 and try question 2 on page 1. Can a pupil name both things clouds can hold using just this passage? The editors say the initial AI rewrite omitted ice crystals even though an answer still mentioned them. The published pack includes the correction. The grade labels describe the intended readers, with no independent measure of reading difficulty.
+[Dojo](https://ourdojo.org/publications/magicschool-evaluation) used an automated evaluator to assess the reading level of new passages from the Informational Texts tool. The [third-grade results](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv) include texts rated too hard for the intended readers. The study did not test the separate tool for adapting an existing text or measure children's comprehension.
 
 <a name="tutoring"></a>
 
@@ -83,15 +77,27 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 
 ### Khanmigo
 
-[Khan Academy's FAQ](https://khanmigo.ai/) distinguishes free tools for teachers from [individual tutoring subscriptions](https://www.khanmigo.ai/learners) in the US. Schools and districts can arrange classroom access separately.
+[Khan Academy's FAQ](https://khanmigo.ai/) distinguishes free tools for teachers from [individual tutoring subscriptions](https://www.khanmigo.ai/learners) in the US. The [teacher tools page](https://support.khanacademy.org/hc/en-us/articles/28467553186317-What-locales-are-Khanmigo-s-Free-Teacher-Tools-available-in) lists regional availability. [Schools and districts](https://support.khanacademy.org/hc/en-us/articles/14799155077261-Can-I-give-my-students-access-to-Khanmigo) can arrange classroom access separately.
+
+On 27 August 2026, [Khan Academy](https://blog.khanacademy.org/new-ai-tools-bring-interactive-diagrams-and-targeted-practice-thanks-to-khan-academys-partnership-with-google-org/) described a change to maths and science tutoring. When a student moves a line segment on a graph, Khanmigo can respond to its new position.
 
 In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-more/khanmigo-for-students/x5443352261243283%3Aintroducing-khanmigo/x5443352261243283%3Alearning-with-khanmigo/v/khanmigo-for-students-how-to-use-math-or-science-tutoring-on-khanmigo), the tutor can see the exercise the learner has open. Compare a request for help with a specific step against a request to solve the whole problem. The video shows a selected interaction. An [external review](https://journals.library.columbia.edu/index.php/SALT/article/view/12869) looked at language learning, so it cannot establish a maths outcome.
 
 ### ChatGPT study mode
 
-In [OpenAI’s game theory transcript](https://openai.com/index/chatgpt-study-mode/), find Parker Jones and stop before the student replies. A die roll introduces chance. Deciding whether to cooperate also requires thinking about another person’s choice. Ask the learner to invent a game with both elements.
+[OpenAI's study mode guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) covers file uploads, follow-up questions and quizzes. [Interactive maths and science diagrams](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/) arrived on 10 March 2026. Students can change a variable inside the conversation and see how the graph changes. [Interactive controls](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt) also appear in ordinary chats. Their availability depends on the question and the tools enabled in that chat.
 
-[梦晨 at QbitAI](https://finance.sina.com.cn/stock/t/2025-07-30/doc-infifepa8547531.shtml) covered the demonstration on 30 July 2025. It is a selected conversation. OpenAI’s [guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) describes how to try the mode and warns that replies can contain errors.
+[梦晨 at QbitAI](https://finance.sina.com.cn/stock/t/2025-07-30/doc-infifepa8547531.shtml) covered [OpenAI's study mode demonstration](https://openai.com/index/chatgpt-study-mode/) on 30 July 2025. The transcript predates the interactive diagrams.
+
+<a name="doubao-qwen-and-lingguang"></a>
+
+### Doubao
+
+[Doubao](https://www.doubao.com/chat/) supports photo input and voice conversations in its [mobile app](https://apps.apple.com/cn/app/id6459478672).
+
+[思珞's comparison for Duojing](https://www.36kr.com/p/3592489796092160), published on 36Kr on 12 December 2025, took the same fraction error through diagnosis, practice and feedback. The prompt asked the assistants to assume the learner had improved. The replies tell us nothing about actual progress.
+
+Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
 ### Reading Coach
 
@@ -132,16 +138,6 @@ For a geometry check, remove the right-angle condition from the [built-in triang
 ### Gradescope
 
 The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. AI grouping needs an institutional licence and supports multiple choice, maths and text blanks on fixed-template assignments.
-
-### Doubao, Qwen and Lingguang
-
-The three entries describe different features of the mobile apps. [Doubao's App Store listing](https://apps.apple.com/cn/app/id6459478672) covers voice and photo input. [Sina Tech](https://finance.sina.com.cn/tech/2026-03-17/doc-inhrhicw9568447.shtml) reported on Qwen's full-page marking and printable practice books on 17 March 2026. [Lingguang's Google Play listing](https://play.google.com/store/apps/details?hl=zh&id=com.antgroup.leopard.android) describes interactive mini-apps. Features can differ on the web.
-
-[豆包 · Doubao](https://www.doubao.com/chat/) · [千问 · Qwen](https://www.qianwen.com/chat/) · [灵光 · Lingguang](https://www.lingguang.com/)
-
-[思珞’s comparison for Duojing](https://www.36kr.com/p/3592489796092160), published on 36Kr on 12 December 2025, took the same fraction error through diagnosis, practice and feedback. The prompt asked the assistants to **assume** the learner had improved. Their encouraging replies therefore tell us nothing about actual progress.
-
-Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
 ### QuizQuip
 
@@ -267,151 +263,11 @@ Students attended two sessions a week for six weeks. Teachers introduced a curri
 
 The two topics were surface tension and fluid flow. Students tried different teaching conditions across the two lessons. The researchers tested students immediately after a tailored physics tutorial or an active class. A general chat window or a test months later would be a different experiment.
 
-## Earlier reviews
-
-The [previous evidence ledger](https://github.com/KaynXu/awesome-ai-education/blob/3044598b0f0356473350f57d08155bba82535bfe/docs/evidence.md) preserves the original sources, dates and disclosures. The list used to publish a watchlist. New proposals now stay in [Issues](https://github.com/KaynXu/awesome-ai-education/issues) until the public material justifies a recommendation.
-
-On 15 December 2026 we moved five projects here after [reviewing their coverage, community interest and maintenance](criteria.md#open-source-projects). Their examples and contributor credits remain available below.
-
-### OATutor
-
-[MIT · code](https://github.com/CAHLR/OATutor) · [Study materials](https://github.com/CAHLR/OATutor-GPT-Study) · [Published experiment](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304013)
-
-The base system estimates mastery from a learner’s answers. The experiment compared different sources of hints. The authors report that many generated hints initially failed their quality checks. Check the authors’ method of sampling several responses to detect errors.
-
-[UC Berkeley](https://ai.berkeley.edu/tools-training/ai-use-case-library/adaptive-tutoring-chemistry-education) documents a chemistry use case. The maths experiment recruited adults on Mechanical Turk. [Brooke Schultz in Education Week](https://www.edweek.org/technology/the-new-teachers-aides-ai-tutors/2025/02) mentions OATutor briefly in a wider story on AI tutors. The [November change to mastery scoring](https://github.com/CAHLR/OATutor/commit/376c67560c6f965d6be15a39f57de12a7ea35e89) shows continued work. We kept the research here because the article gives little detail on the project itself.
-
-### AI University
-
-[MIT · code](https://github.com/b1n9ui/ai-university) · [Interactive diagram](https://b1n9ui.github.io/ai-university/en/#/lesson/limit-intuition?view=visual) · [English text](https://b1n9ui.github.io/ai-university/en/books/calculus-1/limit-intuition/) · [中文课文](https://b1n9ui.github.io/ai-university/books/calculus-1/limit-intuition/) · [Owner submission](https://github.com/KaynXu/awesome-ai-education/issues/17)
-
-In Calculus I, §2.1, set the distance from 1 to 0.01. The two readings are 1.99 and 2.01. Switch to the jump and set the distance again. The readings stay at 1 and 3. Ask why the readings approach the same number in only one graph, then check the algebra.
-
-AI generated the text before publication. The diagrams calculate locally without a model or sign-in. The project separates the MIT site code from the CC0 original text and says the lessons have not had individual human review. We checked this example only.
-
-The [27 October calculus update](https://github.com/b1n9ui/ai-university/commit/6777837dbd46ac8ee6476ea77ea6385dbc8d59f6) improved the lessons. We found little evidence of use beyond the project and no independent reporting on the lessons.
-
-### Whiteboard AI Tutor
-
-[MIT · code](https://github.com/molly554/whiteboard-ai-tutor) · [Side-by-side player](https://molly554.github.io/whiteboard-ai-tutor/compare.html) · [Community submission](https://github.com/KaynXu/awesome-ai-education/issues/25)
-
-Replay the same question twice and pause where a model changes the drawing. The player uses recorded lessons. Generating new ones requires a model API key. The maintainers judged the boards, without measuring student learning.
-
-The [14 December gallery fix](https://github.com/molly554/whiteboard-ai-tutor/commit/485b35f024f59acfc864dae867b792b946861e95) and 619 stars show maintenance and community interest. We found the team’s own comparisons and directory listings, but no independent report on the project.
-
-### LearnNote
-
-[Apache 2.0 · code](https://github.com/hurry060215-tech/learnnote-assistant) · [Sample lesson in Chinese](https://hurry060215-tech.github.io/learnnote-assistant/#cue-air) · [Developer submission](https://github.com/KaynXu/awesome-ai-education/issues/16)
-
-The pavement temperatures differ by 8°C across two locations. The air temperatures differ by only 1°C. At 01:05 the speaker changes what is being measured. The fixed example illustrates how to check a summary against its source. Remote model use can send lesson content off the device.
-
-[Version 0.2.24](https://github.com/hurry060215-tech/learnnote-assistant/commit/4b03b45c816d1b4b5ba27cb22ca8f1e49cf3a4e2) added practice linked to source material on 14 December. We could verify active development, but found little evidence of wider use or independent coverage.
-
-### Shiori
-
-[MIT · code](https://github.com/kaorii-ako/Shiori-v1) · [Demo](https://shiori-v1.vercel.app/demo) · [Original contribution](https://github.com/KaynXu/awesome-ai-education/pull/3)
-
-The demo lets readers inspect the study planner without providing a key. For a self-hosted setup, the project documents Supabase and a model key for AI features. Review a generated flashcard against the source note before scheduling it for repetition.
-
-The [last change on the default branch](https://github.com/kaorii-ako/Shiori-v1/commit/ccf7f3b7a1bfaec1c0102d24ac7174c762224283) was a due-date fix on 25 July. We could not verify more recent maintenance or independent coverage.
-
-<details>
-<summary>Other earlier reviews</summary>
-
-We retired the ChatGPT planning guide and the Metaso slide walkthrough on 17 December 2026. The original sources remain here for reference.
-
-### Teaching with ChatGPT
-
-The [teachers’ guide](https://teachingwithchatgpt.org.uk/explore) includes a Year 8 photosynthesis example. In the [EEF trial](https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/choices-in-edtech-using-generative-ai-chatgpt-for-ks3-science-lesson-preparation-2024-teacher-choices-trial), teachers in England spent about 25 fewer minutes per week preparing the science lessons under study. Teachers had five weeks to practise with the guide first. The result concerns planning time. It tells us little about pupil attainment.
-
-### Metaso
-
-[克雷西 at QbitAI](https://www.woshipm.com/share/6304992.html) used Metaso to turn the EyeReal paper into narrated slides. The walkthrough was republished on 10 December 2025. The dinosaur on the cover suggests depth. In [Figure 3a of the paper](https://www.nature.com/articles/s41586-025-09752-y#Fig3), the enlarged city details labelled L and R show what changes between the two views. Ask students to point to a difference before explaining it.
-
-The illustrated article is public. Generating new slides in [Metaso](https://metaso.cn/) uses [credits](https://metaso.cn/meta-user-policy). The paper evaluates a display, so it gives no evidence about teaching with the slides.
-
-### Eduaide
-
-The teacher story describes planning. A finished lesson with the teacher’s edits would let readers judge what changed.
-
-### Teachmate
-
-The school stories focus on workload. The [ChatGPT trial](#teaching-with-chatgpt) used a comparison group and a reusable guide to study planning time.
-
-### Brisk Teaching
-
-The district stories document rollout. The current feedback section prioritises examples of the comments that reached students and what they revised.
-
-### Writable
-
-The research summaries cover writing pedagogy more broadly than the current AI features.
-
-### CENTURY Tech
-
-The study is useful for a specific adoption question. [OATutor](#oatutor) gives readers a closer look at the adaptive model and the hint materials.
-
-### Flint
-
-A product overview and a review listing left too little of a complete exchange between a pupil and a teacher to inspect.
-
-### Diffit
-
-We could not reliably reopen the classroom study at the recorded address. A stable source paired with an original and adapted text would help.
-
-### SchoolAI
-
-The vendor’s study discusses student thinking. A sequence of student responses and teacher interventions would make that claim easier to examine.
-
-### Merlyn
-
-Voice control for classroom equipment is a different task from working on a learner’s understanding.
-
-### Edthena AI Coach
-
-The research index covers several coaching products. The transcript example in M-Powering Teachers connects a specific intervention to a study.
-
-### Chalkie
-
-A generated worksheet alongside a teacher’s corrected copy would add something distinct to the planning section.
-
-### QuizVerse
-
-The recorded URL now displays Curio branding. We could not verify the old entry against the same product.
-
-### Kira Learning
-
-The primary site did not respond reliably during this review.
-
-### Cognii
-
-The grant record documents development. It leaves the current learner experience unclear.
-
-### Nolej
-
-The old link redirected. A stable lesson with the original material and a finished activity would be more useful.
-
-### Mindsmith
-
-The product tour shows course authoring. An example of how learners respond to an activity would add a different perspective.
-
-### Google Learn About
-
-The recorded link led to a signup page. We could not inspect a public learning session there.
-
-### StudyArena
-
-Blind voting elicits preferences. We would also want a worked example of how learners check a preferred answer for correctness.
-
-### Corrigi
-
-The guide describes printing and scanning. An example of a teacher resolving an ambiguous mark would make the grading process easier to evaluate.
-
-### soclever
-
-The course preview shows several ways to present a topic. A complete practice exchange with a wrong answer and a retry would show how the tutor responds.
-
-### AI Code Detector
-
-The maker’s synthetic sample illustrates the report format. The vendor also documents false positives. We do not recommend inferring authorship or misconduct from detection scores.
-
-</details>
+<a name="earlier-reviews"></a><a name="classmate-ai"></a><a name="teaching-with-chatgpt"></a><a name="metaso"></a><a name="oatutor"></a>
+<a name="ai-university"></a><a name="whiteboard-ai-tutor"></a><a name="learnnote"></a><a name="shiori"></a><a name="eduaide"></a>
+<a name="teachmate"></a><a name="brisk-teaching"></a><a name="writable"></a><a name="century-tech"></a><a name="flint"></a>
+<a name="diffit"></a><a name="schoolai"></a><a name="merlyn"></a><a name="edthena-ai-coach"></a><a name="chalkie"></a>
+<a name="quizverse"></a><a name="kira-learning"></a><a name="cognii"></a><a name="nolej"></a><a name="mindsmith"></a>
+<a name="google-learn-about"></a><a name="studyarena"></a><a name="corrigi"></a><a name="soclever"></a><a name="ai-code-detector"></a>
+
+[Previous version with original sources and contributor credits](https://github.com/KaynXu/awesome-ai-education/blob/cf441c4f3dcc57916b57bae473d695b647375818/docs/evidence.md)

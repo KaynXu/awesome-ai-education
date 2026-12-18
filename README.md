@@ -26,9 +26,7 @@
 
 - [**AhaDuck**](https://dongleya.qq.com/) - A Chinese interactive learning platform from Tencent. Parents and teachers can turn a short description into a 3D demonstration, picture book or game. The gallery lets you try other people's interactive cards and adapt them for your own lessons.
 
-- [**MagicSchool**](https://www.magicschool.ai/) - A collection of AI tools for school teachers, with separate forms for planning lessons, making quizzes and writing feedback. The reading tools can adapt one text for several grades. The results sometimes read well above the requested level. A free plan is available.
-
-- [**ClassMate AI**](https://classmateai.net/) - A lesson planning tool for teachers working in English. One topic gives you a matching lesson plan, worksheet, quiz and marking rubric. Separate tools adapt reading passages and draft report card comments. Teachers get a seven-day free trial. Students don't need accounts.
+- [**MagicSchool**](https://www.magicschool.ai/) - An AI platform for planning and teaching school lessons. Teachers can adapt one article for several reading levels, or build a chatbot for the class, choose its sources and tell it when to ask a follow-up question. Basic planning tools are free. Sharing activities through Student Rooms requires a paid plan.
 
 <a name="tutoring-and-learner-support"></a><a name="tutoring"></a>
 
@@ -40,9 +38,11 @@
 
 - [**Open Notebook**](https://www.open-notebook.ai/) [`Open source`](https://github.com/lfnovo/open-notebook) - A self-hosted alternative to NotebookLM. Keep PDFs, web pages, videos and audio in one notebook, ask questions across them and follow citations back to the source. It can also turn the material into a podcast with several speakers. You choose the models, including local ones.
 
-- [**Khanmigo**](https://khanmigo.ai/) - Khan Academy's AI tutor can see the exercise you have open. You can ask about the step you are stuck on without copying the problem into a separate chat. Individual tutoring subscriptions are currently limited to the US. Teachers can use the planning tools for free.
+- [**Khanmigo**](https://khanmigo.ai/) - Khan Academy's AI tutor can see the exercise you have open. You can ask about the step you are stuck on without copying the problem into a separate chat. In maths and science it can draw interactive diagrams and respond as you move a line on the graph. Individual tutoring subscriptions are currently limited to the US. Teachers can use the planning tools for free.
 
-- [**ChatGPT study mode**](https://chatgpt.com/?hints=study) - A tutoring mode built into ChatGPT, including the free plan. Upload lecture slides, notes or a photo of a problem. It can ask what you already know, adjust its explanation as you answer and quiz you on the material.
+- [**ChatGPT study mode**](https://chatgpt.com/?hints=study) - A tutoring mode in ChatGPT, available on the free plan. Share your slides or notes. ChatGPT asks questions to find out where you got stuck and adapts its explanation as you answer. For some maths and science topics, you can drag a slider right in the chat and watch the graph change as you adjust a variable.
+
+- [**Doubao**](https://www.doubao.com/chat/) - ByteDance's Chinese AI assistant supports photos and voice calls. Children who are still learning to type can photograph a worksheet and explain where they got stuck in their own words. Particularly handy for equations that are awkward to enter on a phone.
 
 - [**Microsoft Reading Coach**](https://coach.microsoft.com/) - A free reading fluency app from Microsoft. Children can paste in a passage from school or choose a character and setting for an AI story. After they read aloud, the app picks out difficult words so they can listen, break them into syllables and try again. Requires a Microsoft account.
 
@@ -61,12 +61,6 @@
 - [**WeduBoard**](https://weduboard.com/) [`Open source`](https://github.com/wy51ai/weduboard) - A digital whiteboard for writing questions and assembling tests. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key.
 
 - [**Gradescope**](https://www.gradescope.com/) - A grading platform for large classes and teaching teams. Instructors can scan paper exams and divide the marking by question. AI groups similar answers for an instructor to check and score together. Automatic grouping requires an institutional licence and supports selected question types on fixed-layout assignments.
-
-- [**Doubao**](https://www.doubao.com/chat/) - ByteDance's Chinese AI assistant supports photos and voice calls. Children who are still learning to type can photograph a worksheet and explain where they got stuck in their own words. Particularly handy for equations that are awkward to enter on a phone.
-
-- [**Qwen**](https://www.qianwen.com/chat/) - Alibaba's AI assistant. The Chinese mobile app can mark a whole page of schoolwork from a photo. It saves missed questions in a notebook so students can retry them, generate similar problems or print a personalised practice booklet.
-
-- [**Lingguang**](https://www.lingguang.com/) - An AI assistant from Ant Group that explains ideas with diagrams and animations. Its mini-app feature lets teachers describe a classroom tool in Chinese, then run it and adjust the controls right in the conversation.
 
 - [**QuizQuip**](https://quizquip.com/) - A revision site for Singapore secondary courses, Cambridge IGCSE and UK GCSE. Chapter notes are free to read without signing in. Selected chapters offer five-question AI quizzes with explanations that link back to the relevant section. A free account includes three of these quizzes per week.
 
@@ -90,4 +84,4 @@
 
 [Suggest a project](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml) or [share a classroom account](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml) in English or Chinese. Tell us what you used it for, what worked and what got in the way. [Contribution guide](CONTRIBUTING.md).
 
-[Review a submission](CONTRIBUTING.md#review-a-submission) | [Earlier reviews](docs/evidence.md#earlier-reviews) | [Selection criteria](docs/criteria.md) | [MIT License](LICENSE) | [Back to contents](#contents)
+[Review a submission](CONTRIBUTING.md#review-a-submission) | [Selection criteria](docs/criteria.md) | [MIT License](LICENSE) | [Back to contents](#contents)
