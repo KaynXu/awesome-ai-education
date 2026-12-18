@@ -24,7 +24,7 @@ For [open-source projects](docs/criteria.md#open-source-projects) only, link a r
 
 Anyone can help with an [open issue](https://github.com/KaynXu/awesome-ai-education/issues) or [pull request](https://github.com/KaynXu/awesome-ai-education/pulls). Pick one from someone else, try the example and leave a comment in the thread. Say where you looked, what you found and what you would change. Disclose any connection to the project.
 
-> I checked [the essay scores](docs/evidence.md#rate-my-essay). Two essays on the same prompt got 70 from the grader, yet their human scores were four points apart. I'd link the table so teachers can check the disagreement before relying on the score.
+> Could we spell out what works offline? The [WeduBoard setup guide](https://github.com/wy51ai/weduboard/blob/v0.2.8/README.md#L80-L86) says teachers can assemble a test and export it as a PDF without a model. They need a local or hosted model to generate new questions.
 
 Comments in either language are welcome. A maintainer handles the merge.
 
