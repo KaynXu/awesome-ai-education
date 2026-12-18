@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
+Updated 18 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -61,13 +61,14 @@ DeepTutor can search a collection of course materials and show the cited PDF pag
 
 ### OpenMAIC
 
-[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.6.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.6.1)
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.7.0](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0)
 
 In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
 
 - [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
 - After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
 - A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
+- The 18 December 2026 release lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
 
 ### Open Notebook
 
