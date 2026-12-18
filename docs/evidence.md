@@ -142,6 +142,12 @@ For a geometry check, remove the right-angle condition from the [built-in triang
 
 [Version 0.2.8](https://github.com/wy51ai/weduboard/releases/tag/v0.2.8), checked 17 December 2026, supports offline whiteboard work and [paper assembly](https://github.com/wy51ai/weduboard/blob/v0.2.8/docs/EXAM-PAPER.md#L32-L48). AI generation needs a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.8/LICENSE) and commercial licensing.
 
+### Medly
+
+Medly lists the June 2024 paper 9702/42 alongside its mark scheme in the [Cambridge International A-Level Physics archive](https://www.medlyai.com/uk/past-papers/a-level/cie/physics). Its [tutor guide](https://www.medlyai.com/uk/ai-tutor) describes handwriting, paper uploads and feedback by syllabus topic. On 18 December 2026, the [UK free plan](https://www.medlyai.com/uk/faq) covered one uploaded paper per day.
+
+Medly funded [a four-week randomised trial of GCSE science revision](https://arxiv.org/html/2609.14789v1). Of 929 students who took the initial test, 644 completed the follow-up. The Medly group scored an adjusted 2.56 marks higher out of 35 than students revising on their own. Teachers checked the AI marks and could change them. The study did not measure how accurately Medly marks A-Level papers.
+
 ### Gradescope
 
 [Dave Doty at UC Davis](https://wheel.ucdavis.edu/blog/uc-davis-faculty-testimonials-gradescope) describes adjusting a shared rubric with teaching assistants as they mark exams. A [rubric edit](https://guides.gradescope.com/hc/en-us/articles/22237994239885-Managing-Regrade-Requests) changes all submissions graded with that item. The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a group before scoring. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes the limits on automatic grouping.
