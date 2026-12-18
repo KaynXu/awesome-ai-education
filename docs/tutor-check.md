@@ -2,6 +2,8 @@
 
 [English](#english) · [简体中文](#中文版) · [Back to the list](../README.md)
 
+<p align="center"><img src="../media/tutor-check.svg" width="260" alt="An 80 price tag with a 25% increase followed by a 25% discount."></p>
+
 ## English
 
 This is a short exercise for comparing tutors. It tests one misconception about percentages. It cannot tell you which tutor is best across a course.

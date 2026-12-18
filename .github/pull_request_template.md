@@ -1,10 +1,10 @@
-## What should a reader open?
+## What is the project?
 
-<!-- Give a direct link and point to a specific example, timestamp, figure or line of code. For a correction, describe the error. -->
+<!-- Link to the official site or repository. Say who uses it and why they might choose it. Mention access limits. -->
 
-## Why this belongs here
+## What did you check?
 
-<!-- Name the teaching decision, how AI is involved and what this adds to the nearest entry. -->
+<!-- Link supporting material here. Put detailed examples and research in docs/evidence.md. For corrections, describe what changed. -->
 
 ## Source and disclosure
 

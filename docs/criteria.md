@@ -1,30 +1,26 @@
 # What earns a place here?
 
-A colleague has five minutes before class. What would you open for them, and what should they look at?
-
-A useful submission answers both questions. A precise failure can teach as much as a success. The [MagicSchool reading audit](evidence.md#magicschool), for instance, earns its place because readers can inspect passages, prompts and judgements about reading level.
+The list helps teachers and students choose tools. The [review notes](evidence.md) show how we checked the descriptions.
 
 ## What we look for
 
-1. **A specific teaching or learning decision.** What question should a tutor ask next? Which feedback should a teacher change? How would you tell whether a student can solve the next problem alone?
-2. **Something readers can inspect.** Point to the exercise, sample output, recording, classroom account, code or study. Someone without a paid account should be able to see why it matters. A commercial tool can qualify through a public example.
-3. **A reason to choose this example.** Compare it with the closest entry. If the same task is already covered, suggest a sharper example, a different learner population, a useful comparison or a correction.
+1. **A clear purpose.** What is the project, who uses it and what does it help them do?
+2. **A reason to choose it.** Explain a difference that matters in use. An offline whiteboard, a link back to a textbook page or a printable question bank can make the choice easier.
+3. **A way to check the description.** Link to a public demonstration, sample, manual, source code or study that readers can inspect without paying. A commercial tool can qualify through public material.
 
-Link each project name directly to its official app, website or repository. If one entry compares several tools, link each name separately. For a classroom account or study, link the original work and label it clearly. Keep press coverage in the [review notes](evidence.md). State any access restrictions.
+Link the project name to its official site, app or repository. Start with a plain description, then explain what makes the tool useful and mention access limits. Write personal judgements only from actual use. Keep exercises, classroom accounts, research and media coverage in the [review notes](evidence.md), with links to the original work. We keep pending proposals in Issues.
 
-项目名直接链接到官方应用、官网或代码仓库。同一条里有多个工具时，分别链接。研究或课堂案例注明类型，直达论文或原始记录。媒体报道放进[评审笔记](evidence.md)，注明项目的访问限制。
-
-Product tours, traffic figures and a list of features rarely answer all three questions. We keep proposals in Issues and do not publish a promotional queue.
+首页介绍项目. 第一句说清楚它是什么, 再写适合谁用, 好用在哪儿, 哪些功能要付费或需要自己配置. 使用感受来自实际体验. 项目名直达官网, 应用或代码仓库. 例题, 课堂记录, 研究和媒体报道放进[评审笔记](evidence.md).
 
 ## Open-source projects
 
-For the [Open Source section](../README.md#open-source), start with one teaching task a reader can inspect. Check the license, setup instructions and any required models or external services. Then look for three things together.
+For the [Open Source section](../README.md#open-source), check the project's teaching features, license, setup instructions and any required models or external services. Then look for three things together.
 
 - **Independent reporting** by a named journalist or editor. Link a story that explains the project or shows it in use. A passing mention, a directory listing, a sponsored tutorial or a team announcement is insufficient. Trace republications to the original outlet and count a story once.
 - **Community interest** beyond the authors. Look at outside contributions, use by other groups, stars and forks in context. Date any counts in the [review notes](evidence.md#open-source). There is no minimum star count.
 - **Ongoing maintenance** that matters to users. Open a recent release or a change on the default branch and describe what it fixed. A new push date can reflect a README edit.
 
-Link the repository first in both lists. A second link can point to a demo or worked example. Put the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
+Link the repository first in both lists. A second link can open the hosted app. Put the article, author, outlet, date, maintenance check and limitations in the notes. Claims about learning need a study that measured it. Keep useful examples from retired entries in [earlier reviews](evidence.md#earlier-reviews).
 
 开源项目要有可核对的教学示例、许可证和运行说明。首页优先介绍有独立媒体署名报道、社区关注和持续维护的项目。报道要具体介绍项目，转载只算一次。结合外部贡献、实际使用和 Star、Fork 数判断关注度，不设星数门槛。打开版本记录或默认分支的改动，看看最近解决了什么问题。媒体报道和社区热度都不能证明学习效果。
 
