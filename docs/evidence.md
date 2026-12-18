@@ -2,11 +2,15 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md) · [Earlier reviews](#earlier-reviews)
 
-Updated 17 December 2026. These notes cover public examples, documentation, source code and study reports. Listing a tool does not mean we tested its paid features or audited its handling of student data.
+Updated 17 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on ease of use and price for Feixiang Laoshi are the maintainer's own. Each section identifies what we checked.
+
+[Lesson planning](#lesson-planning) | [Tutoring](#tutoring) | [Assessment and feedback](#assessment-and-feedback) | [Open source](#open-source) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
 ## Lesson planning
 
 ### Aila
+
+[Oak's sample lesson (PDF)](https://cdn.sanity.io/files/cuvjke51/production/c6c0d622b6dad0bdc413dcab9721b3e41ad62921.pdf) illustrates the planning process. The downloadable materials are listed on the [Aila homepage](https://labs.thenational.academy/).
 
 [Oak National Academy’s walkthrough](https://support.thenational.academy/using-aila) shows where a misconception enters the plan and where the opening and closing quizzes appear. Try checking whether the second quiz tests the same idea in a new context. [Oak’s FAQ](https://support.thenational.academy/aila-faqs) lists sign-in and device requirements. A free Oak account is required to create lessons.
 
@@ -14,13 +18,15 @@ In [NFER’s evaluation for the Education Endowment Foundation (PDF)](https://d2
 
 ### Feixiang Laoshi
 
-[飞象老师 · Open the lesson builder](https://www.feixianglaoshi.com/)
+[飞象老师](https://www.feixianglaoshi.com/) lists teaching games, animations and interactive lessons. Its resource gallery was open without an account on 17 December 2026. The maintainer could not determine how token usage converts to credits.
 
 [Duozhi’s demonstration recap](https://www.bianews.com/news/details?id=238672) describes a cylinder that can be cut into pieces and rearranged. Before changing the dimensions, ask for two predictions. Doubling the height doubles the volume. Doubling the radius at fixed height quadruples it because the base area scales with the square of the radius.
 
 [阿槑 in Duojing](https://eu.36kr.com/zh/p/4065251980432517) covered editable activities in the 12 November 2026 edition on 36Kr. The [teacher workshop](https://www.feixianglaoshi.com/AIworkshop/2026-fall-opening-class/) is hosted by the vendor. Neither account measures how well pupils can explain the formula.
 
 ### WeduBoard
+
+The [developer's setup and feature guide](https://github.com/wy51ai/weduboard#readme) separates the offline board and exam editor from the AI features. The latter can use a local model or an API provider.
 
 [WY's release announcement](https://x.com/akokoi1/status/2133574659170062826) | [Whiteboard demo](https://weduboard.com/) | [Source code](https://github.com/wy51ai/weduboard)
 
@@ -50,9 +56,13 @@ The illustrated article is public. Generating new slides in [Metaso](https://met
 
 ### MagicSchool
 
+The [product page](https://www.magicschool.ai/) describes the teaching tools. [Plan details](https://www.magicschool.ai/pricing) list the free tier for teachers.
+
 Read the passage about patterns in motion in [Dojo’s audit](https://ourdojo.org/publications/magicschool-evaluation). Where would a reader need to stop and unpack a sentence? The [data](https://github.com/jaysyzz/magicschool-eval/blob/main/magicschool_data_3rd_grade_results.csv) include the prompts, generated texts and reasons for each judgement. An automated evaluator rated the passages. The researchers did not test third graders’ comprehension.
 
 ### ClassMate AI
+
+[ClassMate AI](https://classmateai.net/) lists the lesson kit, individual tools and a seven-day trial. Students do not need accounts.
 
 [Vendor’s editing notes](https://classmateai.net/blog/adapt-reading-level-grade-6-to-grade-3) · [Reading pack (PDF)](https://classmateai.net/resources/ClassMate_AI_Reading_Sample.pdf) · [Founder submission](https://github.com/KaynXu/awesome-ai-education/issues/11)
 
@@ -60,7 +70,11 @@ Cover page 4 and try question 2 on page 1. Can a pupil name both things clouds c
 
 ## Tutoring
 
+[Comparing tutors with the same percentage problem](tutor-check.md) | [用一道百分数错题比较 AI 家教](tutor-check.md#中文版)
+
 ### Khanmigo
+
+[Khan Academy's FAQ](https://khanmigo.ai/) distinguishes free tools for teachers from [individual tutoring subscriptions](https://www.khanmigo.ai/learners) in the US. Schools and districts can arrange classroom access separately.
 
 In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-more/khanmigo-for-students/x5443352261243283%3Aintroducing-khanmigo/x5443352261243283%3Alearning-with-khanmigo/v/khanmigo-for-students-how-to-use-math-or-science-tutoring-on-khanmigo), the tutor can see the exercise the learner has open. Compare a request for help with a specific step against a request to solve the whole problem. The video shows a selected interaction. An [external review](https://journals.library.columbia.edu/index.php/SALT/article/view/12869) looked at language learning, so it cannot establish a maths outcome.
 
@@ -71,6 +85,8 @@ In [OpenAI’s game theory transcript](https://openai.com/index/chatgpt-study-mo
 [梦晨 at QbitAI](https://finance.sina.com.cn/stock/t/2025-07-30/doc-infifepa8547531.shtml) covered the demonstration on 30 July 2025. It is a selected conversation. OpenAI’s [guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) describes how to try the mode and warns that replies can contain errors.
 
 ### Reading Coach
+
+[Microsoft's getting started guide](https://support.microsoft.com/en-us/education/learning-accelerators/getting-started-with-reading-coach) explains account options, creating stories and bringing a passage from school.
 
 [Microsoft’s screenshots](https://support.microsoft.com/en-us/education/learning-accelerators/practice-words-with-reading-coach) show what a reader can do with a flagged word. The reader can listen, split it into syllables and try again. A flag is a place for a teacher to listen back before drawing conclusions about pronunciation.
 
@@ -92,9 +108,11 @@ In this [randomised maths tutoring trial](https://nssa.stanford.edu/studies/tuto
 
 ### Gradescope
 
-The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. The grouping feature applies to supported question formats.
+The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/24838908062093-AI-assisted-grading-and-answer-groups) shows how to split a proposed group before applying the rubric. Look for responses that end in the same number but use different reasoning. [Cornell](https://learn.canvas.cornell.edu/getting-started-with-gradescope/) describes assignment types and restrictions. AI grouping needs an institutional licence and supports multiple choice, maths and text blanks on fixed-template assignments.
 
 ### Doubao, Qwen and Lingguang
+
+The three entries describe different features of the mobile apps. [Doubao's App Store listing](https://apps.apple.com/cn/app/id6459478672) covers voice and photo input. [Sina Tech](https://finance.sina.com.cn/tech/2026-03-17/doc-inhrhicw9568447.shtml) reported on Qwen's full-page marking and printable practice books on 17 March 2026. [Lingguang's Google Play listing](https://play.google.com/store/apps/details?hl=zh&id=com.antgroup.leopard.android) describes interactive mini-apps. Features can differ on the web.
 
 [豆包 · Doubao](https://www.doubao.com/chat/) · [千问 · Qwen](https://www.qianwen.com/chat/) · [灵光 · Lingguang](https://www.lingguang.com/)
 
@@ -103,6 +121,8 @@ The [instructor guide](https://guides.gradescope.com/hc/en-us/articles/248389080
 Our [two follow-up questions](fraction-check.md#english) have the same answer. Only one starts with unlike denominators. [中文版](fraction-check.md#中文版).
 
 ### QuizQuip
+
+[QuizQuip](https://quizquip.com/) lists the supported syllabuses and free account limits. The links below lead to one Singapore science chapter.
 
 [Chapter 2 AI drills](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#ai-practice) · [Public density notes](https://quizquip.com/sg/sec-1/science/chapter-2-exploring-diversity-of-matter-by-physical-properties#density) · [Developer’s example](https://github.com/KaynXu/awesome-ai-education/pull/19#issuecomment-7762659067)
 
@@ -127,6 +147,8 @@ We could verify the study and its examples but could not confirm a public app fo
 [Section 6.4](https://arxiv.org/html/2602.16820v2#S6.SS4) documents why teaching assistants accepted, edited or dismissed comments. In the [economics course trial](https://arxiv.org/abs/2602.16820), students revised their essays after a teaching assistant reviewed the feedback. The study did not test sending generated comments straight to students.
 
 ### Rate My Essay
+
+The [submission page](https://ratemyessay.org/) offers one free essay per day without an account, with a score and three revision suggestions.
 
 [Scoring method](https://ratemyessay.org/grading-accuracy) · [Scores and CSV](https://ratemyessay.org/grading-accuracy/data) · [Operator submission](https://github.com/KaynXu/awesome-ai-education/issues/30)
 
@@ -179,11 +201,23 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 
 ## Classroom studies
 
+[English notes](#revising-a-sonnet-in-france) | [中文版](#课堂实践与研究)
+
+### 课堂实践与研究
+
+- [法国中学生改写十四行诗](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) - 法语老师 Adélaïde Chorin 记录了学生怎样教聊天机器人写诗, 再动手修改它写的诗. [英文摘要](https://github.com/KaynXu/awesome-ai-education/issues/22)
+- [历史课上的 AI 肖像](https://openjournals.bsu.edu/teachinghistory/article/view/5546) - Megan VanGorder 用女儿的肖像推想母亲的相貌, 对照[史料](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=4)和[生成的肖像](https://openjournals.bsu.edu/teachinghistory/article/download/5546/3188/12989#page=7)说明哪些细节缺乏依据.
+- [北京大学的课程助教](https://hdipp.pku.edu.cn/info/1277/2384.htm) - 北大问学以 AI 助教 Brainiac Buddy 为核心, 面向全校师生开放. [课程记录](https://bda.pku.edu.cn/info/1003/2581.htm)
+- [秘鲁教师怎样审阅 AI 练习单](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099309210012625906) - 面对一张有错误的小数乘法练习单, 参加培训并获得 AI 账号和后续支持的教师给出好评的比例比对照组低 6.7 个百分点. [表 5 (PDF)](https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf#page=20)
+- [土耳其高中数学试验](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) - 使用通用聊天机器人的学生平时练习得分更高, 独立考试时却落后于对照组. 采用教师设计的提示后, 这一差距基本消失.
+- [尼日利亚的课后英语课](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099548105192529324) - 埃多州学生参加六周课程后英语成绩提高了. 课程同时增加了练习时间, 教师指导和 AI 辅导, 很难单独看出 AI 的作用.
+- [哈佛大学物理课试验](https://www.nature.com/articles/s41598-025-97652-6) - 两节课的课后即时测验中, 使用定制 AI 家教的学生得分更高. 研究没有测试长期记忆.
+
 ### Revising a sonnet in France
 
 [Adélaïde Chorin's account](https://pedagogie.ac-montpellier.fr/faire-ecrire-les-eleves-avec-lia) | [English summary by hrmonic](https://github.com/KaynXu/awesome-ai-education/issues/22)
 
-At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave Mizou instructions and revised its imperfect sonnet. The teacher also describes the chatbot's opaque ranking of pupils. She retained responsibility for assessment. The academy published this classroom account on 20 November 2024.
+At Collège Jules Ferry in Montagnac, pupils read Louise Labé, gave [Mizou](https://mizou.com/) instructions and revised its imperfect sonnet. The teacher also describes the chatbot's opaque ranking of pupils. She retained responsibility for assessment. The academy published this classroom account on 20 November 2024.
 
 ### Imagining the Past
 
