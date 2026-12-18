@@ -14,13 +14,15 @@
 
 - [**Lesson Planning**](#lesson-planning)
 - [**Self-Study and Tutoring**](#self-study-and-tutoring)
-- [**Assignments, Assessment and Feedback**](#assignments-assessment-and-feedback)
+- [**Assignments and Assessment**](#assignments-and-assessment)
 
 <a name="teaching-and-lesson-design"></a><a name="content-and-curriculum"></a>
 
 ## Lesson Planning
 
 - [**Aila**](https://labs.thenational.academy/) [`Open source`](https://github.com/oaknational/oak-ai-lesson-assistant) - A free lesson planner from Oak National Academy for teachers following the curriculum in England. Start with an existing Oak lesson or build your own. The lesson plan, slides, worksheet and two quizzes are all editable after download. Requires an Oak account.
+
+- [**Feixiang Laoshi**](https://www.feixianglaoshi.com/) - A Chinese platform for making teaching materials. It started out helping teachers spruce up their slides and now makes entire presentations, 3D simulations and classroom games. The interface is simple. Just describe what you want in a chat. I couldn't work out how tokens translate into credits, but I found it reasonably priced. The gallery of other teachers' work is well worth browsing.
 
 - [**AhaDuck**](https://dongleya.qq.com/) - A Chinese interactive learning platform from Tencent. Parents and teachers can turn a short description into a 3D demonstration, picture book or game. The gallery lets you try other people's interactive cards and adapt them for your own lessons.
 
@@ -42,13 +44,15 @@
 
 - [**Doubao**](https://www.doubao.com/chat/) - ByteDance's Chinese AI assistant supports photos and voice calls. Children who are still learning to type can photograph a worksheet and explain where they got stuck in their own words. Particularly handy for equations that are awkward to enter on a phone.
 
+- [**Microsoft Reading Coach**](https://coach.microsoft.com/) - A free reading fluency app from Microsoft. Children can paste in a passage from school or choose a character and setting for an AI story. After they read aloud, the app picks out difficult words so they can listen, break them into syllables and try again. Requires a Microsoft account.
+
 - [**Duolingo Video Call**](https://www.duolingo.com/learn) - Conversation practice with Lily, Duolingo's purple-haired AI character. She starts the call, can pick up on something you told her last time and will slow down if you ask. Availability depends on your language course and subscription.
 
 - [**CS50 Duck**](https://cs50.ai/) [`Open-source extension`](https://github.com/cs50/ddb50.vsix) - The AI teaching assistant for Harvard's introductory computer science course, which has drawn over seven million enrolments on edX. Programmers sometimes spot a bug just by explaining their code to a rubber duck. In CS50 the duck lives in the editor and talks back. Click [help50](https://github.com/cs50/help50.vsix) after an error and it guides you through the problem, leaving you to write the fix.
 
-<a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a>
+<a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a><a name="assignments-assessment-and-feedback"></a>
 
-## Assignments, Assessment and Feedback
+## Assignments and Assessment
 
 - [**WeduBoard**](https://weduboard.com/) [`Open source`](https://github.com/wy51ai/weduboard) - A digital whiteboard for writing questions and assembling tests. Circle handwriting or a screenshot to have AI draft variations. You can hide answers while projecting, save questions to a bank and export separate student and teacher PDFs. The board and test editor work offline. AI features require a local model or an API key.
 

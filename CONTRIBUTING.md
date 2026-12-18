@@ -14,15 +14,11 @@ Tell us about an AI tool you would recommend to a teacher or student. English an
 
 Lead with what the project is and who uses it. Tell readers what would make them choose it and what they need to get started. If you tried it, tell us what went well or got in the way. Separate your experience from the developer's claims.
 
-Include a dated link to a release, feature or fix from the past three months. Say what changed for users. We prioritise changes from the past month.
-
-请附上最近三个月内的更新链接和日期, 说清新增了什么功能或修好了什么问题. 近一个月有更新的项目优先.
-
 Give reviewers a way to check the description. For DeepTutor, the [reading guide](https://deeptutor.info/manual/university/course-reading/) shows the PDF view. Put exercise instructions, classroom accounts, studies and press coverage in the [review notes](docs/evidence.md). Disclose your connection to the project and leave out identifiable student work.
 
-For an [open-source project](docs/criteria.md#open-source-projects), include a bylined independent article about it, a sign of community interest and the official repository. For example, [unwire.hk covered DeepTutor's PDF lessons](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/), and [a later update](https://github.com/HKUDS/DeepTutor/pull/3405) made it easier to check a citation in chat.
+For [open-source projects](docs/criteria.md#open-source-projects) only, link a release, feature or fix from the past three months and explain what changed. Include the official repository, a bylined independent article and a sign of community interest. For example, [unwire.hk covered DeepTutor's PDF lessons](https://unwire.hk/2026/04/10/deeptutor-hku-open-source-ai-tutor/software/), and [a later update](https://github.com/HKUDS/DeepTutor/pull/3405) made it easier to check a citation in chat.
 
-推荐开源项目时, 请附上独立媒体具体介绍该项目的署名报道, 社区关注或实际使用的例子, 以及官方代码仓库. [查看开源项目收录标准](docs/criteria.md#open-source-projects).
+只有开源项目需要附上近三个月的更新链接, 并说明具体改动. 推荐开源项目时, 也请附上官方代码仓库, 独立媒体的署名报道和社区使用情况. 其他产品无需提交更新日志. [查看开源项目收录标准](docs/criteria.md#open-source-projects).
 
 ## Review a submission
 

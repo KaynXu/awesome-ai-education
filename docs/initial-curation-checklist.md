@@ -1,7 +1,7 @@
 # Before merging
 
 - [ ] List each tool once under its main use. Check that its description opens with what it is and its name links to the official site, app or repository. Keep exercises, studies, classroom accounts and press coverage in the notes.
-- [ ] Verify a release, feature or fix in the past three months, prioritising the past month. Link a dated source and explain what changed. Check existing entries against the same rule.
+- [ ] For [open-source projects only](criteria.md#recent-updates), verify a feature, release or fix from the past three months, prioritising the past month. Link the change and date. For other products, check current functionality without requiring a public changelog.
 - [ ] Check the distinguishing features and access limits against a public source. Keep personal impressions to what the reviewer tried.
 - [ ] Identify the source owner and any submitter relationship. Label vendor accounts and distinguish demos from observed use.
 - [ ] Check the comparison and timing behind any outcome claim. For code, check license, setup, maintenance and external dependencies.
