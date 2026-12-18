@@ -1,12 +1,12 @@
 # Which question would you ask next?
 
-[English](#english) · [中文版](#中文版) · [Back to the list](../README.md)
+[English](#english) · [中文版](#中文版) · [Back to the list](../README.md#self-study-and-tutoring)
 
 ## English
 
 > **5/6 − 1/4 = 4/10 = 2/5**
 
-Give this error to [Doubao](https://www.doubao.com/chat/), [Qwen](https://www.qianwen.com/chat/) or [Lingguang](https://www.lingguang.com/) and ask for a practice problem. Which of our two follow-ups would you show first to find out whether the learner can choose a common denominator?
+Ask [ChatGPT](https://chatgpt.com/?hints=study) or [Doubao](https://www.doubao.com/chat/) for a practice problem based on this error. Which of our two follow-ups would you show first to find out whether the learner can choose a common denominator?
 
 - **A**　`7/12 − 2/12`
 - **B**　`7/12 − 1/6`
@@ -22,13 +22,13 @@ Back in the original work, `4/10 = 2/5` is correct. The first equality fails. In
 
 </details>
 
-**Check the tutor’s problem.** Does it leave the choice of denominator to the learner? The original error comes from [Duojing’s comparison](evidence.md#doubao-qwen-and-lingguang).
+**Check the tutor’s problem.** Does it leave the choice of denominator to the learner? The original error comes from [Duojing's comparison](evidence.md#doubao).
 
 ## 中文版
 
 > **5/6 − 1/4 = 4/10 = 2/5**
 
-把这道错题发给[豆包](https://www.doubao.com/chat/)、[千问](https://www.qianwen.com/chat/)或[灵光](https://www.lingguang.com/)，请它出一道练习。下面是我们设计的两道题。想知道学生会不会自己通分，你会先出哪一道？
+把这道错题发给 [ChatGPT](https://chatgpt.com/?hints=study) 或[豆包](https://www.doubao.com/chat/), 请它出一道练习. 下面是我们设计的两道题. 想知道学生会不会自己通分, 你会先出哪一道?
 
 - **甲**　`7/12 − 2/12`
 - **乙**　`7/12 − 1/6`
@@ -44,6 +44,6 @@ Back in the original work, `4/10 = 2/5` is correct. The first equality fails. In
 
 </details>
 
-**看看 AI 出的题。** 这道题有没有把选择公分母的机会留给学生？原错题出自[多鲸的实测](evidence.md#doubao-qwen-and-lingguang)。
+**看看 AI 出的题。** 这道题有没有把选择公分母的机会留给学生？原错题出自[多鲸的实测](evidence.md#doubao).
 
-[返回中文清单](../README.zh-CN.md#评价与反馈)
+[返回中文清单](../README.zh-CN.md#自学与辅导)
