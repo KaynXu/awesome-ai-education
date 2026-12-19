@@ -43,3 +43,13 @@ Mention access restrictions that affect the choice of tool. Identify vendor acco
 Run `npx --yes awesome-lint README.md` to check the English list. Reviewers also [check the links and both languages](docs/initial-curation-checklist.md).
 
 只提交中文也可以. 按主要用途选一个分类. 项目名链接官网或应用, 开源项目在名称后加一个链接到官方代码仓库的 `开源` 标签. 只有插件开源就标 `开源插件`. 介绍适合谁用, 用来做什么, 有哪些值得提前了解的收费或使用限制. 亲自用过的地方可以写自己的感受, 并说明你和项目的关系. 例题, 演示, 课堂记录和媒体报道放在评审笔记中.
+
+## Attribution and reuse
+
+The original text and illustrations in this list are licensed under [CC BY 4.0](LICENSE). When sharing or adapting them, credit the [Awesome AI for Education contributors](https://github.com/KaynXu/awesome-ai-education), link to [the license](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. Linked resources and third-party material retain their own terms.
+
+Please submit original text and illustrations you can share under CC BY 4.0. If you are recommending someone else's work, link to the source.
+
+本清单的原创文字和插图采用 [CC BY 4.0](LICENSE). 转载或改编时, 请注明来源为 [Awesome AI for Education 贡献者](https://github.com/KaynXu/awesome-ai-education), 附上[许可链接](https://creativecommons.org/licenses/by/4.0/)并标明改动. 引用的第三方内容和链接到的资源仍适用各自的许可.
+
+请只提交你有权按 CC BY 4.0 共享的原创文字和插图. 推荐他人的作品时, 请附上原始链接.

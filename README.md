@@ -72,4 +72,4 @@
 
 [Suggest a project](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml) or [share a classroom account](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml) in English or Chinese. Tell us what you used it for, what worked and what got in the way. [Contribution guide](CONTRIBUTING.md).
 
-[Review a submission](CONTRIBUTING.md#review-a-submission) | [Selection criteria](docs/criteria.md) | [MIT License](LICENSE) | [Back to contents](#contents)
+[Review a submission](CONTRIBUTING.md#review-a-submission) | [Selection criteria](docs/criteria.md) | [Back to contents](#contents)
