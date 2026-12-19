@@ -72,4 +72,4 @@
 
 欢迎[推荐项目](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml)或[分享课堂记录](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml). 中英文都可以. 说说你用它做过什么, 哪儿好用, 哪儿不顺手. [投稿指南](CONTRIBUTING.md).
 
-[参与评审](CONTRIBUTING.md#review-a-submission) | [收录标准](docs/criteria.md) | [MIT 许可](LICENSE) | [返回目录](#目录)
+[参与评审](CONTRIBUTING.md#review-a-submission) | [收录标准](docs/criteria.md) | [返回目录](#目录)
