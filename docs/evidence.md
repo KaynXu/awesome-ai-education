@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 18 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
+Updated 22 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -61,14 +61,15 @@ DeepTutor can search a collection of course materials and show the cited PDF pag
 
 ### OpenMAIC
 
-[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.7.0](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0)
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/)
 
 In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
 
 - [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
 - After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
 - A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
-- The 18 December 2026 release lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
+- The [18 December 2026 release](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0) lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
+- [Version 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1), released on 22 December, caps the size of responses from model and media providers. It keeps the same classroom features as v1.7.0.
 
 ### Open Notebook
 
@@ -132,15 +133,18 @@ On 30 September 2026 the course team fixed a delay when students asked the [duck
 
 ### WeduBoard
 
-The [developer's setup and feature guide](https://github.com/wy51ai/weduboard#readme) separates the offline board and exam editor from the AI features. The latter can use a local model or an API provider.
+Teachers can write on the board, [assemble a paper](https://github.com/wy51ai/weduboard/blob/v0.2.9/docs/EXAM-PAPER.md#L32-L48) and export it offline. [Generating questions](https://github.com/wy51ai/weduboard/blob/v0.2.9/README.md#L80-L86) requires a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.9/LICENSE) and commercial licensing.
 
 [WY's release announcement](https://x.com/akokoi1/status/2133574659170062826) | [Whiteboard demo](https://weduboard.com/) | [Source code](https://github.com/wy51ai/weduboard)
 
 The homepage shows how to complete the square for `y = x² - 4x + 3`. Our follow-up keeps the axis of symmetry at `x = 2` and moves the vertex up one unit at a time. The first graph crosses the x-axis at 1 and 3. The second touches it at 2. The third stays above it. Ask students to predict each change before calculating the roots.
 
-For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.8/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
+For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.9/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.9/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.9/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
 
-[Version 0.2.8](https://github.com/wy51ai/weduboard/releases/tag/v0.2.8), checked 17 December 2026, supports offline whiteboard work and [paper assembly](https://github.com/wy51ai/weduboard/blob/v0.2.8/docs/EXAM-PAPER.md#L32-L48). AI generation needs a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.8/LICENSE) and commercial licensing.
+[Version 0.2.9](https://github.com/wy51ai/weduboard/releases/tag/v0.2.9), released on 22 December 2026, updated the question editor and the graph plotter.
+
+- When composing a question, the [suggested topics follow the selected grade](https://github.com/wy51ai/weduboard/blob/v0.2.9/scripts/check-ux.mts#L935-L944). The maths list offers the Pythagorean theorem in Grade 8 and leaves it out of Grade 7.
+- [HEOJUNFO's fix](https://github.com/wy51ai/weduboard/pull/1) restores the missing left half of the graph of `y = x^(2/3)`. The [regression test](https://github.com/wy51ai/weduboard/blob/v0.2.9/scripts/check-figures.mts#L120-L124) checks that the curve passes through `(-8, 4)`.
 
 ### Medly
 
