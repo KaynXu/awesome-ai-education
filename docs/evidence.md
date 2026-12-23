@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 22 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
+Updated 23 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -80,6 +80,14 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 - [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
 - The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
 - The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
+
+### Conspecto
+
+In the [distance-time graph puzzle](https://conspecto.org/play/fool.html), two students get 4 m/s. One reads the height of the line and the other finds its slope. We moved the starting position forward by 10 metres. The first answer changed to 14 m/s while the second stayed at 4 m/s. In [the team's recorded example](https://conspecto.org/blog/conspecto-vs-remnote#speed), the first explanation earned 60/100. We could try the graph without signing in, but we did not test how the AI would mark a new answer.
+
+We changed one answer in the [review schedule demo](https://conspecto.org/blog/ai-study-notes-with-fsrs). With one of five skills missed, the student got a separate question on that skill. With two missed, the whole lesson came back. A partly correct first attempt alone does not trigger a separate question.
+
+[Founder Egor Mitin submitted Conspecto](https://github.com/KaynXu/awesome-ai-education/issues/53). On 23 December 2026, the [pricing page](https://conspecto.org/pricing) listed 150 credits for the 14-day trial, then 10 per month on the free plan. A graded question costs one credit.
 
 ### Khanmigo
 

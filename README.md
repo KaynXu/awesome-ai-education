@@ -38,6 +38,8 @@
 
 - [**Open Notebook**](https://www.open-notebook.ai/) [`Open source`](https://github.com/lfnovo/open-notebook) - A self-hosted alternative to NotebookLM. Keep PDFs, web pages, videos and audio in one notebook, ask questions across them and follow citations back to the source. It can also turn the material into a podcast with several speakers. You choose the models, including local ones.
 
+- [**Conspecto**](https://conspecto.org/) - An AI study app that turns PDF notes and YouTube videos into interactive lessons. It asks you to explain your answers in your own words. You can lose marks for faulty reasoning even when you get the right number. If you miss a concept, it can give you a new question on it before the next full review. The free plan includes 10 credits a month. Grading an answer costs one credit.
+
 - [**Khanmigo**](https://khanmigo.ai/) - Khan Academy's AI tutor can see the exercise you have open. You can ask about the step you are stuck on without copying the problem into a separate chat. In maths and science it can draw interactive diagrams and respond as you move a line on the graph. Individual tutoring subscriptions are currently limited to the US. Teachers can use the planning tools for free.
 
 - [**ChatGPT study mode**](https://chatgpt.com/?hints=study) - A tutoring mode in ChatGPT, available on the free plan. Share your slides or notes. ChatGPT asks questions to find out where you got stuck and adapts its explanation as you answer. For some maths and science topics, you can drag a slider right in the chat and watch the graph change as you adjust a variable.
