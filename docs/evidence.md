@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 23 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
+Updated 24 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -70,6 +70,7 @@ In Tsinghua University’s simulated classroom, try turning a technical report i
 - A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
 - The [18 December 2026 release](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0) lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
 - [Version 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1), released on 22 December, caps the size of responses from model and media providers. It keeps the same classroom features as v1.7.0.
+- On 23 December, after v1.7.1, OpenMAIC added a [list of course issues](https://github.com/THU-MAIC/OpenMAIC/pull/2415) to the editor on `main`. In the [project's test course](https://github.com/THU-MAIC/OpenMAIC/blob/df947621c8fb958e856aeb0ba8c8088ce7f28ccc/e2e/tests/course-issues-list.spec.ts#L50-L131), a spotlight points to a deleted object and the summary slide has no narration. Teachers can jump to each affected slide. `Fix with AI` opens a draft request in the course chat.
 
 ### Open Notebook
 
@@ -80,6 +81,7 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 - [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
 - The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
 - The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
+- A [22 December fix on `main`](https://github.com/lfnovo/open-notebook/pull/1747) helps keep the connection open while a source chat reply is pending. `Cancel` stops the reply in the browser. The server still finishes and saves it, so the answer can appear when you reopen the conversation.
 
 ### Conspecto
 
