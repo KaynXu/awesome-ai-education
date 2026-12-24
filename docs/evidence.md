@@ -101,6 +101,12 @@ On 27 August 2026, [Khan Academy](https://blog.khanacademy.org/new-ai-tools-brin
 
 In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-more/khanmigo-for-students/x5443352261243283%3Aintroducing-khanmigo/x5443352261243283%3Alearning-with-khanmigo/v/khanmigo-for-students-how-to-use-math-or-science-tutoring-on-khanmigo), the tutor can see the exercise the learner has open. Compare a request for help with a specific step against a request to solve the whole problem. The video shows a selected interaction. An [external review](https://journals.library.columbia.edu/index.php/SALT/article/view/12869) looked at language learning, so it cannot establish a maths outcome.
 
+### Adun
+
+Checked 19 December 2026. In [Adun's test lesson](https://adun.dev/method/#lesson-plan), the first mismatch left the plan unchanged. After the second, the software accepted a prepared branch. The developer simulated the answers and ran no model. This illustrates how the plan can change. It does not measure how often a model chooses a useful branch or whether students learn more.
+
+The [developer's description](https://adun.dev/about/) and [licence terms](https://adun.dev/terms/) describe proprietary software. Registration includes four free browser messages across all chats. Further messages require paid access and a separate AI connection. The product owner submitted this entry.
+
 ### ChatGPT study mode
 
 [OpenAI's study mode guide](https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt) covers file uploads, follow-up questions and quizzes. [Interactive maths and science diagrams](https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/) arrived on 10 March 2026. Students can change a variable inside the conversation and see how the graph changes. [Interactive controls](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt) also appear in ordinary chats. On [7 October 2026](https://openai.com/index/gpt-6-for-everyone/), OpenAI extended interactive replies to all plans. The controls depend on the question and the tools enabled in that chat.
