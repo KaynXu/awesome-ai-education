@@ -52,6 +52,8 @@
 
 - [**CS50 Duck**](https://cs50.ai/) [`Open-source extension`](https://github.com/cs50/ddb50.vsix) - The AI teaching assistant for Harvard's introductory computer science course, which has drawn over seven million enrolments on edX. Programmers sometimes spot a bug just by explaining their code to a rubber duck. In CS50 the duck lives in the editor and talks back. Click [help50](https://github.com/cs50/help50.vsix) after an error and it guides you through the problem, leaving you to write the fix.
 
+- [**Memo Card**](https://memocard.com/) - A browser-based lecture note-taking and live bilingual translation workspace built for university and international students. Follow live classes or Panopto, Echo360, Canvas, Zoom, and YouTube recordings with synchronized side-by-side captions, PDF/PPTX slide linking, source-linked mind maps, 5-question quizzes, and Anki/Quizlet flashcard export. Free sign-up includes 30 credits with no credit card required.
+
 <a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a><a name="assignments-assessment-and-feedback"></a>
 
 ## Assignments and Assessment
