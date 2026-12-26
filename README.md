@@ -28,6 +28,8 @@
 
 - [**MagicSchool**](https://www.magicschool.ai/) - An AI platform for planning and teaching school lessons. Teachers can adapt one article for several reading levels, or build a chatbot for the class, choose its sources and tell it when to ask a follow-up question. Basic planning tools are free. Sharing activities through Student Rooms requires a paid plan.
 
+- [**Eduaide**](https://www.eduaide.ai) - An AI lesson-planning assistant for K-12 teachers with 120+ research-based templates for standards-aligned lesson plans, worksheets, assessments, rubrics, and games. It is teacher-facing only, with no student accounts, and exports materials to Google Docs, Word, and PDF. A free tier provides monthly credits; unlimited generation requires a paid plan.
+
 <a name="tutoring-and-learner-support"></a><a name="tutoring"></a>
 
 ## Self-Study and Tutoring
