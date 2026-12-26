@@ -52,6 +52,8 @@
 
 - [**CS50 Duck**](https://cs50.ai/) [`Open-source extension`](https://github.com/cs50/ddb50.vsix) - The AI teaching assistant for Harvard's introductory computer science course, which has drawn over seven million enrolments on edX. Programmers sometimes spot a bug just by explaining their code to a rubber duck. In CS50 the duck lives in the editor and talks back. Click [help50](https://github.com/cs50/help50.vsix) after an error and it guides you through the problem, leaving you to write the fix.
 
+- [**I'm Nene Science Simulators**](https://nene.im/) - 117 free interactive science simulators that load instantly in the browser with no login or download. Covers real-time physics, optics (including visible, infrared, and X-ray views plus myopia/astigmatism lenses), astronomy, earth science, and human body models on Chromebooks, phones, and desktops. Free forever ($0).
+
 <a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a><a name="assignments-assessment-and-feedback"></a>
 
 ## Assignments and Assessment
