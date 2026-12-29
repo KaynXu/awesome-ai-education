@@ -52,6 +52,8 @@
 
 - [**CS50 Duck**](https://cs50.ai/) [`Open-source extension`](https://github.com/cs50/ddb50.vsix) - The AI teaching assistant for Harvard's introductory computer science course, which has drawn over seven million enrolments on edX. Programmers sometimes spot a bug just by explaining their code to a rubber duck. In CS50 the duck lives in the editor and talks back. Click [help50](https://github.com/cs50/help50.vsix) after an error and it guides you through the problem, leaving you to write the fix.
 
+- [**高斯课堂（ai-teacher.me）**](https://ai-teacher.me/) - An interactive 1-on-1 AI tutor for junior-high mathematics and geometry. A student can photograph a problem or choose one from the course library, then follow synchronized voice explanation, whiteboard steps and dynamic diagrams, and ask follow-up questions. Three trial lessons are free and do not require sign-up.
+
 <a name="teacher-development-and-coaching"></a><a name="assessment-and-feedback"></a><a name="assignments-assessment-and-feedback"></a>
 
 ## Assignments and Assessment
