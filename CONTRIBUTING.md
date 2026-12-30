@@ -2,17 +2,27 @@
 
 Tell us about an AI tool you would recommend to a teacher or student. English and Chinese are both welcome.
 
-中英文投稿都欢迎. 先说清楚这是个什么项目, 再说你为什么会推荐它.
+中英文投稿都欢迎. 先说清楚这是个什么项目, 再举一个老师或学生会用它的例子.
 
 - [Suggest a resource](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml) with a link to its official site or repository.
 - [Share a classroom example](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml) with the original account and what the teacher or students did.
 - [Report a broken link or correct a claim](https://github.com/KaynXu/awesome-ai-education/issues/new) with the entry name and a replacement source if you have one.
 
+## Why not just use ChatGPT? / 为什么不直接用 ChatGPT?
+
+Pick one teaching or study task. What step does the tool save, or what can the learner do with the result? If you tried both, share the input and the difference you noticed. If you only tried one, show what you checked. For a lesson that uses ChatGPT itself, explain what the activity adds beyond asking for an answer.
+
+选一个具体任务. 比起直接问 ChatGPT, 这个工具帮老师省了哪一步, 或者让学生能用结果做什么? 两边都试过就写出输入和差异, 只试过一边就说清楚实际验证了什么. 如果课堂用的就是 ChatGPT, 可以写教学设计比直接问答案多了哪一步.
+
+For example, a teacher corrects 24 to 14 during a statistics lesson. Can a student click the revised mean in the notes and replay the correction? Link to a public example that lets a reviewer check that step.
+
+比如统计课上老师把 24 口头更正为 14. 学生能不能点一下笔记里修正后的均值, 直接回听老师改数的那句话? 附上公开示例, 评审就能自己验证这一步.
+
 ## A good submission
 
 > [**DeepTutor**](https://deeptutor.info/) [`Open source`](https://github.com/HKUDS/DeepTutor) - An AI tutor from the University of Hong Kong. Students can ask about a passage while reading lecture notes and open the cited page alongside the answer. Self-hosting requires a model.
 
-Lead with what the project is and who uses it. Tell readers what would make them choose it and what they need to get started. If you tried it, tell us what went well or got in the way. Separate your experience from the developer's claims.
+Lead with what the project is, who uses it and what they need to get started. Separate your experience from the developer's claims.
 
 Give reviewers a way to check the description. For DeepTutor, the [reading guide](https://deeptutor.info/manual/university/course-reading/) shows the PDF view. Put exercise instructions, classroom accounts, studies and press coverage in the [review notes](docs/evidence.md). Disclose your connection to the project and leave out identifiable student work.
 

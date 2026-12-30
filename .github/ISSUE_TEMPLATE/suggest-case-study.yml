@@ -25,8 +25,10 @@ body:
   - type: textarea
     id: education-workflow
     attributes:
-      label: What did the teacher and learners do?
-      description: Pick a moment in the lesson and explain what the AI contributed.
+      label: Why not just use ChatGPT? / 为什么不直接用 ChatGPT?
+      description: |
+        Pick one moment in the lesson. What did the teacher and students do? Even if they used ChatGPT, what did the activity add beyond asking for an answer? Stick to what the source shows.
+        选一个课堂片段, 说明老师和学生做了什么. 如果用的就是 ChatGPT, 请说说这项活动比直接问答案多了哪一步. 只写原始资料能证实的内容.
     validations:
       required: true
   - type: textarea
