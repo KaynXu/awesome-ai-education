@@ -31,10 +31,10 @@ body:
   - type: textarea
     id: contribution
     attributes:
-      label: Why recommend it? / 为什么推荐它?
+      label: Why not just use ChatGPT? / 为什么不直接用 ChatGPT?
       description: |
-        Tell us what stands out, any access limits and what you tried. Include a public source we can check.
-        写写你觉得好用或不方便的地方, 有什么使用限制, 再附上可供核实的资料.
+        Pick one teaching or study task. What step does this tool save, or how does it improve the result? Tell us what you tried, mention access limits and link to a public source we can check.
+        选一个具体任务. 和直接问 ChatGPT 相比, 老师或学生用它能省掉哪一步, 或者得到什么更有用的结果? 请写明你试过什么, 有哪些使用限制, 并附上可供核实的公开资料.
         For open-source projects only, link the repository and a feature, release or fix from the past three months. Describe the change, include a bylined independent article and mention outside use.
         仅开源项目需提供近三个月的更新链接和改动说明, 并附上官方仓库, 独立媒体署名报道和社区使用情况. 其他产品无需提供更新日志.
     validations:

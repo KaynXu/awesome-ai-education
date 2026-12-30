@@ -1,6 +1,11 @@
 ## What is the project?
 
-<!-- Link to the official site or repository. Say who uses it and why they might choose it. Mention access limits. -->
+<!-- Link to the official site or repository. Say who uses it and mention access limits. -->
+
+## Why not just use ChatGPT? / 为什么不直接用 ChatGPT?
+
+<!-- For new submissions, pick one task and show the step this tool saves or the result it improves. If you tried both, tell us what you gave each. Skip this section for corrections.
+新投稿请举一个具体任务, 说明这个工具省了哪一步, 或者哪一点做得更好. 如果两边都试过, 请写出各自的输入. 勘误可跳过. -->
 
 ## What did you check?
 
