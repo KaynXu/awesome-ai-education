@@ -42,7 +42,7 @@
 
 - [**Khanmigo**](https://khanmigo.ai/) - Khan Academy's AI tutor can see the exercise you have open. You can ask about the step you are stuck on without copying the problem into a separate chat. In maths and science it can draw interactive diagrams and respond as you move a line on the graph. Individual tutoring subscriptions are currently limited to the US. Teachers can use the planning tools for free.
 
-- [**Adun**](https://adun.dev/) - An AI tutor for self-study. If two answers in a row disagree with the key at the same step, it can break that step into smaller tasks and bring you back to the original problem. You get four messages per account in the browser. Continuing requires a subscription and your own AI connection.
+- [**Adun**](https://adun.dev/) - An AI tutor for self-study. If two answers in a row disagree with the key at the same step, it can break that step into smaller tasks and bring you back to the original problem. Each account gets four free messages in the browser. The monthly Focus plan includes DeepSeek with a weekly usage limit. Other paid plans require you to connect your own AI service.
 
 - [**ChatGPT study mode**](https://chatgpt.com/?hints=study) - A tutoring mode in ChatGPT, available on the free plan. Share your slides or notes. ChatGPT asks questions to find out where you got stuck and adapts its explanation as you answer. For some maths and science topics, you can drag a slider right in the chat and watch the graph change as you adjust a variable.
 

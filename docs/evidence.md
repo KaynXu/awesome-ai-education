@@ -103,9 +103,9 @@ In [Khan Academy’s demonstration](https://www.khanacademy.org/college-careers-
 
 ### Adun
 
-Checked 19 December 2026. In [Adun's test lesson](https://adun.dev/method/#lesson-plan), the first mismatch left the plan unchanged. After the second, the software accepted a prepared branch. The developer simulated the answers and ran no model. This illustrates how the plan can change. It does not measure how often a model chooses a useful branch or whether students learn more.
+In [Adun's test lesson](https://adun.dev/method/#lesson-plan), the first mismatch left the plan unchanged. After the second, the software added a prepared branch. One path asked the learner to compare two groups and another to draw them. Both led back to the original problem. The developer simulated the answers and ran no model. This test shows how the plan can change. It does not measure how often a model chooses a useful branch or whether students learn more.
 
-The [developer's description](https://adun.dev/about/) and [licence terms](https://adun.dev/terms/) describe proprietary software. Registration includes four free browser messages across all chats. Further messages require paid access and a separate AI connection. The product owner submitted this entry.
+The [product owner submitted Adun](https://github.com/KaynXu/awesome-ai-education/pull/47) and describes it as [proprietary software](https://adun.dev/about/). On 30 December 2026, the [licence terms](https://adun.dev/terms/) allowed four free browser messages per account across all chats. The [monthly Focus plan](https://adun.dev/pricing/) includes DeepSeek with a weekly usage limit. Other paid plans require a separate AI connection.
 
 ### ChatGPT study mode
 
