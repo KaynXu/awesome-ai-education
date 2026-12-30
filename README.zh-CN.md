@@ -38,6 +38,8 @@
 
 - [**Open Notebook**](https://www.open-notebook.ai/) [`开源`](https://github.com/lfnovo/open-notebook) - 一款类似 NotebookLM 的笔记软件, 可以自己部署. PDF, 网页, 视频和录音都能放进同一本笔记里. 提问时可以同时查多份资料, 回答附有出处. 还可以把资料做成多人对谈的播客. 支持本地模型和云端 API.
 
+- [**Conspecto**](https://conspecto.org/) - 一个能把 PDF 讲义和 YouTube 视频做成互动课程的 AI 自学平台. 复习时, 它会让你用自己的话解释答案. 哪怕最后的数字算对了, 理由说不通也可能扣分. 哪个知识点没学会, 它可以隔几天换道题单独考你. 免费版每月有 10 个积分, 批改一道题用 1 个.
+
 - [**Khanmigo**](https://khanmigo.ai/) - 可汗学院的 AI 家教. 在可汗学院做练习时, 它能看到你正在做的题, 不用再把题目复制到另一个聊天窗口里. 讲数学和科学题时, 它还能画互动图. 你在图上移动一条线, 它会根据你挪到的位置接着给提示. 学生个人订阅目前只对美国用户开放, 教师备课工具可以免费用.
 
 - [**Adun**](https://adun.dev/) - 面向自学者的 AI 家教. 如果在同一步连续两次作答都与参考答案不符, 它可以把这一步拆成几个小任务, 再带你回到原题. 每个账号可在网页版免费发送四条消息, 之后需要订阅并自行连接 AI 服务.
@@ -74,4 +76,4 @@
 
 欢迎[推荐项目](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-project.yml)或[分享课堂记录](https://github.com/KaynXu/awesome-ai-education/issues/new?template=suggest-case-study.yml). 中英文都可以. 说说你用它做过什么, 哪儿好用, 哪儿不顺手. [投稿指南](CONTRIBUTING.md).
 
-[参与评审](CONTRIBUTING.md#review-a-submission) | [收录标准](docs/criteria.md) | [MIT 许可](LICENSE) | [返回目录](#目录)
+[参与评审](CONTRIBUTING.md#review-a-submission) | [收录标准](docs/criteria.md) | [返回目录](#目录)

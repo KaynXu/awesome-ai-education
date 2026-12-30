@@ -2,7 +2,7 @@
 
 [English list](../README.md) · [中文清单](../README.zh-CN.md) · [How we choose](criteria.md)
 
-Updated 18 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
+Updated 24 December 2026. These notes collect the sources behind the [project descriptions](../README.md). The comments on Feixiang Laoshi's ease of use and cost are the maintainer's own. We check [recent changes](criteria.md#recent-updates) for open-source projects.
 
 [Lesson planning](#lesson-planning) | [Self-study and tutoring](#self-study-and-tutoring) | [Assignments and assessment](#assignments-and-assessment) | [Licences and releases](#licences-and-releases) | [Classroom studies](#classroom-studies) | [课堂实践与研究](#课堂实践与研究)
 
@@ -61,14 +61,16 @@ DeepTutor can search a collection of course materials and show the cited PDF pag
 
 ### OpenMAIC
 
-[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/) · [v1.7.0](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0)
+[MIT · code](https://github.com/THU-MAIC/OpenMAIC) · [Getting started](https://github.com/THU-MAIC/OpenMAIC/blob/main/packages/docs/content/docs/getting-started.mdx) · [Classroom](https://open.maic.chat/)
 
 In Tsinghua University’s simulated classroom, try turning a technical report into a beginner lesson. Check if a quiz question depends on a formula you removed from the outline. The teacher and classmates are agents. Their answers cannot tell us what real students understood. Self-hosting requires PostgreSQL and a local or hosted model.
 
 - [范俏佳 and 周欣怡 in Caixin Weekly](https://weekly.caixin.com/2026-04-11/102432854.html) introduced the classroom on 11 April 2026 (partial paywall). [文婷’s QbitAI walkthrough](https://finance.sina.com.cn/wm/2026-09-07/doc-iniqyzxw5453966.shtml), republished by Sina on 7 September 2026, shows how to revise the outline before generating the class.
 - After the 4 December release, a [15 December fix on `main`](https://github.com/THU-MAIC/OpenMAIC/pull/2568) stopped the whiteboard from inventing a point. Given `x = [1, 2, 3]` and `y = [4, 5]`, it used to plot `(3, 3)`. It now rejects the mismatched lists. The repository had 47,730 stars and 7,323 forks.
 - A [17 December change to the Native teacher prompt](https://github.com/THU-MAIC/OpenMAIC/pull/2573) tells it to honour the last explicit language choice. Try requesting explanations in Spanish, then asking a follow-up in Chinese. Does the reply stay in Spanish?
-- The 18 December 2026 release lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
+- The [18 December 2026 release](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.0) lets teachers generate Python or Java projects in Workbench. Before publication, the [project checker](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/pbl-v3/generation/verify.ts#L139-L187) runs a reference solution and a deliberately flawed one. The reference must pass every test. The flawed solution must produce a wrong answer on a specific test. A crash blocks publication. Self-hosting this feature requires a [sandbox with a browser](https://github.com/THU-MAIC/OpenMAIC/blob/v1.7.0/lib/server/sandbox/README.md#verifying-generated-coding-projects).
+- [Version 1.7.1](https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1), released on 22 December, caps the size of responses from model and media providers. It keeps the same classroom features as v1.7.0.
+- On 23 December, after v1.7.1, OpenMAIC added a [list of course issues](https://github.com/THU-MAIC/OpenMAIC/pull/2415) to the editor on `main`. In the [project's test course](https://github.com/THU-MAIC/OpenMAIC/blob/df947621c8fb958e856aeb0ba8c8088ce7f28ccc/e2e/tests/course-issues-list.spec.ts#L50-L131), a spotlight points to a deleted object and the summary slide has no narration. Teachers can jump to each affected slide. `Fix with AI` opens a draft request in the course chat.
 
 ### Open Notebook
 
@@ -79,6 +81,15 @@ Run **Reflection Questions** on one textbook chapter. Ask a classmate to mark a 
 - [Andrew Grush at Android Authority](https://www.androidauthority.com/notebooklm-alternative-open-notebook-hands-on-3677932/) tested setup and audio summaries on 20 June 2026. The chapter exercise is our suggestion.
 - The 29 November release added the option to save a generated insight as a note. A [12 December fix](https://github.com/lfnovo/open-notebook/pull/1689) restored access to sources on mobile when the same column was collapsed on desktop. The repository had 42,970 stars and 4,949 forks.
 - The [right-to-left layout on the main branch](https://github.com/lfnovo/open-notebook/pull/1736) changed on 17 December. When a source column is collapsed, its label and tooltip now follow the reading direction.
+- A [22 December fix on `main`](https://github.com/lfnovo/open-notebook/pull/1747) helps keep the connection open while a source chat reply is pending. `Cancel` stops the reply in the browser. The server still finishes and saves it, so the answer can appear when you reopen the conversation.
+
+### Conspecto
+
+In the [distance-time graph puzzle](https://conspecto.org/play/fool.html), two students get 4 m/s. One reads the height of the line and the other finds its slope. We moved the starting position forward by 10 metres. The first answer changed to 14 m/s while the second stayed at 4 m/s. In [the team's recorded example](https://conspecto.org/blog/conspecto-vs-remnote#speed), the first explanation earned 60/100. We could try the graph without signing in, but we did not test how the AI would mark a new answer.
+
+We changed one answer in the [review schedule demo](https://conspecto.org/blog/ai-study-notes-with-fsrs). With one of five skills missed, the student got a separate question on that skill. With two missed, the whole lesson came back. A partly correct first attempt alone does not trigger a separate question.
+
+[Founder Egor Mitin submitted Conspecto](https://github.com/KaynXu/awesome-ai-education/issues/53). On 23 December 2026, the [pricing page](https://conspecto.org/pricing) listed 150 credits for the 14-day trial, then 10 per month on the free plan. A graded question costs one credit.
 
 ### Khanmigo
 
@@ -138,15 +149,18 @@ On 30 September 2026 the course team fixed a delay when students asked the [duck
 
 ### WeduBoard
 
-The [developer's setup and feature guide](https://github.com/wy51ai/weduboard#readme) separates the offline board and exam editor from the AI features. The latter can use a local model or an API provider.
+Teachers can write on the board, [assemble a paper](https://github.com/wy51ai/weduboard/blob/v0.2.9/docs/EXAM-PAPER.md#L32-L48) and export it offline. [Generating questions](https://github.com/wy51ai/weduboard/blob/v0.2.9/README.md#L80-L86) requires a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.9/LICENSE) and commercial licensing.
 
 [WY's release announcement](https://x.com/akokoi1/status/2133574659170062826) | [Whiteboard demo](https://weduboard.com/) | [Source code](https://github.com/wy51ai/weduboard)
 
 The homepage shows how to complete the square for `y = x² - 4x + 3`. Our follow-up keeps the axis of symmetry at `x = 2` and moves the vertex up one unit at a time. The first graph crosses the x-axis at 1 and 3. The second touches it at 2. The third stays above it. Ask students to predict each change before calculating the roots.
 
-For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.8/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.8/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
+For a geometry check, remove the right-angle condition from the [built-in triangle example](https://github.com/wy51ai/weduboard/blob/v0.2.9/web/src/ai/demo.ts#L20-L29). If two sides measure 3 and 4, must the third be 5? The [recognition prompt](https://github.com/wy51ai/weduboard/blob/v0.2.9/server/src/prompts.ts#L20) tells the model to flag an unmarked angle that appears to be 90 degrees. The [teacher decides](https://github.com/wy51ai/weduboard/blob/v0.2.9/web/src/ai/ConfirmStep.tsx#L140-L154) whether to accept it as a given. This is a built-in exercise. We checked the code without running a live model.
 
-[Version 0.2.8](https://github.com/wy51ai/weduboard/releases/tag/v0.2.8), checked 17 December 2026, supports offline whiteboard work and [paper assembly](https://github.com/wy51ai/weduboard/blob/v0.2.8/docs/EXAM-PAPER.md#L32-L48). AI generation needs a local or hosted model. Reading a sketch requires image input. The project offers [AGPL-3.0](https://github.com/wy51ai/weduboard/blob/v0.2.8/LICENSE) and commercial licensing.
+[Version 0.2.9](https://github.com/wy51ai/weduboard/releases/tag/v0.2.9), released on 22 December 2026, updated the question editor and the graph plotter.
+
+- When composing a question, the [suggested topics follow the selected grade](https://github.com/wy51ai/weduboard/blob/v0.2.9/scripts/check-ux.mts#L935-L944). The maths list offers the Pythagorean theorem in Grade 8 and leaves it out of Grade 7.
+- [HEOJUNFO's fix](https://github.com/wy51ai/weduboard/pull/1) restores the missing left half of the graph of `y = x^(2/3)`. The [regression test](https://github.com/wy51ai/weduboard/blob/v0.2.9/scripts/check-figures.mts#L120-L124) checks that the curve passes through `(-8, 4)`.
 
 ### Medly
 
